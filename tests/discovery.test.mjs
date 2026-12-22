@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
 import {build} from 'esbuild';
 import {mkdtemp,writeFile,rm} from 'node:fs/promises';
@@ -9,7 +10,7 @@ const check=(label,run)=>{run();passed++;console.log(`PASS ${label}`);};
 try{
   const bundled=await build({stdin:{contents:"export * from './app/lib/discovery';export * from './app/lib/cuisines';",resolveDir:process.cwd(),loader:'ts'},bundle:true,format:'esm',platform:'node',write:false});
   const file=join(dir,'discovery.mjs');await writeFile(file,bundled.outputFiles[0].contents);
-  const {DEFAULT_FILTERS,filterPlaces,getCuisineIds,normalizeQuery,activeFilterCount}=await import(file);
+  const {DEFAULT_FILTERS,filterPlaces,getCuisineIds,normalizeQuery,activeFilterCount}=await import(pathToFileURL(file).href);
   const place=(id,overrides={})=>({id,name:id,kind:'food',area:'Quận 3',address:'12 Võ Văn Tần, Quận 3',addressSource:'Test',mapUrl:'',description:'',dishes:[],budgetMin:30000,budgetMax:50000,tags:[],sources:[],curated:false,checkedAt:'',...overrides});
   const list=[
     place('com',{name:'Cơm tấm Sườn Bì',cuisineTags:['com-tam'],dishes:['Cơm tấm'],tags:['Vừa túi tiền'],budgetMax:40000}),

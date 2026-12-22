@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
 import {build} from 'esbuild';
 import {mkdtemp,writeFile,rm} from 'node:fs/promises';
@@ -7,7 +8,7 @@ const dir=await mkdtemp(join(tmpdir(),'hen-calendar-'));
 try {
  const bundled=await build({entryPoints:['app/lib/calendar.ts'],bundle:true,format:'esm',platform:'node',write:false});
  const file=join(dir,'calendar.mjs');await writeFile(file,bundled.outputFiles[0].contents);
- const {calendarFile,routeUrl,saigonDate}=await import(file);
+ const {calendarFile,routeUrl,saigonDate}=await import(pathToFileURL(file).href);
  const places=Array.from({length:5},(_,i)=>({id:'p'+i,name:'Quán '+i,address:'TP.HCM',mapUrl:'',placeId:'Place'+i+'123456789'}));
  const plan={id:'test-calendar',title:'Tối hẹn, cà phê; yêu thương',date:'2026-11-28',time:'19:00',budget:600000,notes:'Nhiều dòng\nDòng sau',status:'planned',stops:[{placeId:'p0',time:'19:00',note:''},{placeId:'p1',time:'20:30',note:'Cà phê'}]};
  const ics=calendarFile(plan,places);

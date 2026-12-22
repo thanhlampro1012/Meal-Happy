@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
 import { build } from 'esbuild';
 import { mkdtemp, writeFile, rm } from 'node:fs/promises';
@@ -45,7 +46,7 @@ try {
   });
   const file = join(directory, 'catalog.mjs');
   await writeFile(file, bundled.outputFiles[0].contents);
-  const { CURATED_PLACES: places, CUISINE_IDS, getCuisineIds, isHttpsUrl, isGoogleMapsUrl } = await import(file);
+  const { CURATED_PLACES: places, CUISINE_IDS, getCuisineIds, isHttpsUrl, isGoogleMapsUrl } = await import(pathToFileURL(file).href);
   const safeHttps = (value, location) => {
     assert.ok(nonempty(value), `${location}: missing URL`);
     assert.equal(value, value.trim(), `${location}: surrounding whitespace`);

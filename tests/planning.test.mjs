@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
 import {build} from 'esbuild';
 import {mkdtemp,writeFile,rm} from 'node:fs/promises';
@@ -7,7 +8,7 @@ const dir=await mkdtemp(join(tmpdir(),'hen-planning-'));
 try{
   const bundled=await build({entryPoints:['app/lib/planning.ts'],bundle:true,format:'esm',platform:'node',write:false});
   const path=join(dir,'planning.mjs');await writeFile(path,bundled.outputFiles[0].contents);
-  const {reorderPlanStops,nextStopTime,validPlanTimes,nextUpcomingPlan}=await import(path);
+  const {reorderPlanStops,nextStopTime,validPlanTimes,nextUpcomingPlan}=await import(pathToFileURL(path).href);
   const stops=[{placeId:'dinner',time:'18:30',note:'Món ăn'},{placeId:'coffee',time:'20:00',note:'Ít ngọt'},{placeId:'dessert',time:'21:15',note:'Chia đôi'}];
   const snapshot=JSON.stringify(stops);
   const reordered=reorderPlanStops(stops,2,0);

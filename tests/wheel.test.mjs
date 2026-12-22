@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
 import { build } from 'esbuild';
 import { mkdtemp, writeFile, rm } from 'node:fs/promises';
@@ -9,7 +10,7 @@ try {
   const result = await build({ entryPoints: ['app/lib/wheel.ts'], bundle: true, format: 'esm', platform: 'node', write: false });
   const path = join(directory, 'wheel.mjs');
   await writeFile(path, result.outputFiles[0].contents);
-  const { randomWheelIndex, landingRotation, indexAtPointer, normalizeAngle, shortWheelLabel } = await import(path);
+  const { randomWheelIndex, landingRotation, indexAtPointer, normalizeAngle, shortWheelLabel } = await import(pathToFileURL(path).href);
   const checks = [];
   function check(name, run) { run(); checks.push(name); console.log('PASS ' + name); }
 
