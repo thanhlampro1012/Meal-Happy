@@ -1,31 +1,79 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Happy Meal: hôm nay ăn gì?</title>
-<meta name="description" content="184 quán ăn ở năm khu của Sài Gòn. Lọc theo món và số tiền, quay vòng kẹo kéo khi bí, viết phiếu hẹn rồi gửi cho người kia.">
-<meta name="theme-color" content="#bfe0d3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#13282d" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Happy Meal"><meta name="application-name" content="Happy Meal">
-<link rel="manifest" href="./site.webmanifest"><link rel="icon" type="image/svg+xml" href="./icon.svg"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-<link rel="preload" href="./fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./fonts/anton-400-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#064e36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Happy Meal"><meta name="application-name" content="Happy Meal"><link rel="manifest" href="./site.webmanifest"><link rel="icon" type="image/svg+xml" href="./icon.svg"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><meta name="description" content="Happy Meal — khám phá quán ăn, lưu món ngon và lên lịch hẹn tại năm quận Sài Gòn."><title>Happy Meal · Đi đâu, ăn gì?</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
-<meta property="og:title" content="Happy Meal: hôm nay ăn gì?">
-<meta property="og:description" content="184 quán ăn Sài Gòn trên những tấm bảng hiệu vẽ tay. Lọc theo món và số tiền, bí thì quay vòng kẹo kéo.">
+<meta property="og:title" content="Happy Meal · Đi đâu, ăn gì?">
+<meta property="og:description" content="184 địa điểm ăn uống ở Sài Gòn, lọc theo món và ngân sách, vòng quay chọn món và lịch hẹn.">
 <meta property="og:url" content="https://thanhlampro1012.github.io/Meal-Happy/">
 <meta property="og:image" content="https://thanhlampro1012.github.io/Meal-Happy/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="./style.css"></head>
-<body>
-<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0"><symbol id="d-pho" viewBox="0 0 120 96"><path d="M46 20q-6-6 0-12M60 17q-6-7 0-14M74 20q-6-6 0-12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".85"/><path d="M70 40 112 9M77 42l41-26" stroke="#8a3f16" stroke-width="4.2" stroke-linecap="round"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="#e9eef0"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2.6"/><ellipse cx="60" cy="45" rx="39" ry="11" fill="#e2b46a"/><path d="M26 45c8-8 15 6 24-1s14 6 23-1 13 5 21 1M31 50c8-5 14 4 22 0s15 3 25-1M36 40c8-4 13 3 21-1s15 2 24-1" fill="none" stroke="#fff8e6" stroke-width="3.6" stroke-linecap="round"/><path d="M33 41c5-7 17-7 21-1-4 6-16 7-21 1Z" fill="#c4675a"/><path d="M50 37c6-6 17-4 20 2-5 5-16 5-20-2Z" fill="#a94c42"/><path d="M36 41c5-2 10-2 15 0M54 37c4-2 8-1 12 1" stroke="#f0b5a4" stroke-width="1.8" fill="none"/><circle cx="72" cy="47" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><circle cx="63" cy="51" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><circle cx="45" cy="50" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><circle cx="80" cy="42" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><path transform="translate(76 43) rotate(-24) scale(0.8)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path transform="translate(24 47) rotate(20) scale(0.7)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#2c7a31"/><path d="M14 45c2 27 17 42 46 42s44-15 46-42c-8 11-27 14-46 14S22 56 14 45Z" fill="#fffdf6"/><path d="M84 81c13-7 20-19 22-36-6 8-13 11-22 13-2 9-1 17 0 23Z" fill="#d5dfe3"/><path d="M19 57c9 8 24 10 41 10s32-2 41-10" fill="none" stroke="#1d4f9e" stroke-width="2.2"/><path d="M52 83c-3-6 1-10 6-9 2-5 8-5 9 0 5-2 8 1 7 4-3-1-5 0-6 3-3 4-11 5-16 2Z" fill="#cf2a1e"/><path d="M52 83c-5-2-7-7-5-11 2 4 5 5 8 5Z" fill="#1c2b33"/><path d="M42 88h36l-3 5H45Z" fill="#c4d0d5"/></symbol><symbol id="d-bun-bo" viewBox="0 0 120 96"><path d="M46 20q-6-6 0-12M60 17q-6-7 0-14M74 20q-6-6 0-12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".85"/><path d="M70 40 112 9M77 42l41-26" stroke="#8a3f16" stroke-width="4.2" stroke-linecap="round"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="#e9eef0"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2.6"/><ellipse cx="60" cy="45" rx="39" ry="11" fill="#c9421f"/><path d="M26 45c8-8 15 6 24-1s14 6 23-1 13 5 21 1M31 50c8-5 14 4 22 0s15 3 25-1M36 40c8-4 13 3 21-1s15 2 24-1" fill="none" stroke="#fff3df" stroke-width="3.6" stroke-linecap="round"/><ellipse cx="45" cy="41" rx="12" ry="6" fill="#d98a6d"/><ellipse cx="45" cy="40" rx="7" ry="3.2" fill="#b0543f"/><circle cx="70" cy="42" r="7.5" fill="#f1c9a8"/><circle cx="70" cy="42" r="4" fill="#dd9f7c"/><path d="M80 50c6-1 9-5 10-10" stroke="#d3261c" stroke-width="4" stroke-linecap="round" fill="none"/><path transform="translate(54 49) rotate(8) scale(0.8)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><circle cx="33" cy="48" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><circle cx="60" cy="37" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><path d="M14 45c2 27 17 42 46 42s44-15 46-42c-8 11-27 14-46 14S22 56 14 45Z" fill="#fffdf6"/><path d="M84 81c13-7 20-19 22-36-6 8-13 11-22 13-2 9-1 17 0 23Z" fill="#d5dfe3"/><path d="M19 57c9 8 24 10 41 10s32-2 41-10" fill="none" stroke="#1d4f9e" stroke-width="2.2"/><path d="M52 83c-3-6 1-10 6-9 2-5 8-5 9 0 5-2 8 1 7 4-3-1-5 0-6 3-3 4-11 5-16 2Z" fill="#cf2a1e"/><path d="M52 83c-5-2-7-7-5-11 2 4 5 5 8 5Z" fill="#1c2b33"/><path d="M42 88h36l-3 5H45Z" fill="#c4d0d5"/></symbol><symbol id="d-mi" viewBox="0 0 120 96"><path d="M46 20q-6-6 0-12M60 17q-6-7 0-14M74 20q-6-6 0-12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".85"/><path d="M70 40 112 9M77 42l41-26" stroke="#8a3f16" stroke-width="4.2" stroke-linecap="round"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="#e9eef0"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2.6"/><ellipse cx="60" cy="45" rx="39" ry="11" fill="#d99a2e"/><path d="M26 45c8-8 15 6 24-1s14 6 23-1 13 5 21 1M31 50c8-5 14 4 22 0s15 3 25-1M36 40c8-4 13 3 21-1s15 2 24-1" fill="none" stroke="#ffd34f" stroke-width="3.6" stroke-linecap="round"/><path d="M31 41c6-8 16-8 20 0Z" fill="#b63a2a"/><path d="M36 38c4-2 7-2 11 0" stroke="#f1a28e" stroke-width="2" fill="none"/><circle cx="67" cy="41" r="8" fill="#fffdf6"/><circle cx="67" cy="41" r="4.4" fill="#f6a81c"/><path transform="translate(76 46) rotate(-14) scale(0.9)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path transform="translate(80 41) rotate(-34) scale(0.7)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#2c7a31"/><circle cx="53" cy="50" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><circle cx="43" cy="49" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><path d="M14 45c2 27 17 42 46 42s44-15 46-42c-8 11-27 14-46 14S22 56 14 45Z" fill="#fffdf6"/><path d="M84 81c13-7 20-19 22-36-6 8-13 11-22 13-2 9-1 17 0 23Z" fill="#d5dfe3"/><path d="M19 57c9 8 24 10 41 10s32-2 41-10" fill="none" stroke="#1d4f9e" stroke-width="2.2"/><path d="M52 83c-3-6 1-10 6-9 2-5 8-5 9 0 5-2 8 1 7 4-3-1-5 0-6 3-3 4-11 5-16 2Z" fill="#cf2a1e"/><path d="M52 83c-5-2-7-7-5-11 2 4 5 5 8 5Z" fill="#1c2b33"/><path d="M42 88h36l-3 5H45Z" fill="#c4d0d5"/></symbol><symbol id="d-bun" viewBox="0 0 120 96"><path d="M46 20q-6-6 0-12M60 17q-6-7 0-14M74 20q-6-6 0-12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".85"/><path d="M70 40 112 9M77 42l41-26" stroke="#8a3f16" stroke-width="4.2" stroke-linecap="round"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="#e9eef0"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2.6"/><ellipse cx="60" cy="45" rx="39" ry="11" fill="#d9622b"/><path d="M26 45c8-8 15 6 24-1s14 6 23-1 13 5 21 1M31 50c8-5 14 4 22 0s15 3 25-1M36 40c8-4 13 3 21-1s15 2 24-1" fill="none" stroke="#fffaf0" stroke-width="3.6" stroke-linecap="round"/><path d="M33 42c0-6 12-8 15-2 1 5-13 8-15 2Z" fill="#f3e4bf"/><path d="M52 37h13v8H52Z" fill="#f0c661"/><path d="M52 41h13" stroke="#c98d2d" stroke-width="2"/><path d="M71 45c7 2 12-3 9-8-3-3-6-1-5 2" stroke="#ee7a4f" stroke-width="4.5" fill="none" stroke-linecap="round"/><path transform="translate(45 49) rotate(4) scale(0.8)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><circle cx="38" cy="50" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><circle cx="66" cy="50" r="2.6" fill="none" stroke="#3c9a3f" stroke-width="2"/><path d="M14 45c2 27 17 42 46 42s44-15 46-42c-8 11-27 14-46 14S22 56 14 45Z" fill="#fffdf6"/><path d="M84 81c13-7 20-19 22-36-6 8-13 11-22 13-2 9-1 17 0 23Z" fill="#d5dfe3"/><path d="M19 57c9 8 24 10 41 10s32-2 41-10" fill="none" stroke="#1d4f9e" stroke-width="2.2"/><path d="M52 83c-3-6 1-10 6-9 2-5 8-5 9 0 5-2 8 1 7 4-3-1-5 0-6 3-3 4-11 5-16 2Z" fill="#cf2a1e"/><path d="M52 83c-5-2-7-7-5-11 2 4 5 5 8 5Z" fill="#1c2b33"/><path d="M42 88h36l-3 5H45Z" fill="#c4d0d5"/></symbol><symbol id="d-com" viewBox="0 0 120 96"><path d="M66 34 108 6M73 37l41-23" stroke="#8a3f16" stroke-width="4.2" stroke-linecap="round"/><path d="M22 47c2-24 20-35 38-35s36 11 38 35Z" fill="#fffef9"/><path d="M34 36c2 0 3 2 5 1M46 24c2 0 3 2 5 1M60 32c2 0 3 2 5 1M74 26c2 0 3 2 5 1M82 38c2 0 3 2 5 1M50 41c2 0 3 2 5 1" stroke="#cfd3c6" stroke-width="2.4" stroke-linecap="round"/><path d="M14 45c2 27 17 42 46 42s44-15 46-42c-8 11-27 14-46 14S22 56 14 45Z" fill="#fffdf6"/><path d="M84 81c13-7 20-19 22-36-6 8-13 11-22 13-2 9-1 17 0 23Z" fill="#d5dfe3"/><path d="M19 57c9 8 24 10 41 10s32-2 41-10" fill="none" stroke="#1d4f9e" stroke-width="2.2"/><path d="M52 83c-3-6 1-10 6-9 2-5 8-5 9 0 5-2 8 1 7 4-3-1-5 0-6 3-3 4-11 5-16 2Z" fill="#cf2a1e"/><path d="M52 83c-5-2-7-7-5-11 2 4 5 5 8 5Z" fill="#1c2b33"/><path d="M42 88h36l-3 5H45Z" fill="#c4d0d5"/></symbol><symbol id="d-com-tam" viewBox="0 0 120 96"><ellipse cx="60" cy="71" rx="54" ry="20" fill="#b9c7cc"/><ellipse cx="60" cy="66" rx="54" ry="20" fill="#fffdf6"/><ellipse cx="60" cy="66" rx="47" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2"/><path d="M20 62c1-22 15-31 28-31s24 9 26 27c-14 8-40 11-54 4Z" fill="#fffef9"/><path d="M32 50c2 0 3 2 5 1M45 40c2 0 3 2 5 1M55 52c2 0 3 2 5 1M40 58c2 0 3 2 5 1" stroke="#cfd3c6" stroke-width="2.4" stroke-linecap="round"/><path d="M54 63c-3-16 9-29 26-31 18-2 27 7 25 18-2 14-17 22-32 22-10 0-17-2-19-9Z" fill="#8f3f16"/><path d="M58 60c-1-13 10-23 23-25 14-2 21 4 20 13-2 11-14 18-27 18-8 0-15-1-16-6Z" fill="#c4672a"/><path d="m66 60 12-21M78 62l12-24M90 57l7-15" stroke="#6d2c0e" stroke-width="3.2" stroke-linecap="round"/><path d="M98 36c6-4 7-10 14-12" stroke="#f7ecd6" stroke-width="6" stroke-linecap="round"/><path d="M16 70c2-9 16-12 25-8 8 3 9 11 0 14-10 3-25 2-25-6Z" fill="#fff"/><circle cx="31" cy="68" r="6.4" fill="#f9ad1b"/><circle cx="29" cy="66" r="1.8" fill="#ffe08a"/><g fill="#7cc04a" stroke="#2f7d33" stroke-width="2"><circle cx="60" cy="78" r="6"/><circle cx="70" cy="79" r="6"/><circle cx="80" cy="77" r="6"/></g></symbol><symbol id="d-banh-mi" viewBox="0 0 120 96"><path d="M8 60C6 46 22 34 48 27S104 14 112 26c7 11-5 25-29 35S17 84 8 60Z" fill="#a9581b"/><path d="M12 56c0-11 15-20 38-26s50-11 57-1c4 8-8 19-29 27" fill="#e39a3b"/><path d="m34 38 9 9M54 31l10 10M75 26l9 9" stroke="#fbd588" stroke-width="5" stroke-linecap="round"/><path d="M12 60c14 4 28-2 42-8s37-12 52-22c1 9-10 20-29 28S18 81 12 60Z" fill="#fff0cf"/><path d="M15 62c10 4 20-3 30-5s18-9 28-10 18-9 29-13" fill="none" stroke="#3c9a3f" stroke-width="6.5" stroke-linecap="round"/><path d="M22 66c12 0 22-7 34-10s26-10 39-18" fill="none" stroke="#d3452f" stroke-width="5" stroke-linecap="round"/><path d="M30 70c11-2 22-7 33-11s18-8 26-13" fill="none" stroke="#ffe9b0" stroke-width="3.6" stroke-linecap="round"/><path d="m40 59 12 7M64 50l11 6" stroke="#f48b28" stroke-width="3.4" stroke-linecap="round"/></symbol><symbol id="d-xoi" viewBox="0 0 120 96"><path d="M6 70c18-14 34-10 54-16s40-4 54 8c-12 16-34 26-58 26S14 82 6 70Z" fill="#2c7a31"/><path d="M12 71c30 8 68 4 96-9" stroke="#66b254" stroke-width="2.6" fill="none"/><path d="M26 68c0-24 16-38 34-38s34 13 34 34c-16 12-50 15-68 4Z" fill="#f6b51e"/><path d="M38 55c2-1 4 1 6 0M52 42c2-1 4 1 6 0M66 50c2-1 4 1 6 0M76 60c2-1 4 1 6 0M54 62c2-1 4 1 6 0M44 46c2-1 4 1 6 0M70 40c2-1 4 1 6 0" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/><path d="M48 32c6-5 18-5 25 1-6 5-18 6-25-1Z" fill="#8b431b"/><path d="M53 31l5 2" stroke="#fff3d0" stroke-width="2.6" stroke-linecap="round"/><path d="M61 29l5 2" stroke="#fff3d0" stroke-width="2.6" stroke-linecap="round"/><path d="M66 33l5 2" stroke="#fff3d0" stroke-width="2.6" stroke-linecap="round"/><path transform="translate(72 34) rotate(-30) scale(0.7)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/></symbol><symbol id="d-xoi-xoai" viewBox="0 0 120 96"><ellipse cx="60" cy="71" rx="54" ry="20" fill="#b9c7cc"/><ellipse cx="60" cy="66" rx="54" ry="20" fill="#fffdf6"/><ellipse cx="60" cy="66" rx="47" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2"/><path d="M16 62c0-17 13-26 26-26s24 8 25 24c-13 8-40 9-51 2Z" fill="#fffdf2"/><path d="M28 52c2 0 3 2 5 1M40 44c2 0 3 2 5 1M50 54c2 0 3 2 5 1" stroke="#d8d6c4" stroke-width="2.4" stroke-linecap="round"/><g fill="#ffb51c" stroke="#e98a10" stroke-width="2"><path d="M60 70c-3-14 4-27 15-31 3 10 1 24-7 33Z"/><path d="M72 72c0-14 7-25 18-28 1 11-3 22-12 29Z"/><path d="M84 71c2-11 9-19 18-21 0 9-5 17-13 21Z"/></g><path d="M24 40c8-6 24-7 32-1" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M32 38l3 1M44 36l3 1M38 41l3 0" stroke="#caa24a" stroke-width="2.6" stroke-linecap="round"/></symbol><symbol id="d-banh-cuon" viewBox="0 0 120 96"><ellipse cx="60" cy="71" rx="54" ry="20" fill="#b9c7cc"/><ellipse cx="60" cy="66" rx="54" ry="20" fill="#fffdf6"/><ellipse cx="60" cy="66" rx="47" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2"/><g fill="#fffdf4" stroke="#d3d2c2" stroke-width="2"><rect x="24" y="52" width="62" height="13" rx="6.5" transform="rotate(-6 55 58)"/><rect x="28" y="61" width="62" height="13" rx="6.5" transform="rotate(-6 58 67)"/><rect x="31" y="42" width="54" height="13" rx="6.5" transform="rotate(-6 58 48)"/></g><path d="m40 58 5 0M56 57l6-1M44 68l6-1M66 65l6-1M48 48l6-1" stroke="#8f5a3a" stroke-width="3" stroke-linecap="round" opacity=".7"/><g fill="#d89a7c" stroke="#a85f45" stroke-width="1.8"><circle cx="90" cy="55" r="7"/><circle cx="97" cy="62" r="7"/></g><path d="M37 43c6-6 12 2 18-3s12 1 19-4" stroke="#a5561f" stroke-width="4.6" stroke-linecap="round" fill="none"/><path transform="translate(22 64) rotate(-40) scale(0.9)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path transform="translate(18 58) rotate(-10) scale(0.7)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#2c7a31"/></symbol><symbol id="d-banh-xeo" viewBox="0 0 120 96"><ellipse cx="60" cy="71" rx="54" ry="20" fill="#b9c7cc"/><ellipse cx="60" cy="66" rx="54" ry="20" fill="#fffdf6"/><ellipse cx="60" cy="66" rx="47" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2"/><path d="M14 66c4-27 24-42 47-42s42 15 45 40c-24 10-68 12-92 2Z" fill="#c9781a"/><path d="M19 62c4-22 22-34 42-34s37 12 40 32c-22 8-61 10-82 2Z" fill="#ffc62e"/><path d="M34 46c3-6 8-10 14-12M66 35c6 1 12 4 17 9" stroke="#fff0a6" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M52 44c3-2 6 1 8-1M40 54c3-2 6 1 8-1M70 52c3-2 6 1 8-1" stroke="#c9781a" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M20 68c26 8 60 7 82-3" stroke="#fffdf2" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M50 70c4-6 12-6 14-1M74 68c4-6 12-5 13 0" stroke="#ee7a4f" stroke-width="5" fill="none" stroke-linecap="round"/><path transform="translate(4 72) rotate(-24) scale(1)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path transform="translate(8 79) rotate(-4) scale(1)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#2c7a31"/></symbol><symbol id="d-lau" viewBox="0 0 120 96"><path d="M46 20q-6-6 0-12M60 17q-6-7 0-14M74 20q-6-6 0-12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".85"/><path d="M8 48h13M99 48h13" stroke="#5d6970" stroke-width="8" stroke-linecap="round"/><ellipse cx="60" cy="42" rx="44" ry="14" fill="#9aa8af"/><ellipse cx="60" cy="42" rx="38" ry="10.6" fill="#d8431f"/><circle cx="42" cy="41" r="6" fill="#ffd9a8"/><path d="M53 45c6 2 12-2 9-7-3-3-6-1-5 1" stroke="#ff9e72" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M70 37h12v7H70Z" fill="#fff6e0"/><path transform="translate(32 47) rotate(-10) scale(0.7)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path transform="translate(60 35) rotate(14) scale(0.7)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path d="M16 43c0 22 10 32 44 32s44-10 44-32c-8 9-26 12-44 12s-36-3-44-12Z" fill="#c6d0d5"/><path d="M84 73c14-4 20-13 20-30-5 6-12 9-20 11Z" fill="#96a4ab"/><path d="M26 58c1 5 4 8 9 10" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M42 93c-6-7 2-9 0-15 8 3 7 9 5 15ZM60 94c-7-8 3-11 1-17 9 5 9 11 6 17ZM79 93c-6-7 2-9 0-15 8 3 7 9 5 15Z" fill="#ff9d1f"/></symbol><symbol id="d-nuong" viewBox="0 0 120 96"><path d="M14 62h92l-9 24H23Z" fill="#5b2a1a"/><path d="M14 62h92l-2 6H16Z" fill="#8e4a2d"/><path d="M26 74h10M46 78h12M70 74h12M88 79h6" stroke="#ff7a1c" stroke-width="5" stroke-linecap="round"/><path d="M40 60c-5-6 2-8 0-14 7 4 7 9 5 14ZM74 60c-5-6 2-8 0-14 7 4 7 9 5 14Z" fill="#ffb31f"/><path d="M4 52 114 30M2 36 112 12" stroke="#d9b77c" stroke-width="3.4" stroke-linecap="round"/><g fill="#b2551f" stroke="#6d2c0e" stroke-width="2.4"><rect x="22" y="38" width="18" height="14" rx="6" transform="rotate(-11 31 45)"/><rect x="44" y="34" width="18" height="14" rx="6" transform="rotate(-11 53 41)"/><rect x="66" y="30" width="18" height="14" rx="6" transform="rotate(-11 75 37)"/><rect x="18" y="23" width="18" height="14" rx="6" transform="rotate(-12 27 30)"/><rect x="62" y="13" width="18" height="14" rx="6" transform="rotate(-12 71 20)"/></g><g stroke="#2f7d33" stroke-width="2"><circle cx="48" cy="25" r="7" fill="#7cc04a"/><circle cx="90" cy="17" r="6" fill="#e2432f" stroke="#99200f"/></g><path d="m26 43 6-1M49 39l6-1M71 35l6-1M22 28l6-1M66 18l6-1" stroke="#f3b071" stroke-width="2.6" stroke-linecap="round"/></symbol><symbol id="d-oc" viewBox="0 0 120 96"><ellipse cx="60" cy="73" rx="54" ry="20" fill="#b9c7cc"/><ellipse cx="60" cy="68" rx="54" ry="20" fill="#fffdf6"/><ellipse cx="60" cy="68" rx="47" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2"/><g transform="translate(36 54) rotate(-14) scale(0.95)"><path d="M-20 8c-2-16 8-25 20-23 14 2 20 14 14 24-7 9-31 11-34-1Z" fill="#7a4a24"/><path d="M-13 6c-1-10 6-16 14-15 9 2 12 10 8 16-5 6-20 7-22-1Z" fill="#c58a45"/><path d="M-5 5c0-5 4-8 7-7 5 1 6 5 4 8-3 3-10 3-11-1Z" fill="#7a4a24"/><path d="M8 13c6-1 10 1 11 5" stroke="#efcf9a" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(80 54) rotate(18) scale(0.95)"><path d="M-20 8c-2-16 8-25 20-23 14 2 20 14 14 24-7 9-31 11-34-1Z" fill="#7a4a24"/><path d="M-13 6c-1-10 6-16 14-15 9 2 12 10 8 16-5 6-20 7-22-1Z" fill="#c58a45"/><path d="M-5 5c0-5 4-8 7-7 5 1 6 5 4 8-3 3-10 3-11-1Z" fill="#7a4a24"/><path d="M8 13c6-1 10 1 11 5" stroke="#efcf9a" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(58 40) rotate(2) scale(1.0)"><path d="M-20 8c-2-16 8-25 20-23 14 2 20 14 14 24-7 9-31 11-34-1Z" fill="#7a4a24"/><path d="M-13 6c-1-10 6-16 14-15 9 2 12 10 8 16-5 6-20 7-22-1Z" fill="#c58a45"/><path d="M-5 5c0-5 4-8 7-7 5 1 6 5 4 8-3 3-10 3-11-1Z" fill="#7a4a24"/><path d="M8 13c6-1 10 1 11 5" stroke="#efcf9a" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(58 66) rotate(-6) scale(0.85)"><path d="M-20 8c-2-16 8-25 20-23 14 2 20 14 14 24-7 9-31 11-34-1Z" fill="#7a4a24"/><path d="M-13 6c-1-10 6-16 14-15 9 2 12 10 8 16-5 6-20 7-22-1Z" fill="#c58a45"/><path d="M-5 5c0-5 4-8 7-7 5 1 6 5 4 8-3 3-10 3-11-1Z" fill="#7a4a24"/><path d="M8 13c6-1 10 1 11 5" stroke="#efcf9a" stroke-width="5" stroke-linecap="round" fill="none"/></g><path transform="translate(20 74) rotate(-14) scale(0.8)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path d="M88 74c6-1 10-4 12-9" stroke="#d3261c" stroke-width="4.4" stroke-linecap="round" fill="none"/></symbol><symbol id="d-hoa" viewBox="0 0 120 96"><path d="M46 20q-6-6 0-12M60 17q-6-7 0-14M74 20q-6-6 0-12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".85"/><ellipse cx="60" cy="46" rx="48" ry="17" fill="#c78a3c"/><ellipse cx="60" cy="45" rx="42" ry="13" fill="#f0cf92"/><g transform="translate(36 42)"><path d="M-15 6c-2-11 6-17 15-17S17-5 15 6c-6 6-24 6-30 0Z" fill="#fffaf0"/><path d="M0-11c-2 4-6 8-10 9M0-11c0 5 0 8 1 11M0-11c2 4 6 7 9 8" stroke="#d6cdb8" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="0" cy="-11" r="2.4" fill="#e2432f"/></g><g transform="translate(84 42)"><path d="M-15 6c-2-11 6-17 15-17S17-5 15 6c-6 6-24 6-30 0Z" fill="#fffaf0"/><path d="M0-11c-2 4-6 8-10 9M0-11c0 5 0 8 1 11M0-11c2 4 6 7 9 8" stroke="#d6cdb8" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="0" cy="-11" r="2.4" fill="#e2432f"/></g><g transform="translate(60 36)"><path d="M-15 6c-2-11 6-17 15-17S17-5 15 6c-6 6-24 6-30 0Z" fill="#fffaf0"/><path d="M0-11c-2 4-6 8-10 9M0-11c0 5 0 8 1 11M0-11c2 4 6 7 9 8" stroke="#d6cdb8" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="0" cy="-11" r="2.4" fill="#e2432f"/></g><g transform="translate(60 50)"><path d="M-15 6c-2-11 6-17 15-17S17-5 15 6c-6 6-24 6-30 0Z" fill="#fffaf0"/><path d="M0-11c-2 4-6 8-10 9M0-11c0 5 0 8 1 11M0-11c2 4 6 7 9 8" stroke="#d6cdb8" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="0" cy="-11" r="2.4" fill="#e2432f"/></g><path d="M12 47v23c0 12 22 20 48 20s48-8 48-20V47c0 10-22 17-48 17S12 57 12 47Z" fill="#d99b49"/><path d="M12 58c0 10 22 17 48 17s48-7 48-17" stroke="#97601f" stroke-width="3" fill="none"/><path d="M27 60v22M44 64v23M60 65v24M76 64v23M93 60v22" stroke="#b57931" stroke-width="2.4"/></symbol><symbol id="d-nhat" viewBox="0 0 120 96"><path d="M10 70h100l-6 9H16Z" fill="#7a3d1b"/><path d="M8 63h104v8H8Z" fill="#b8692b"/><path d="M22 79h10v9H22ZM88 79h10v9H88Z" fill="#5b2a14"/><g><rect x="16" y="44" width="38" height="19" rx="9" fill="#fffef9"/><path d="M13 46c1-13 12-17 23-16s21 5 21 14c-12 6-32 7-44 2Z" fill="#f2743a"/><path d="m24 33 6 12M35 32l6 12M46 34l5 9" stroke="#ffc6a1" stroke-width="3" stroke-linecap="round"/></g><g><circle cx="72" cy="50" r="13" fill="#1d2a24"/><circle cx="72" cy="50" r="9.4" fill="#fffef9"/><circle cx="72" cy="50" r="4.6" fill="#e2432f"/><circle cx="97" cy="50" r="13" fill="#1d2a24"/><circle cx="97" cy="50" r="9.4" fill="#fffef9"/><circle cx="97" cy="50" r="4.6" fill="#7cc04a"/></g><path d="M60 24 116 8M62 31l54-14" stroke="#8a3f16" stroke-width="3.6" stroke-linecap="round"/></symbol><symbol id="d-pizza" viewBox="0 0 120 96"><path d="M60 92 14 26C40 8 80 8 106 26Z" fill="#c9701e"/><path d="M60 84 20 30c24-13 56-13 80 0Z" fill="#ffc93a"/><path d="M10 28C36 4 84 4 110 28c2 6-3 9-8 6C78 18 42 18 18 34c-5 3-10 0-8-6Z" fill="#e0943c"/><path d="M20 24c22-14 58-14 80 0" stroke="#f7c67a" stroke-width="4" stroke-linecap="round" fill="none"/><g fill="#d3392a" stroke="#99200f" stroke-width="2"><circle cx="46" cy="38" r="8"/><circle cx="74" cy="42" r="8"/><circle cx="58" cy="62" r="7"/></g><path d="M56 34c4-5 9-4 10 0-3 4-8 4-10 0ZM36 48c4-4 8-2 9 1-3 4-8 3-9-1ZM68 58c4-4 8-2 8 1-3 4-7 3-8-1Z" fill="#3c9a3f"/><path d="M50 76c2 8-2 12 1 16" stroke="#ffe08a" stroke-width="5" stroke-linecap="round" fill="none"/></symbol><symbol id="d-au" viewBox="0 0 120 96"><ellipse cx="60" cy="65" rx="46" ry="22" fill="#b9c7cc"/><ellipse cx="60" cy="60" rx="46" ry="22" fill="#fffdf6"/><ellipse cx="60" cy="60" rx="39" ry="17" fill="none" stroke="#1d4f9e" stroke-width="2"/><path d="M34 60c-2-13 12-21 28-20s26 9 24 18-14 14-28 14-23-4-24-12Z" fill="#7d3016"/><path d="M39 58c0-9 11-14 23-13s20 6 18 13-11 10-22 10-19-3-19-10Z" fill="#b2562b"/><path d="m47 62 8-14M58 64l8-15M70 62l5-10" stroke="#6d2c0e" stroke-width="3" stroke-linecap="round"/><path transform="translate(74 70) rotate(-20) scale(0.8)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path d="M6 30v14c0 6 8 6 8 0V30M10 30v52M10 44v38" stroke="#c6d0d5" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M110 84V28c-7 5-9 18-6 30h6" fill="#e6ecee" stroke="#c6d0d5" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></symbol><symbol id="d-ca-phe" viewBox="0 0 120 96"><path d="M34 34h52l-6 54c-1 4-39 4-40 0Z" fill="#eaf3f4" opacity=".92"/><path d="M37 50h46l-4 37c-1 3-37 3-38 0Z" fill="#6b3414"/><path d="M39 70h42l-2 17c-1 3-37 3-38 0Z" fill="#c98d52"/><path d="M40 80h40l-1 7c-1 3-37 3-38 0Z" fill="#fff3da"/><g fill="#fff" opacity=".78"><rect x="42" y="44" width="15" height="14" rx="3" transform="rotate(-12 49 51)"/><rect x="61" y="42" width="15" height="14" rx="3" transform="rotate(14 68 49)"/></g><path d="M41 40l3 42" stroke="#fff" stroke-width="3.6" stroke-linecap="round" opacity=".75"/><path d="M22 32h76c1 5-3 7-8 7H30c-5 0-9-2-8-7Z" fill="#aab7bd"/><path d="M38 12h44v20H38Z" fill="#d6dfe3"/><path d="M70 12h12v20H70Z" fill="#a3b1b8"/><path d="M34 12c0-7 52-7 52 0Z" fill="#bcc8ce"/><path d="M56 5c0-3 8-3 8 0v3h-8Z" fill="#8a989f"/><path d="M42 18h22" stroke="#fff" stroke-width="3" stroke-linecap="round"/></symbol><symbol id="d-tra-sua" viewBox="0 0 120 96"><path d="M76 2 66 34" stroke="#ffd34f" stroke-width="8" stroke-linecap="round"/><path d="M32 30h56l-7 58c-1 5-41 5-42 0Z" fill="#f4ddc0"/><path d="M34 42h52l-6 46c-1 5-39 5-40 0Z" fill="#cf9a66"/><path d="M34 42c8 5 14-3 22 1s18 3 30-1l-1 8H35Z" fill="#fff1dc"/><path d="M26 22h68c3 0 4 10 0 10H26c-4 0-3-10 0-10Z" fill="#fffdf6"/><path d="M30 22c4-9 56-9 60 0Z" fill="#eaf3f4" opacity=".9"/><circle cx="46" cy="84" r="5" fill="#2b1610"/><circle cx="44.4" cy="82.2" r="1.5" fill="#a9795a"/><circle cx="57" cy="86" r="5" fill="#2b1610"/><circle cx="55.4" cy="84.2" r="1.5" fill="#a9795a"/><circle cx="68" cy="85" r="5" fill="#2b1610"/><circle cx="66.4" cy="83.2" r="1.5" fill="#a9795a"/><circle cx="75" cy="79" r="5" fill="#2b1610"/><circle cx="73.4" cy="77.2" r="1.5" fill="#a9795a"/><circle cx="51" cy="75" r="5" fill="#2b1610"/><circle cx="49.4" cy="73.2" r="1.5" fill="#a9795a"/><circle cx="62" cy="76" r="5" fill="#2b1610"/><circle cx="60.4" cy="74.2" r="1.5" fill="#a9795a"/><circle cx="44" cy="73" r="5" fill="#2b1610"/><circle cx="42.4" cy="71.2" r="1.5" fill="#a9795a"/><circle cx="71" cy="69" r="5" fill="#2b1610"/><circle cx="69.4" cy="67.2" r="1.5" fill="#a9795a"/><path d="M39 46l3 24" stroke="#fff" stroke-width="3.6" stroke-linecap="round" opacity=".7"/></symbol><symbol id="d-che" viewBox="0 0 120 96"><path d="M80 4 66 40" stroke="#c6d0d5" stroke-width="4.6" stroke-linecap="round"/><path d="M30 26h60c0 26-8 44-22 48v10h12c4 0 4 7 0 7H40c-4 0-4-7 0-7h12V74C38 70 30 52 30 26Z" fill="#e6f0f1"/><path d="M34 38h52c-1 7-3 12-5 17H39c-3-5-4-10-5-17Z" fill="#fffdf6"/><path d="M39 55h42c-2 5-5 9-8 12H47c-4-3-6-7-8-12Z" fill="#4f9e46"/><path d="M45 65h30c-4 6-8 8-15 8s-12-2-15-8Z" fill="#8c2b22"/><g fill="#a8352a"><ellipse cx="51" cy="69" rx="3.6" ry="2.6"/><ellipse cx="60" cy="70" rx="3.6" ry="2.6"/><ellipse cx="68" cy="68" rx="3.6" ry="2.6"/></g><path d="M32 32c-3-10 8-14 12-9 2-9 16-10 19-2 4-6 15-4 14 3 8-2 12 5 10 11-14 5-42 5-55-3Z" fill="#fff"/><path d="M42 28l5 3M57 22l5 3M72 28l5 2" stroke="#bfe0ea" stroke-width="3" stroke-linecap="round"/><circle cx="56" cy="15" r="5" fill="#e2432f"/><path d="M39 43c1 8 4 14 8 19" stroke="#fff" stroke-width="3.4" stroke-linecap="round" fill="none" opacity=".8"/></symbol><symbol id="d-kem" viewBox="0 0 120 96"><path d="M84 6 72 30" stroke="#d9b77c" stroke-width="6" stroke-linecap="round"/><circle cx="42" cy="34" r="17" fill="#ffb7c4"/><circle cx="76" cy="34" r="17" fill="#fff3d0"/><circle cx="59" cy="21" r="17" fill="#8fcf9a"/><path d="M34 26c2-4 6-6 10-6M52 13c2-3 6-5 9-4M69 27c2-4 6-6 10-6" stroke="#fff" stroke-width="3.6" stroke-linecap="round" fill="none"/><path d="M24 44h72c-2 18-14 29-29 31v8h14c4 0 4 7 0 7H39c-4 0-4-7 0-7h14v-8C38 73 26 62 24 44Z" fill="#e6f0f1"/><path d="M20 40h80c4 0 4 8 0 8H20c-4 0-4-8 0-8Z" fill="#fffdf6"/><path d="M33 53c3 7 7 12 13 15" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="60" cy="4" r="4" fill="#d3261c"/></symbol><symbol id="d-kem-dua" viewBox="0 0 120 96"><path d="M92 4 76 34" stroke="#d9b77c" stroke-width="5" stroke-linecap="round"/><path d="M12 48c2 26 20 42 48 42s46-16 48-42Z" fill="#6b3f1f"/><path d="M22 62c5 12 14 20 26 24M40 56c2 10 6 20 12 27M100 60c-4 12-12 20-22 24M82 56c-2 9-5 17-10 24" stroke="#99683a" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="60" cy="48" rx="48" ry="15" fill="#6b3f1f"/><ellipse cx="60" cy="47" rx="42" ry="11.5" fill="#fffef9"/><circle cx="44" cy="36" r="15" fill="#fffaf0"/><circle cx="74" cy="36" r="15" fill="#fdf1d6"/><circle cx="59" cy="25" r="15" fill="#fff"/><path d="M37 29c2-3 5-5 9-5M53 18c2-3 5-4 8-4M67 30c2-3 5-5 9-5" stroke="#d8ccb2" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M50 14l5 3M62 11l4 4M70 22l5 2M46 27l4 3M80 32l4 3" stroke="#b56a24" stroke-width="3.4" stroke-linecap="round"/></symbol><symbol id="d-banh-flan" viewBox="0 0 120 96"><ellipse cx="60" cy="75" rx="54" ry="20" fill="#b9c7cc"/><ellipse cx="60" cy="70" rx="54" ry="20" fill="#fffdf6"/><ellipse cx="60" cy="70" rx="47" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2"/><path d="M24 66c16 9 54 9 72 0 6 8-10 15-36 15s-42-7-36-15Z" fill="#8f3f0e"/><path d="M34 32h52l10 34c-14 9-58 9-72 0Z" fill="#ffd25e"/><path d="M76 32h10l10 34c-4 3-9 5-15 6Z" fill="#e8a52f"/><ellipse cx="60" cy="32" rx="27" ry="9.5" fill="#a64e12"/><path d="M34 34c-2 8-1 14-4 18M52 41c0 8-2 12 0 18M72 40c1 6 3 9 2 14" stroke="#a64e12" stroke-width="6" stroke-linecap="round" fill="none"/><ellipse cx="53" cy="29.5" rx="11" ry="3" fill="#e09a4c"/><path d="M40 50l-2 12" stroke="#fff3c4" stroke-width="4" stroke-linecap="round"/></symbol><symbol id="d-trai-cay-to" viewBox="0 0 120 96"><path d="M20 44c-4-18 14-30 28-22l-6 26Z" fill="#2f7d33"/><path d="M24 44c-2-14 11-23 22-17l-5 21Z" fill="#fff"/><path d="M27 45c-1-11 9-18 17-14l-4 17Z" fill="#e8402f"/><path d="M33 38l1 3M38 33l1 3M36 44l1 2" stroke="#2b1610" stroke-width="2.6" stroke-linecap="round"/><circle cx="62" cy="30" r="13" fill="#ffb51c"/><path d="M52 26l20 8M58 18l7 24" stroke="#fff0b8" stroke-width="2.6"/><path d="M76 46c-2-14 6-26 16-28 6 10 4 24-6 32Z" fill="#7cc04a"/><path d="M80 44c0-9 4-17 10-20 3 8 1 17-5 23Z" fill="#fffde8"/><circle cx="80" cy="30" r="0" fill="#000"/><circle cx="50" cy="42" r="8" fill="#d3261c"/><path d="M47 34c2-3 5-3 7-1" stroke="#2f7d33" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="70" cy="44" r="8" fill="#7b2b6b"/><circle cx="67" cy="41" r="2" fill="#d8a5cd"/><path d="M14 45c2 27 17 42 46 42s44-15 46-42c-8 11-27 14-46 14S22 56 14 45Z" fill="#fffdf6"/><path d="M84 81c13-7 20-19 22-36-6 8-13 11-22 13-2 9-1 17 0 23Z" fill="#d5dfe3"/><path d="M19 57c9 8 24 10 41 10s32-2 41-10" fill="none" stroke="#1d4f9e" stroke-width="2.2"/><path d="M52 83c-3-6 1-10 6-9 2-5 8-5 9 0 5-2 8 1 7 4-3-1-5 0-6 3-3 4-11 5-16 2Z" fill="#cf2a1e"/><path d="M52 83c-5-2-7-7-5-11 2 4 5 5 8 5Z" fill="#1c2b33"/><path d="M42 88h36l-3 5H45Z" fill="#c4d0d5"/></symbol><symbol id="d-nuoc-ep" viewBox="0 0 120 96"><path d="M66 4 58 40" stroke="#1d4f9e" stroke-width="6" stroke-linecap="round"/><path d="M34 24h52l-6 64c-1 4-39 4-40 0Z" fill="#eaf3f4" opacity=".92"/><path d="M36 36h48l-5 52c-1 4-37 4-38 0Z" fill="#ff9d1f"/><path d="M36 36h48l-1 8H37Z" fill="#ffc45e"/><g fill="#fff" opacity=".6"><rect x="43" y="46" width="14" height="13" rx="3" transform="rotate(-12 50 52)"/><rect x="61" y="52" width="14" height="13" rx="3" transform="rotate(14 68 58)"/></g><path d="M41 42l3 38" stroke="#fff" stroke-width="3.6" stroke-linecap="round" opacity=".7"/><circle cx="88" cy="26" r="17" fill="#f47c12"/><circle cx="88" cy="26" r="13.4" fill="#fff0cf"/><circle cx="88" cy="26" r="11.6" fill="#ffa726"/><path d="M88 15v22M78 20l20 12M78 32l20-12" stroke="#fff0cf" stroke-width="2.2"/></symbol><symbol id="d-banh-ngot" viewBox="0 0 120 96"><ellipse cx="60" cy="79" rx="54" ry="20" fill="#b9c7cc"/><ellipse cx="60" cy="74" rx="54" ry="20" fill="#fffdf6"/><ellipse cx="60" cy="74" rx="47" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2"/><path d="M18 52 84 26c12 2 20 9 20 18v24L18 74Z" fill="#fff3da"/><path d="M18 52 84 26c12 2 20 9 20 18Z" fill="#ff9fb1"/><path d="M18 52l86-8v7l-86 8Z" fill="#ffd3dc"/><path d="M18 64l86-6v5l-86 6Z" fill="#c4672a"/><path d="M18 59l86-8M18 69l86-6" stroke="#f1d9a9" stroke-width="2"/><path d="M30 49c0 6 5 7 5 0M52 44c0 9 6 9 6 0M78 40c0 9 6 9 6 0" fill="#ff9fb1" stroke="#ff9fb1" stroke-width="4" stroke-linejoin="round"/><circle cx="76" cy="22" r="8.6" fill="#d3261c"/><circle cx="73" cy="19" r="2.4" fill="#ffb3a8"/><path d="M77 14c1-6 5-9 10-9" stroke="#2f7d33" stroke-width="3" fill="none" stroke-linecap="round"/></symbol><symbol id="d-chay" viewBox="0 0 120 96"><path d="M46 20q-6-6 0-12M60 17q-6-7 0-14M74 20q-6-6 0-12" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".85"/><path d="M70 40 112 9M77 42l41-26" stroke="#8a3f16" stroke-width="4.2" stroke-linecap="round"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="#e9eef0"/><ellipse cx="60" cy="44" rx="46" ry="15" fill="none" stroke="#1d4f9e" stroke-width="2.6"/><ellipse cx="60" cy="45" rx="39" ry="11" fill="#6aa84a"/><path d="M28 44c0-11 18-13 21-2 0 3-4 4-6 3l-1 7h-7l-1-7c-3 1-6 1-6-1Z" fill="#c58a5a"/><path d="M35 45h7v6h-7Z" fill="#fff3da"/><rect x="52" y="36" width="15" height="12" rx="2" fill="#fff6df"/><path d="M52 41h15" stroke="#e3b76c" stroke-width="2.6"/><circle cx="77" cy="43" r="7.6" fill="#f07a22"/><path d="M72 43h10M77 38v10" stroke="#ffc08a" stroke-width="2"/><path transform="translate(46 50) rotate(6) scale(1)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path transform="translate(62 51) rotate(-4) scale(0.9)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#2c7a31"/><path transform="translate(82 46) rotate(-30) scale(0.9)" d="M0 0C5-8 14-8 19 0 14 7 5 7 0 0Z" fill="#3c9a3f"/><path d="M14 45c2 27 17 42 46 42s44-15 46-42c-8 11-27 14-46 14S22 56 14 45Z" fill="#fffdf6"/><path d="M84 81c13-7 20-19 22-36-6 8-13 11-22 13-2 9-1 17 0 23Z" fill="#d5dfe3"/><path d="M19 57c9 8 24 10 41 10s32-2 41-10" fill="none" stroke="#1d4f9e" stroke-width="2.2"/><path d="M52 83c-3-6 1-10 6-9 2-5 8-5 9 0 5-2 8 1 7 4-3-1-5 0-6 3-3 4-11 5-16 2Z" fill="#cf2a1e"/><path d="M52 83c-5-2-7-7-5-11 2 4 5 5 8 5Z" fill="#1c2b33"/><path d="M42 88h36l-3 5H45Z" fill="#c4d0d5"/></symbol><symbol id="d-an-vat" viewBox="0 0 120 96"><circle cx="58" cy="50" r="42" fill="#c98434"/><circle cx="58" cy="50" r="37" fill="#f4d394"/><path d="M34 38c6-8 16-6 18 2s-6 14-14 11-8-8-4-13Z" fill="#ffc62e"/><path d="M62 64c6-8 18-6 18 2s-8 12-14 9-8-6-4-11Z" fill="#ffc62e"/><circle cx="72" cy="36" r="6" fill="#d3392a"/><circle cx="44" cy="66" r="6" fill="#d3392a"/><circle cx="58" cy="50" r="5" fill="#d3392a"/><path d="M52 28l7 3M66 48l8-2M36 56l7 2M54 74l7-2M80 52l6 2" stroke="#3c9a3f" stroke-width="4" stroke-linecap="round"/><path d="M46 46l5 4M70 26l4 3M32 48l3 4M60 38l5 4M74 58l5-2" stroke="#8b431b" stroke-width="3" stroke-linecap="round"/><path d="M24 32c5-10 13-16 22-19" stroke="#fff0c8" stroke-width="4" stroke-linecap="round" fill="none"/><path d="m88 74 24 16" stroke="#8a3f16" stroke-width="6" stroke-linecap="round"/></symbol><symbol id="d-hai-san" viewBox="0 0 120 96"><path d="M22 58C8 54 4 40 10 30M98 58c14-4 18-18 12-28" stroke="#a82314" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M10 34C0 28 0 12 12 8c0 6 3 9 7 11 1-4 4-7 8-8 4 12-4 24-17 23ZM110 34c10-6 10-22-2-26 0 6-3 9-7 11-1-4-4-7-8-8-4 12 4 24 17 23Z" fill="#e2432f"/><path d="M26 66 8 72M28 74l-16 12M34 80 24 93M94 66l18 6M92 74l16 12M86 80l10 13" stroke="#a82314" stroke-width="5.4" stroke-linecap="round"/><path d="M18 60c0-19 18-29 42-29s42 10 42 29c0 15-19 26-42 26S18 75 18 60Z" fill="#a82314"/><path d="M20 57c0-17 17-26 40-26s40 9 40 26c0 13-18 22-40 22S20 70 20 57Z" fill="#e2432f"/><path d="M34 44c6-5 14-7 22-7" stroke="#ff9a7d" stroke-width="5" stroke-linecap="round" fill="none"/><g fill="#ff9a7d"><circle cx="72" cy="46" r="2.6"/><circle cx="82" cy="52" r="2.2"/><circle cx="76" cy="57" r="1.9"/></g><path d="M48 34V24M72 34V24" stroke="#a82314" stroke-width="4.4" stroke-linecap="round"/><circle cx="48" cy="22" r="5.6" fill="#fff"/><circle cx="72" cy="22" r="5.6" fill="#fff"/><circle cx="49" cy="23" r="2.8" fill="#1c2b33"/><circle cx="71" cy="23" r="2.8" fill="#1c2b33"/><path d="M50 66c6 5 14 5 20 0" stroke="#7d120a" stroke-width="3.6" stroke-linecap="round" fill="none"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></symbol><symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.5"/><path d="M12 4.5v17M4.6 8.8l14.8 8.4M19.4 8.8 4.6 17.2M10.4 1.8h3.2L12 4.8Z"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5M5 4.5v16A1.5 1.5 0 0 0 6.5 22H19M9 7h6M9 11h4"/></symbol><symbol id="i-date" viewBox="0 0 24 24"><path d="M4 6h16v14.5H4ZM4 10.5h16M8 3v5M16 3v5M8.5 15l2.2 2.2 4.6-4.4"/></symbol><symbol id="i-mark" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.6-6 4.6Z"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.2S3.5 15.3 3.5 9.2c0-2.8 2-4.7 4.4-4.7 1.8 0 3.3 1 4.1 2.6.8-1.6 2.3-2.6 4.1-2.6 2.4 0 4.4 1.9 4.4 4.7 0 6.1-8.5 11-8.5 11Z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4.5L16.5 4a2.1 2.1 0 0 1 3 3L8 18.6ZM14.5 6l3.4 3.4"/></symbol><symbol id="i-bin" viewBox="0 0 24 24"><path d="M4.5 6.5h15M9 6V3.5h6V6M6.5 6.5l1 14h9l1-14M10 10.5v6M14 10.5v6"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 3 3 7.5ZM10 13.5 21 3"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.2A8.3 8.3 0 1 1 9.8 4a6.6 6.6 0 0 0 10.2 10.2Z"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 17h3M12 17h8"/><circle cx="15.5" cy="7" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/></symbol></svg>
-<div class="awning" aria-hidden="true"></div>
-<header class="wrap bar"><button class="plate-link" data-tab="explore" aria-label="Happy Meal, về phố">Happy Meal</button><nav class="nav" aria-label="Các trang" id="tabs"></nav><div class="tools"><button class="icon-btn" id="themeToggle"></button><button class="icon-btn" data-tab="settings" aria-label="Cài đặt" title="Cài đặt"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg></button></div></header>
-<main class="wrap"><div class="note" id="storageWarning" role="alert" hidden></div><section class="ask" id="homeIntro"></section><div id="app"></div></main>
-<footer class="foot"><div class="wrap"><p>184 quán ở Quận 1, Quận 3, Quận 5, Gò Vấp và Tân Bình, gọi theo tên quận cũ. Địa chỉ và giá để tham khảo, xem Google Maps trước khi đi kẻo quán nghỉ.</p></div></footer>
+<style>
+
+:root{--bg:#f7f6f0;--surface:#fff;--ink:#26362f;--muted:#788179;--accent:#216c52;--accentlight:#e6f3eb;--border:#e5e9e2;--warm:#fbefda;--shadow:0 10px 32px #1238210b}
+:root.dark{--bg:#111e19;--surface:#1c2b24;--ink:#edf5eb;--muted:#aec0b5;--accent:#9ce6b7;--accentlight:#2b4638;--border:#395246;--warm:#35402b;--shadow:0 10px 32px #0005}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:14px;line-height:1.6}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #a3dfca;outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}.top{position:sticky;z-index:8;top:0;background:var(--surface);border-bottom:1px solid var(--border)}.topin{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px}.logo{font-size:19px;font-weight:800;color:var(--accent);letter-spacing:-.7px}.logo img{width:34px;height:34px;vertical-align:middle;margin-right:8px}.logo span{background:var(--accent);color:var(--surface);padding:7px 11px;border-radius:13px;margin-right:10px}.topRight{display:flex;gap:8px}.btn{border:1px solid var(--border);background:var(--surface);color:var(--ink);border-radius:13px;padding:10px 14px;font-weight:600}.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}:root.dark .btn.primary{color:#163324}.btn.tonal{background:var(--accentlight);border-color:transparent;color:var(--accent)}.btn.small{font-size:12px;padding:7px 10px}.nav{display:flex;gap:8px;overflow:auto;padding-bottom:12px}.tab{border:0;border-radius:12px;padding:11px 15px;color:var(--muted);background:transparent;white-space:nowrap;font-weight:700}.tab.on{color:var(--accent);background:var(--accentlight)}
+.hero{margin:26px 0 18px;padding:32px;border-radius:25px;background:linear-gradient(117deg,#dbefe1,#f7ebd1);color:#244a36;display:flex;justify-content:space-between;align-items:center;gap:20px}.hero h1{font-size:clamp(27px,4vw,43px);letter-spacing:-1.6px;line-height:1.25;margin:6px 0 11px}.hero p{margin:0;color:#4f6f58}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.heroDeco{font-size:74px;filter:drop-shadow(0 9px 15px #7773)}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 24px}.stats span{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:9px 12px;color:var(--muted)}.stats strong{color:var(--accent)}
+h2{letter-spacing:-.5px;line-height:1.35;margin:0 0 16px}h3{margin:0 0 6px;line-height:1.4;font-size:17px}.section{margin:25px 0}.sectionHead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.filters{background:var(--surface);border-radius:20px;padding:18px;border:1px solid var(--border);display:grid;grid-template-columns:1.8fr repeat(3,1fr);gap:11px;margin-bottom:15px}.field{min-width:0;display:flex;flex-direction:column;gap:5px}.field span{font-size:11px;color:var(--muted);font-weight:700}.input{width:100%;padding:12px 11px;background:var(--bg);color:var(--ink);border:1px solid var(--border);border-radius:11px;min-width:0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}.chip{border:1px solid var(--border);background:var(--surface);border-radius:20px;padding:7px 11px;color:var(--ink)}.chip.on{background:var(--accentlight);border-color:var(--accent);color:var(--accent);font-weight:800}.catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.place{background:var(--surface);border:1px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}.placeArt{height:124px;background:linear-gradient(130deg,#e8eee2,#f7e8d3);display:flex;align-items:center;justify-content:center;font-size:54px;position:relative}.placeArt small{position:absolute;bottom:11px;left:12px;background:#fffdf2;border-radius:11px;padding:4px 9px;color:#3b5b46;font-size:11px;font-weight:700}.placeBody{padding:16px;flex:1;display:flex;flex-direction:column;gap:9px}.placeName{font-size:17px;line-height:1.55;font-weight:800;word-break:break-word;letter-spacing:-.25px}.sub{font-size:12px;color:var(--muted)}.tags{display:flex;gap:5px;flex-wrap:wrap}.tag{border-radius:7px;background:var(--accentlight);color:var(--accent);font-size:10px;padding:3px 7px;font-weight:700}.placeActions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:10px}.placeActions .btn{flex:1}.price{font-weight:800;color:var(--accent)}.empty{border:1px dashed var(--border);border-radius:18px;padding:40px;text-align:center;color:var(--muted)}.muted{color:var(--muted)}.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;margin:14px 0}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stack{display:flex;flex-direction:column;gap:8px}.itemRow{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:13px;border-bottom:1px solid var(--border)}.itemRow:last-child{border:0}.itemRow b{display:block}.itemRow small{color:var(--muted)}.itemActions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.formgrid .wide{grid-column:1/-1}textarea{min-height:85px;resize:vertical}.hidden{display:none!important}.foot{padding:35px 0;color:var(--muted);font-size:12px}.note{padding:13px;border-radius:12px;background:var(--accentlight);color:var(--accent);font-size:12px;line-height:1.7}.wheel{width:230px;height:230px;max-width:90vw;border-radius:50%;margin:22px auto;border:9px solid var(--surface);box-shadow:0 0 0 2px var(--accent),0 15px 35px #0002;display:grid;place-items:center;background:conic-gradient(#a2d4b1 0deg 45deg,#ecdfad 45deg 90deg,#8ebaa8 90deg 135deg,#f0c8ae 135deg 180deg,#a2d4b1 180deg 225deg,#ecdfad 225deg 270deg,#8ebaa8 270deg 315deg,#f0c8ae 315deg 360deg);transition:transform 1.8s cubic-bezier(.2,.8,.2,1);font-size:48px}.wheelCenter{border-radius:100px;background:var(--surface);padding:15px;box-shadow:0 2px 8px #0001}.center{text-align:center}.modalWrap{position:fixed;inset:0;z-index:30;background:#091b13a8;display:grid;place-items:center;padding:15px}.modal{width:min(650px,100%);max-height:90vh;overflow:auto;background:var(--surface);border-radius:20px;padding:23px}.modalHead{display:flex;justify-content:space-between;gap:12px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:50;background:#1d5944;color:white;padding:13px 22px;border-radius:15px;max-width:90%;box-shadow:var(--shadow)}
+@media(max-width:850px){.catalog{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(2,1fr)}.heroDeco{font-size:50px}}@media(max-width:540px){.wrap{padding:0 13px}.topin{min-height:65px}.logo{font-size:16px}.logo img{width:34px;height:34px;vertical-align:middle;margin-right:8px}.logo span{margin-right:4px}.hero{padding:22px;margin-top:15px}.heroDeco{display:none}.catalog{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.filters .field:first-child{grid-column:1/-1}.placeArt{height:95px}.two,.three,.formgrid{grid-template-columns:1fr}.formgrid .wide{grid-column:auto}.itemRow{align-items:flex-start}.topRight .btn{padding:8px}.hero h1{font-size:27px}.tab{padding:9px 10px}.card{padding:14px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+.placeArt{position:relative;overflow:hidden}.placeArt.withPhoto{background:#dbe6df}
+.placeArt .venuePhoto{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;display:block}
+.placeArt .placeholderPhoto{font-size:50px;display:grid;place-items:center;min-height:100%}
+.photoCaption{z-index:1;position:absolute;top:9px;left:9px;background:#fffef0ed;color:#2c513c;padding:3px 8px;border-radius:8px;font-size:10px;font-weight:700}
+.placeArt small{z-index:1}
+.photoMapLink{z-index:2;position:absolute;bottom:9px;right:10px;border-radius:8px;background:#fffef0ee;color:#244934;text-decoration:none;padding:4px 8px;font-size:11px;font-weight:700}
+.photoMapLink:hover{text-decoration:underline}
+@media(max-width:540px){.placeArt{height:160px}}
+
+.syncConflict{background:var(--warm);padding:15px;border-radius:14px;margin-top:15px;border:1px solid var(--border)}
+.syncConflict .btn{margin:5px 5px 0 0}
+@media(max-width:540px){.topRight{gap:5px}.topRight .btn{padding:8px 7px;font-size:11px}.topin{gap:6px}}
+
+.cuisine-title{font-weight:800;margin:15px 0 8px;letter-spacing:-.3px;color:var(--ink)}
+
+.compareBar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--accentlight);border:1px solid var(--border);border-radius:15px;padding:11px 14px;margin:0 0 16px;flex-wrap:wrap}
+.compareBar>div{display:flex;gap:7px;flex-wrap:wrap}
+.comparisonGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}
+.comparisonCard{border:1px solid var(--border);border-radius:13px;padding:13px;display:flex;flex-direction:column;gap:5px}
+.comparisonCard>b{font-size:14px}.comparisonCard p{margin:3px 0}
+@media(max-width:540px){.comparisonGrid{grid-template-columns:1fr}}
+
+.wheelArea{position:relative;display:flex;justify-content:center;padding-top:12px}
+.wheelPointer{position:absolute;top:0;left:50%;transform:translateX(-50%);color:var(--accent);font-size:24px;font-weight:900;z-index:2;text-shadow:0 2px 0 var(--surface)}
+.wheelLegend{display:flex;flex-direction:column;gap:4px}
+.wheelLegendItem{display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--border);text-align:left}
+.wheelLegendItem>span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+.wheelLegendDot{display:inline-block;flex-shrink:0;width:14px;height:14px;border-radius:50%;border:1px solid var(--border)}
+@media(max-width:540px){.wheelLegendItem>span:nth-child(2){font-size:12px}}
+
+.quickDishes{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0 17px}
+.photoTools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}.photoTools label{cursor:pointer}
+
+[hidden]{display:none!important}
+.hero{border-radius:0;background:transparent;color:var(--ink);padding:0;margin:28px 0 12px}
+.hero h1{font-size:clamp(25px,3.3vw,39px);margin:0 0 4px}.hero p{color:var(--muted)}
+.stats{gap:14px;margin:8px 0 24px}.stats span{background:none;border:0;padding:0}
+main.wrap{padding-bottom:20px}main.wrap>#app{margin-top:18px}
+.chips:not(.expanded) .chip:nth-of-type(n+8):not(.on):not(.moreChips){display:none}
+.chip.moreChips{color:var(--accent);border-style:dashed}
+.placeArt.compact{height:auto;min-height:38px;padding:10px 16px 0;background:none;
+ justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.placeArt.compact .photoMapLink{position:static;background:none;color:var(--accent);padding:0;font-weight:600}
+.placeArt.compact .area{font-weight:600}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+@media(max-width:540px){.input{font-size:16px}.hero{margin:18px 0 8px}.stats{gap:3px 14px}.wheel{max-width:100%}}
+</style></head><body>
+<header class="top"><div class="wrap"><div class="topin"><div class="logo"><img src="./icon.svg" alt="">Happy Meal</div><div class="topRight"><button class="btn small sync-top-button" id="syncTopButton">☁ Đồng bộ</button><button class="btn small" id="themeToggle" title="Chế độ tối">🌙 Tối</button><button class="btn small" id="backupBtn">⬇ Sao lưu</button></div></div><nav class="nav" aria-label="Điều hướng ứng dụng" id="tabs"></nav></div></header>
+<main class="wrap"><div class="hero" id="homeIntro"><div><h1>Hôm nay ăn gì ở Sài Gòn?</h1><p>Tìm quán theo món, khu vực và số tiền bạn muốn chi.</p></div></div><div id="stats" class="stats"></div><div id="storageWarning" class="note" role="alert" hidden></div><div id="app"></div><footer class="foot">Happy Meal · Tập trung Quận 1, Quận 3, Quận 5, Gò Vấp và Tân Bình theo địa giới cũ. Dữ liệu địa chỉ và giá là tham khảo, hãy kiểm tra Google Maps trước khi đi.</footer></main>
 <div id="modalHost"></div><div id="toastHost" role="status" aria-live="polite"></div>
 <script>
 "use strict";
 const AREAS=["Quận 1","Quận 3","Quận 5","Gò Vấp","Tân Bình"], KEY="meal-happy-pages-v1";
-const MENU=[["explore","Tìm quán","search"],["wheel","Chọn giúp","wheel"],["saved","Sổ ăn","book"],["plans","Lịch hẹn","date"]];
-const CUISINES={"com-tam":"Cơm tấm",com:"Cơm nhà",xoi:"Xôi","banh-bao":"Bánh bao",bun:"Bún","bun-bo":"Bún bò",pho:"Phở","hu-tieu":"Hủ tiếu","banh-mi":"Bánh mì","banh-cuon":"Bánh cuốn","banh-xeo":"Bánh xèo",mi:"Mì","banh-canh":"Bánh canh","chao-sup":"Cháo, súp",lau:"Lẩu",nuong:"Đồ nướng",oc:"Ốc","hai-san":"Hải sản",chay:"Món chay",nhat:"Món Nhật",han:"Món Hàn",thai:"Món Thái",hoa:"Món Hoa",au:"Món Âu",pizza:"Pizza",burger:"Burger","banh-trang":"Bánh tráng","an-vat":"Ăn vặt",che:"Chè",kem:"Kem","banh-ngot":"Bánh ngọt","banh-flan":"Bánh flan","trai-cay-to":"Trái cây tô","xoi-xoai":"Xôi xoài","kem-bo":"Kem bơ","kem-dua":"Kem dừa","sua-chua":"Sữa chua","nuoc-ep":"Nước ép","sinh-to":"Sinh tố","tra-trai-cay":"Trà trái cây",matcha:"Matcha","cold-brew":"Cold brew","ca-phe":"Cà phê","tra-sua":"Trà sữa","do-uong":"Đồ uống",khac:"Món khác"};
+const MENU=[["explore","🧭 Khám phá"],["saved","🔖 Đã lưu"],["favorites","💗 Món yêu thích"],["wheel","🎡 Vòng quay"],["plans","🗓️ Lịch hẹn"],["cloud","☁ Đồng bộ"],["settings","⚙ Cài đặt"]];
+const CUISINES={"com-tam":"Cơm tấm",com:"Cơm / cơm nhà",xoi:"Xôi","banh-bao":"Bánh bao",bun:"Bún","bun-bo":"Bún bò",pho:"Phở","hu-tieu":"Hủ tiếu","banh-mi":"Bánh mì","banh-cuon":"Bánh cuốn","banh-xeo":"Bánh xèo",mi:"Mì","banh-canh":"Bánh canh","chao-sup":"Cháo / súp",lau:"Lẩu",nuong:"Đồ nướng",oc:"Ốc","hai-san":"Hải sản",chay:"Món chay",nhat:"Món Nhật",han:"Món Hàn",thai:"Món Thái",hoa:"Món Hoa",au:"Món Âu",pizza:"Pizza",burger:"Burger","banh-trang":"Bánh tráng","an-vat":"Ăn vặt",che:"Chè",kem:"Kem","banh-ngot":"Bánh ngọt","banh-flan":"Bánh flan","trai-cay-to":"Trái cây tô","xoi-xoai":"Xôi xoài","kem-bo":"Kem bơ","kem-dua":"Kem dừa","sua-chua":"Sữa chua / yaourt","nuoc-ep":"Nước ép","sinh-to":"Sinh tố","tra-trai-cay":"Trà trái cây",matcha:"Matcha","cold-brew":"Cold brew","ca-phe":"Cà phê","tra-sua":"Trà sữa","do-uong":"Đồ uống",khac:"Món khác"};
 
 const KIND_CUISINES={
  food:['com-tam','com','xoi','banh-bao','bun','bun-bo','pho','hu-tieu','banh-mi','banh-cuon','banh-xeo','mi','banh-canh','chao-sup','lau','nuong','oc','hai-san','chay','nhat','han','thai','hoa','au','pizza','burger','banh-trang','an-vat','khac'],
@@ -35,39 +83,17 @@ const KIND_CUISINES={
 };
 const ALL_POPULAR=['com-tam','bun','pho','com','banh-mi','che','banh-flan','kem','trai-cay-to','xoi-xoai','ca-phe','tra-sua','nuoc-ep'];
 
-// Tranh vẽ cho từng nhóm món (vài nhóm dùng chung một tranh)
-const ART={"com-tam":"com-tam",com:"com",xoi:"xoi","banh-bao":"hoa",bun:"bun","bun-bo":"bun-bo",pho:"pho","hu-tieu":"bun","banh-mi":"banh-mi","banh-cuon":"banh-cuon","banh-xeo":"banh-xeo",mi:"mi","banh-canh":"bun-bo","chao-sup":"bun",lau:"lau",nuong:"nuong",oc:"oc","hai-san":"hai-san",chay:"chay",nhat:"nhat",han:"lau",thai:"lau",hoa:"hoa",au:"au",pizza:"pizza",burger:"banh-mi","banh-trang":"an-vat","an-vat":"an-vat",che:"che",kem:"kem","banh-ngot":"banh-ngot","banh-flan":"banh-flan","trai-cay-to":"trai-cay-to","xoi-xoai":"xoi-xoai","kem-bo":"kem","kem-dua":"kem-dua","sua-chua":"kem","nuoc-ep":"nuoc-ep","sinh-to":"nuoc-ep","tra-trai-cay":"nuoc-ep",matcha:"tra-sua","cold-brew":"ca-phe","ca-phe":"ca-phe","tra-sua":"tra-sua","do-uong":"nuoc-ep",khac:"com"};
-const KIND_ART={food:"com",coffee:"ca-phe",dessert:"che",drinks:"tra-sua"};
-// Màu sơn hay gặp trên bảng hiệu của từng loại quán
-const PAINT={pho:["trang","do","lam"],"bun-bo":["do","vang"],bun:["lam","vang","luc"],"hu-tieu":["vang","do","lam"],mi:["do","vang"],hoa:["do","vang","den"],"com-tam":["vang","luc","trang"],com:["luc","trang","nau"],"banh-mi":["vang","do","lam"],"banh-xeo":["luc","trang"],"banh-cuon":["lam","luc"],xoi:["luc","do"],lau:["den","lam"],nuong:["nau","den"],oc:["lam","ngoc"],"hai-san":["lam","ngoc"],chay:["luc","ngoc"],nhat:["den","trang"],au:["den","nau","ngoc"],pizza:["luc","den"],"an-vat":["lam","hong"],"ca-phe":["nau","ngoc","luc","den"],"tra-sua":["luc","hong","ngoc"],"nuoc-ep":["luc","lam","hong"],che:["hong","ngoc","lam"],kem:["lam","hong"],"kem-dua":["luc","ngoc"],"banh-flan":["hong","lam","ngoc"],"trai-cay-to":["vang","luc"],"xoi-xoai":["hong","luc"],"banh-ngot":["hong","ngoc"]};
-// Món hợp với từng buổi, dùng để xếp quán nào treo trước
-const HOURS=[
- {id:"khuya",ask:"Khuya rồi, ăn gì?",likes:["mi","hu-tieu","chao-sup","banh-mi","pho","nuong","che"]},
- {id:"sang",ask:"Sáng nay ăn gì?",likes:["pho","banh-mi","bun-bo","xoi","banh-cuon","hu-tieu","ca-phe","mi","banh-bao"]},
- {id:"trua",ask:"Trưa nay ăn gì?",likes:["com-tam","com","bun","hu-tieu","mi","chay","banh-xeo"]},
- {id:"chieu",ask:"Chiều nay ăn gì?",likes:["che","kem","tra-sua","banh-flan","an-vat","trai-cay-to","banh-trang","kem-dua","ca-phe"]},
- {id:"toi",ask:"Tối nay ăn gì?",likes:["lau","nuong","oc","hai-san","hoa","pizza","nhat","banh-xeo","com","au"]}
-];
-const partOfDay=(h=new Date().getHours())=>HOURS[h<4?0:h<10?1:h<14?2:h<17?3:h<22?4:0];
-
 const empty=()=>({customPlaces:[],saved:[],favorites:[],plans:[],notes:{},theme:"system"});
-let data=empty(),catalog=[],tab="explore",filters={q:"",area:"",kind:"",cuisine:"",budget:"",people:2},cheapFirst=false,pageSize=24,selectedPlace="";
-let isSpinning=false,spins=0,spinTimeout=null,spinRow=0,wheelFrom="",wheelPool=[],verdict=null,wheelView="wheel";
+let chipsExpanded=false;
+let data=empty(),catalog=[],tab="explore",filters={q:"",area:"",kind:"",cuisine:"",budget:"",people:1},pageSize=24,selectedPlace="",isSpinning=false,spins=0,spinTimeout=null;
 const compareIds=new Set();
 const $=s=>document.querySelector(s);
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const money=n=>Number(n||0).toLocaleString("vi-VN")+" ₫";
-const kilo=n=>Number(n||0)>=1000?(Number(n)/1000).toLocaleString("vi-VN",{maximumFractionDigits:0})+"k":money(n);
-const priceRange=p=>!p?.budgetMax?"":p.budgetMin===p.budgetMax?kilo(p.budgetMax):kilo(p.budgetMin).replace(/k$/,"")+"–"+kilo(p.budgetMax);
 const norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/ig,"d").toLowerCase();
 const uid=()=>crypto.randomUUID?crypto.randomUUID():"id-"+Date.now()+"-"+Math.random().toString(36).slice(2);
 const all=()=>[...data.customPlaces,...catalog];
 const find=id=>all().find(x=>x.id===id);
-const calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
-const ico=id=>'<svg class="ico" aria-hidden="true"><use href="#i-'+id+'"/></svg>';
-const pic=(id,cls="pic")=>'<svg class="'+cls+'" aria-hidden="true"><use href="#d-'+id+'"/></svg>';
-const hash=s=>{let h=2166136261;for(const c of String(s)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h^h>>>15)>>>0};
-const dayKey=(d=new Date())=>d.toLocaleDateString("en-CA");
 const mapUrl=p=>{
  const direct=String(p?.mapUrl||'');
  if(/^https:\/\/(?:maps\.app\.goo\.gl|(?:www\.)?google\.(?:com|com\.vn))\/[^\s<>"']*$/i.test(direct))return direct;
@@ -77,7 +103,7 @@ function persist(){
  const warning=$("#storageWarning");
  try { localStorage.setItem(KEY,JSON.stringify(data)); }
  catch {
-  warning.textContent="Máy hết chỗ lưu. Thay đổi vừa rồi chỉ còn trong tab này, hãy tải bản sao lưu trước khi đóng trang.";
+  warning.textContent="Thay đổi mới chỉ có trong tab này. Hãy xuất bản sao lưu trước khi đóng trang.";
   warning.hidden=false;
   return false;
  }
@@ -87,33 +113,31 @@ function persist(){
 }
 const toast=s=>{let a=$("#toastHost");a.innerHTML='<div class="toast">'+esc(s)+'</div>';clearTimeout(toast.timer);toast.timer=setTimeout(()=>a.innerHTML="",3600)};
 
+function compareBar(){
+ const selected=[...compareIds].map(find).filter(Boolean);
+ if(!selected.length)return '';
+ return '<div class="compareBar"><span><b>⚖ '+selected.length+'/3 quán</b> đang so sánh</span><div>'+
+ '<button class="btn primary small" data-action="showComparison" '+(selected.length<2?'disabled':'')+'>Xem so sánh</button> '+
+ '<button class="btn small" data-action="clearComparison">Bỏ chọn</button></div></div>';
+}
+function comparison(){
+ const selected=[...compareIds].map(find).filter(Boolean);
+ if(selected.length<2)return toast("Chọn ít nhất 2 quán để so sánh.");
+ showModal('So sánh '+selected.length+' địa điểm','<p class="muted">So sánh món, địa chỉ và mức chi dự trù; giá thực tế có thể thay đổi.</p>'+
+ '<div class="comparisonGrid">'+selected.map(p=>'<div class="comparisonCard"><b>'+esc(p.name)+'</b><span class="sub">📍 '+esc(p.area)+'</span>'+
+ '<p class="sub">'+esc(p.address)+'</p><p><b>Món:</b> '+esc((p.dishes||[]).slice(0,5).join(' · '))+'</p>'+
+ '<p class="price">'+(p.budgetMax?money(p.budgetMin)+' – '+money(p.budgetMax)+'/người':'Chưa có giá')+'</p>'+
+ '<p><a target="_blank" rel="noopener noreferrer" href="'+esc(mapUrl(p))+'">Google Maps</a></p></div>').join('')+'</div>'+
+ '<p class="center"><button class="btn primary" data-action="compareToPlan">＋ Tạo lịch hẹn từ các quán này</button></p>');
+}
+
 function randomIndex(length){
  if(!Number.isSafeInteger(length)||length<1||length>100000)throw Error("Invalid number of choices");
  const bound=Math.floor(4294967296/length)*length,buffer=new Uint32Array(1);
  do{crypto.getRandomValues(buffer)}while(buffer[0]>=bound);
  return buffer[0]%length;
 }
-function shuffled(list){const a=[...list];for(let i=a.length-1;i>0;i--){const j=randomIndex(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
 
-/* ---------- Tiếng ---------- */
-let audio=null;
-function sound(kind,power=1){
- if(data.sound===false||typeof AudioContext==="undefined")return;
- try{
-  audio??=new AudioContext();if(audio.state==="suspended")audio.resume();
-  const t=audio.currentTime,play=(freq,at,len,vol,type="triangle")=>{
-   const o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.setValueAtTime(freq,t+at);
-   g.gain.setValueAtTime(vol,t+at);g.gain.exponentialRampToValueAtTime(.0001,t+at+len);
-   o.connect(g).connect(audio.destination);o.start(t+at);o.stop(t+at+len);
-  };
-  if(kind==="tick"){play(1500+Math.random()*260,0,.028,.05+.07*power,"square");play(320,0,.04,.09*power)}
-  if(kind==="ting"){play(1318,0,.9,.16,"sine");play(1976,.09,1.1,.12,"sine");play(2637,.18,1.2,.08,"sine")}
-  if(kind==="yes"){play(660,0,.12,.09);play(990,.07,.16,.09)}
-  if(kind==="no")play(210,0,.12,.1);
- }catch{/* Không phát được tiếng thì thôi, trò chơi vẫn chạy. */}
-}
-
-/* ---------- Ảnh riêng của người dùng ---------- */
 const PHOTO_DATABASE='happy-meal-local-venue-photos';
 let photosReady=false,photoStoreFailed=false,photoDB=null,personalPhotos=Object.create(null);
 function initPhotoStore(){
@@ -130,36 +154,36 @@ function initPhotoStore(){
     photosReady=true;
     personalPhotos=Object.create(null);
     for(const p of q.result||[])if(typeof p.id==='string'&&/^data:image\/(?:webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(p.src||''))personalPhotos[p.id]=p.src;
-    if(Object.keys(personalPhotos).length)render();
+    render();
    };
   };
- }catch{photoStoreFailed=true;toast('Trình duyệt này không lưu được ảnh riêng.')}
+ }catch{photoStoreFailed=true;toast('Trình duyệt không hỗ trợ lưu ảnh cá nhân.')}
 }
 function photoStorage(id,src,done){
- if(!photoDB)return toast('Trình duyệt chưa cho lưu ảnh trên máy này.');
+ if(!photoDB)return toast('Không thể lưu ảnh trên trình duyệt này. Vui lòng cấp quyền lưu trữ.');
  const tx=photoDB.transaction('photos','readwrite');
  if(src)tx.objectStore('photos').put({id,src});else tx.objectStore('photos').delete(id);
  tx.oncomplete=()=>{
   if(src)personalPhotos[id]=src;else delete personalPhotos[id];
   render();if(done)done();
-  toast(src?'Đã treo ảnh của bạn lên quán này.':'Đã gỡ ảnh của bạn.');
+  toast(src?'Đã lưu ảnh riêng trên thiết bị. Hãy sao lưu JSON để giữ ảnh.':'Đã gỡ ảnh cá nhân.');
  };
- tx.onerror=()=>toast('Không lưu được ảnh, có thể máy đã hết dung lượng.');
+ tx.onerror=()=>toast('Không lưu được ảnh. Thiết bị có thể hết dung lượng.');
 }
 async function photoUpload(file,id){
  if(!file)return;
  if(!['image/png','image/webp','image/jpeg'].includes(file.type)||file.size>8*1024*1024)
-  return toast('Chọn ảnh JPG, PNG hoặc WebP nhỏ hơn 8 MB nhé.');
- if(!photoDB)return toast('Trình duyệt chưa cho lưu ảnh trên máy này.');
+  return toast('Chọn ảnh JPG, PNG hoặc WebP tối đa 8 MB.');
+ if(!photoDB)return toast('Bộ nhớ ảnh chưa sẵn sàng. Kiểm tra quyền lưu trữ của trình duyệt.');
  try{
   const img=await createImageBitmap(file);
   const scale=Math.min(1,1000/img.width,720/img.height);
   const c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale));
   c.getContext('2d').drawImage(img,0,0,c.width,c.height);img.close?.();
   const src=c.toDataURL('image/jpeg',.69);
-  if(src.length>650000)return toast('Ảnh vẫn quá nặng sau khi nén. Bạn chọn ảnh nhỏ hơn nhé.');
+  if(src.length>650000)return toast('Ảnh vẫn quá lớn sau khi nén. Hãy chọn ảnh nhỏ hơn.');
   photoStorage(id,src,()=>detail(id));
- }catch{return toast('Không đọc được ảnh này. Thử một ảnh JPG khác xem.')}
+ }catch{return toast('Không đọc được ảnh này. Hãy thử ảnh JPG khác.')}
 }
 function validPhotos(images){
  return images && typeof images==="object" && !Array.isArray(images) &&
@@ -184,7 +208,7 @@ async function restoreBackup(book,images){
  if(images===undefined||(!("indexedDB" in window)&&Object.keys(images).length===0)){
   localStorage.setItem(KEY,raw);
  }else{
-  if(!photosReady||!photoDB)throw Error("Bộ nhớ ảnh chưa sẵn sàng. Bạn thử lại sau vài giây.");
+  if(!photosReady||!photoDB)throw Error("Bộ nhớ ảnh chưa sẵn sàng. Hãy thử lại.");
   const previous=localStorage.getItem(KEY);
   await new Promise((resolve,reject)=>{
    const tx=photoDB.transaction("photos","readwrite"),store=tx.objectStore("photos");
@@ -193,7 +217,7 @@ async function restoreBackup(book,images){
     if(wroteBook && localStorage.getItem(KEY)===raw){
      if(previous===null)localStorage.removeItem(KEY);else localStorage.setItem(KEY,previous);
     }
-    reject(Error("Không lưu được bản sao. Có thể máy đã hết dung lượng."));
+    reject(Error("Không thể lưu bản sao. Hãy kiểm tra dung lượng trên thiết bị."));
    };
    tx.oncomplete=resolve;
    store.clear();
@@ -210,471 +234,102 @@ async function restoreBackup(book,images){
  window.HappyMealCloud?.changed?.();theme();render();
 }
 
-/* ---------- Kẻ bảng hiệu ---------- */
-const kinds={food:"Ăn no",coffee:"Cà phê",dessert:"Tráng miệng",drinks:"Đồ uống"};
-// Chữ mở đầu hay được kẻ riêng một kiểu trên bảng hiệu
-const LEADS=["Tiệm Trà Sữa","Bún Thịt Nướng","Bún Riêu Gánh","Trái Cây Tô","Bún Bò Huế","Bánh Tráng","Hủ Tiếu","Bún Riêu","Bún Chả","Bún Bò","Bún Đậu","Bánh Canh","Bánh Cuốn","Bánh Ngọt","Bánh Xèo","Bánh Bao","Bánh Flan","Bánh Mì","Bột Chiên","Cơm Niêu","Cơm Tấm","Cơm Gà","Quán Chè","Trà Sữa","Sinh Tố","Kem Dừa","Cà Phê","Lẩu Dê","Dimsum","Tiệm","Quán","Phở","Bún","Cơm","Chè","Kem","Lẩu","Xôi","Bếp","Mì","Ốc"];
-function splitName(name){
- const [main,branch=""]=String(name||"").split(/\s+[—–·]\s+/);
- const lead=LEADS.find(w=>norm(main).startsWith(norm(w)+" "));
- return {lead:lead?main.slice(0,lead.length):"",rest:lead?main.slice(lead.length).trim():main,branch};
-}
-// Tìm cách xuống dòng cho chữ to nhất mà không đè lên tranh. Đơn vị: % bề ngang tấm bảng.
-// top: chỗ chữ bắt đầu; floor: không được thấp hơn; dòng nào thấp hơn artTop thì chỉ rộng tới narrow.
-function fitLines(text,{glyph=.475,top=5,floor=44,artTop=99,wide=87,narrow=50,cap=24,most=3}={}){
- const words=String(text).split(/\s+/).filter(Boolean),upper=glyph>.46;
- const len=l=>[...(upper?l.toUpperCase():l)].reduce((n,c)=>n+(/[MWmw]/.test(c)?1.34:/[ IilÌÍỊ1'’.,&]/.test(c)?.56:1),0)*glyph;
- const cuts=(from,left)=>left===1?[[words.slice(from).join(" ")]]:Array.from({length:Math.max(0,words.length-from-left+1)},(_,k)=>k+1).flatMap(k=>cuts(from+k,left-1).map(r=>[words.slice(from,from+k).join(" "),...r]));
- let best={fs:0,lines:[String(text)]};
- for(let n=1;n<=Math.min(most,words.length);n++)for(const lines of cuts(0,n)){
-  const size=lines.map(len);
-  for(let fs=cap;fs>Math.max(4,best.fs+.2);fs-=.4)if(top+n*fs*1.17<=floor&&size.every((w,i)=>w*fs<=(top+(i+.92)*fs*1.17>artTop?narrow:wide))){best={fs,lines};break}
- }
- return best.fs?best:{fs:5.5,lines:[String(text)]};
-}
-// "Tầng 6, 69 Đồng Khởi" thì phải ghi cả số nhà, chỉ ghi "Tầng 6" thì không ai tìm ra
-// Tên trong dữ liệu ngăn chi nhánh bằng gạch dài, đọc lên thì là dấu phẩy
-const nameOf=p=>String(p?.name||"").replace(/\s+[—–·]\s+/g,", ");
-const streetOf=p=>{const parts=String(p.address||"").split(",").map(s=>s.trim());return /^(tầng|lầu|lô|gian|b\d|l\d|g\d)/i.test(parts[0])&&parts[1]?parts[0]+", "+parts[1]:parts[0]};
-const shortArea=a=>String(a||"").replace("Quận ","Q.");
-function cuisineOf(p){return (p.cuisineTags||[]).find(t=>ART[t])||""}
-function artOf(p){return ART[cuisineOf(p)]||KIND_ART[p.kind]||"com"}
-function paintOf(p){const list=PAINT[artOf(p)]||["trang","lam","do"];return list[hash(p.id)%list.length]}
-function sign(p,{tag="button"}={}){
- const {lead,rest}=splitName(p.name),own=personalPhotos[p.id];
- const file=typeof p.image==="string"&&/^\/venues\/[a-z0-9_-]+\.(?:jpe?g|png|webp)$/i.test(p.image)?"."+p.image:"";
- const photo=typeof own==="string"&&/^data:image\/(?:jpeg|webp|png);base64,/i.test(own)?own:file;
- const huge=!photo&&lead&&lead.length<=4&&rest.length<=20;
- const mid=!photo&&!huge&&hash(p.id+"m")%3===0&&rest.length<=22;
- const fit=huge?fitLines(rest,{glyph:.42,top:35,floor:60,artTop:36,narrow:47,cap:12.5}):photo?fitLines(rest,{floor:32,cap:14}):mid?fitLines(rest,{floor:lead?20:28,cap:16,wide:84}):fitLines(rest,{top:lead?16.8:5.2,floor:46,artTop:32.5});
- const street=streetOf(p);
- const body=(photo?'<img class="s-pic" loading="lazy" decoding="async" src="'+esc(photo)+'" alt="">':'')+
-  '<span class="s-head">'+(lead?'<span class="s-lead">'+esc(lead)+'</span>':'')+'<span class="s-name" style="--fs:'+fit.fs.toFixed(1)+'">'+fit.lines.map(esc).join("<br>")+'</span></span>'+
-  (photo?'':'<span class="s-say">'+esc((p.dishes||[]).slice(0,3).join(", "))+'</span>'+pic(artOf(p),"s-art"))+
-  '<span class="s-foot">'+esc(street)+' · '+esc(shortArea(p.area))+'</span>';
- const cls='sign '+(photo?"photo den":paintOf(p)+(huge?" big":mid?" mid":""));
- return tag==="button"?'<button class="'+cls+'" data-action="details" data-id="'+esc(p.id)+'" aria-label="'+esc(nameOf(p)+", "+p.address)+'">'+body+'</button>'
-  :'<div class="'+cls+'" role="img" aria-label="Bảng hiệu '+esc(nameOf(p))+'">'+body+'</div>';
-}
-document.addEventListener("error",e=>{if(e.target?.matches?.("img.s-pic"))e.target.remove()},true);
-const keepButton=p=>{const on=data.saved.includes(p.id);return '<button class="keep" data-action="save" data-id="'+esc(p.id)+'" aria-pressed="'+on+'" aria-label="Để dành quán '+esc(nameOf(p))+'">'+ico("mark")+'</button>'};
-function placeCard(p,i=0){
- const range=priceRange(p),tilt=((hash(p.id+"t")%9)-4)*.16;
- return '<figure class="shop" style="margin:0;--i:'+i+';--tilt:'+tilt.toFixed(2)+'deg">'+sign(p)+
-  '<figcaption><span class="price">'+(range?esc(range)+'<small>/người</small>':'<small>chưa biết giá</small>')+'</span>'+keepButton(p)+'</figcaption>'+
-  (personalPhotos[p.id]?'<span class="soft">Ảnh bạn thêm</span>':'')+'</figure>';
-}
+const kinds={food:"Ăn uống",coffee:"Cà phê",dessert:"Tráng miệng",drinks:"Đồ uống"};
+const kindEmoji={food:"🍜",coffee:"☕",dessert:"🍧",drinks:"🧋"};
 
-/* ---------- Khung trang ---------- */
+function venueImage(place){
+ const stored=personalPhotos[place.id];
+ const path=typeof place.image==="string"&&/^\/venues\/[a-z0-9_-]+\.(?:jpe?g|png|webp)$/i.test(place.image)?"."+place.image:"";
+ const src=typeof stored==='string'&&/^data:image\/(?:jpeg|webp|png);base64,/i.test(stored)?stored:path;
+ if(!src)return '<div class="placeArt compact"><span class="area">'+esc(place.area)+'</span><a class="photoMapLink" href="'+esc(mapUrl(place))+'" target="_blank" rel="noopener noreferrer">Xem trên Maps ↗</a></div>';
+ const label=stored?"Ảnh bạn thêm":src?"Ảnh đúng địa điểm":"Chưa có ảnh";
+ return '<div class="placeArt'+(src?' withPhoto':'')+'">'+(src?'<img class="venuePhoto" loading="lazy" decoding="async" src="'+esc(src)+'" alt="Ảnh '+esc(place.name)+'">':'<span class="placeholderPhoto">'+(kindEmoji[place.kind]||"🍲")+'</span>')+'<span class="photoCaption">'+label+'</span><small>'+esc(place.area)+'</small><a class="photoMapLink" href="'+esc(mapUrl(place))+'" target="_blank" rel="noopener noreferrer">📷 Google Maps</a></div>';
+}
+document.addEventListener("error",e=>{if(e.target?.matches?.("img.venuePhoto")){const parent=e.target.parentElement;parent.classList.add("photoUnavailable");e.target.remove();parent.insertAdjacentHTML("afterbegin",'<span class="placeholderPhoto" aria-hidden="true">📍</span>');parent.querySelector(".photoCaption").textContent="Không tải được ảnh";}},true);
+
 const option=(values,value)=>values.map(([v,t])=>'<option value="'+esc(v)+'"'+(String(v)===String(value)?' selected':'')+'>'+esc(t)+'</option>').join('');
-const pick=(id,label,values,value,idle="")=>'<label class="pick'+(String(value)!==String(idle)?' set':'')+'"><span aria-hidden="true">'+esc((values.find(([v])=>String(v)===String(value))||values[0])[1])+'</span><select id="'+id+'" aria-label="'+esc(label)+'">'+option(values,value)+'</select></label>';
 function load(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&typeof x==="object")data={...empty(),...x}}catch{};if(!Array.isArray(data.customPlaces))data.customPlaces=[];if(!Array.isArray(data.saved))data.saved=[];if(!Array.isArray(data.favorites))data.favorites=[];if(!Array.isArray(data.plans))data.plans=[];if(!data.notes||typeof data.notes!=="object")data.notes={};theme()}
 function isDark(){return data.theme==="dark"||(data.theme==="system"&&matchMedia("(prefers-color-scheme: dark)").matches)}
-function theme(){const dark=isDark(),b=$("#themeToggle");document.documentElement.classList.toggle("dark",dark);b.innerHTML=ico(dark?"sun":"moon");b.title=b.ariaLabel=dark?"Chuyển sang ban ngày":"Chuyển sang ban đêm"}
-const isBook=t=>t==="saved"||t==="favorites";
-function render(){
- $("#homeIntro").hidden=tab!=="explore";
- $("#tabs").innerHTML=MENU.map(([id,label,icon])=>{const on=tab===id||id==="saved"&&isBook(tab);return '<button class="tab '+(on?'on':'')+'" data-tab="'+id+'"'+(on?' aria-current="page"':'')+'>'+ico(icon)+label+'</button>'}).join("");
- if(tab==="explore")$("#homeIntro").innerHTML=intro();
- $("#app").innerHTML=tab==="explore"?explore():tab==="saved"?savedPage():tab==="favorites"?favorites():tab==="wheel"?(wheelView==="duel"?duelPage():wheel()):tab==="plans"?plans():settings();
+function theme(){const dark=isDark();document.documentElement.classList.toggle("dark",dark);$("#themeToggle").textContent=dark?"☀️ Sáng":"🌙 Tối";$("#themeToggle").title=dark?"Chuyển sang giao diện sáng":"Chuyển sang giao diện tối"}
+function render(){$("#homeIntro").hidden=tab!=="explore";$("#stats").hidden=tab!=="explore";const list=all();$("#tabs").innerHTML=MENU.map(([id,label])=>'<button class="tab '+(tab===id?'on':'')+'" data-tab="'+id+'" aria-current="'+(tab===id?"page":"false")+'">'+label+'</button>').join("");$("#stats").innerHTML='<span><strong>'+list.length+'</strong> địa điểm</span><span><strong>5</strong> khu vực</span><span><strong>'+data.saved.length+'</strong> quán đã lưu</span><span><strong>'+data.favorites.length+'</strong> món yêu thích</span>';
+ $("#app").innerHTML=tab==="explore"||tab==="saved"?explore(tab==="saved"):tab==="favorites"?favorites():tab==="wheel"?wheel():tab==="plans"?plans():tab==="cloud"?cloudPanel():settings();
+ updateSyncButton();
 }
-const HASH={explore:"",wheel:"#chon",saved:"#so",favorites:"#mon",plans:"#hen",settings:"#cai-dat"};
-function go(id,{push=true}={}){
- tab=id==="cloud"?"settings":HASH[id]===undefined?"explore":id;pageSize=24;
- if(push&&typeof history!=="undefined"&&typeof location!=="undefined")history.pushState({tab},"",HASH[tab]||location.pathname+location.search);
- render();
- if(typeof scrollTo==="function")scrollTo(0,0);
+function updateSyncButton(){
+ const sync=window.HappyMealCloud?.view?.();
+ const button=$("#syncTopButton");
+ if(button)button.textContent=sync?.phase==="synced"?"☁ Đã lưu":sync?.phase==="offline"?"☁ Ngoại tuyến":sync?.configured&&!sync.user?"☁ Đăng nhập":"☁ Đồng bộ";
 }
-
-/* ---------- Tìm quán ---------- */
-const PEOPLE=[[1,"Mình tôi"],[2,"Hai đứa"],[3,"Ba đứa"],[4,"Bốn đứa"],[5,"Năm đứa"],[6,"Sáu đứa"]];
-const BUDGETS=[30000,50000,70000,100000,150000,200000,300000,500000,1000000,2000000];
-function intro(){
- return '<div><h1>'+partOfDay().ask+'</h1><p class="say">'+
-  pick("people","Số người đi ăn",PEOPLE,filters.people,2)+' cầm theo '+
-  pick("budget","Tổng số tiền tối đa",[["","bao nhiêu cũng được"],...BUDGETS.filter(n=>String(n)===String(filters.budget)||all().some(p=>p.budgetMax&&p.budgetMax*filters.people<=n)).map(n=>[n,money(n)])],filters.budget)+', đi '+
-  pick("area","Khu vực",[["","quận nào cũng được"],...AREAS.map(a=>[a,a])],filters.area)+', muốn '+
-  pick("kind","Loại quán",[["","ăn gì cũng được"],...Object.entries(kinds).map(([k,v])=>[k,v.toLowerCase()])],filters.kind)+'.</p></div>'+
-  '<button class="lazy" data-tab="wheel"><span class="disc">'+wheelSvg(HOURS[4].likes.slice(0,8).map(id=>({title:""})))+'</span><b>Khó quá thì quay đại</b></button>';
-}
-// Gõ có dấu thì tìm đúng dấu ("chè" không ra "chẽm"), gõ không dấu thì từ nào khớp trọn đứng trước
-function seek(list,query){
- const flat=s=>" "+s.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]+/gu," ").trim()+" ",q=flat(query),plain=norm(q);
- if(q===" ")return list;
- const rows=list.map(p=>[p,flat([p.name,p.address,p.area,...(p.dishes||[]),...(p.cuisineTags||[]).map(t=>CUISINES[t]||"")].join(" "))]);
- if(q!==plain){const exact=rows.filter(([,t])=>t.includes(q.trimEnd()));if(exact.length)return exact.map(r=>r[0])}
- return rows.filter(([,t])=>norm(t).includes(plain.trimEnd())).sort((a,b)=>norm(b[1]).includes(plain)-norm(a[1]).includes(plain)).map(r=>r[0]);
-}
-function matches(){
- let list=all().filter(p=>AREAS.includes(p.area)&&(!filters.area||p.area===filters.area)&&(!filters.kind||p.kind===filters.kind)&&(!filters.cuisine||(p.cuisineTags||[]).includes(filters.cuisine))&&(!filters.budget||((p.budgetMax||Infinity)*filters.people<=Number(filters.budget))));
- if(filters.q)list=seek(list,filters.q);
- if(cheapFirst)return list.sort((a,b)=>(a.budgetMax||Infinity)-(b.budgetMax||Infinity)||a.name.localeCompare(b.name,"vi"));
- // Mỗi ngày con phố xếp lại một kiểu, món hợp giờ này đứng trước
- const likes=filters.cuisine?[]:partOfDay().likes,today=dayKey();
- if(filters.q)return list;
- const rank=p=>((p.cuisineTags||[]).some(t=>likes.includes(t))?0:1)+hash(p.id+today)/4294967296;
- return list.map(p=>[rank(p),p]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
-}
-function results(fresh=true){
- const list=matches(),filtered=filters.q||filters.area||filters.kind||filters.cuisine||filters.budget;
- $("#count").textContent=list.length?list.length+" quán":"Không có quán nào";
- if($("#resetFilters"))$("#resetFilters").hidden=!filtered;
- return streetHtml(list,fresh);
-}
-function streetHtml(list,fresh=true){
- return list.length?'<div class="street'+(fresh?' fresh':'')+'">'+list.slice(0,pageSize).map(placeCard).join("")+'</div>'+(pageSize<list.length?'<p class="center"><button class="btn big" id="more">Đi tiếp, còn '+(list.length-pageSize)+' quán</button></p>':'')
-  :'<div class="empty">'+pic("com")+'<p>Khu này chưa có quán nào như vậy. Nới số tiền, đổi quận, hoặc thêm quán bạn biết.</p><div class="row"><button class="btn primary" id="resetFilters2">Bỏ hết điều kiện</button><button class="btn" data-action="newplace">Thêm quán</button></div></div>';
-}
-function explore(){
- const list=matches();
- const candidatePlaces=all().filter(p=>AREAS.includes(p.area)&&(!filters.area||p.area===filters.area)&&(!filters.kind||p.kind===filters.kind));
+function explore(saved=false){let list=all().filter(p=>(saved||AREAS.includes(p.area))&&(!saved||data.saved.includes(p.id))&&(!filters.area||p.area===filters.area)&&(!filters.kind||p.kind===filters.kind)&&(!filters.cuisine||(p.cuisineTags||[]).includes(filters.cuisine))&&(!filters.budget||((p.budgetMax||Infinity)*filters.people<=Number(filters.budget))));
+ if(filters.q){const q=norm(filters.q);list=list.filter(p=>norm([p.name,p.address,p.area,...(p.dishes||[]),...(p.tags||[])].join(" ")).includes(q))}
+ // Với các món uống/ngọt, đưa lựa chọn giá sinh viên lên trước thay vì các quán đắt ở trung tâm.
+ if(!saved&&["dessert","coffee","drinks"].includes(filters.kind))list.sort((a,b)=>(a.budgetMax||Infinity)-(b.budgetMax||Infinity)||a.name.localeCompare(b.name,"vi"));
+ const candidatePlaces=all().filter(p=>(saved||AREAS.includes(p.area))&&(!saved||data.saved.includes(p.id))&&(!filters.area||p.area===filters.area)&&(!filters.kind||p.kind===filters.kind));
  const available=new Set(candidatePlaces.flatMap(p=>p.cuisineTags||[]));
- const likes=partOfDay().likes;
- const choices=filters.kind?KIND_CUISINES[filters.kind]:[...likes,...ALL_POPULAR,...Object.values(KIND_CUISINES).flat()];
- const cuisines=[...new Set(choices)].filter(id=>CUISINES[id]&&id!=="khac"&&(available.has(id)||id===filters.cuisine));
- const title=filters.kind==="dessert"?"Hôm nay muốn ăn món ngọt gì?":filters.kind==="coffee"?"Hôm nay uống cà phê gì?":filters.kind==="drinks"?"Hôm nay muốn uống gì?":"Thèm món nào thì bấm món đó";
- const filtered=filters.q||filters.area||filters.kind||filters.cuisine||filters.budget;
- return '<p class="dish-title" id="dishTitle">'+esc(title)+'</p>'+
- '<div class="dishes" role="group" aria-labelledby="dishTitle"><button class="dish all'+(filters.cuisine?'':' on')+'" data-cuisine="" aria-pressed="'+!filters.cuisine+'">Món nào cũng được</button>'+
- cuisines.map(id=>'<button class="dish'+(filters.cuisine===id?' on':'')+'" data-cuisine="'+id+'" aria-pressed="'+(filters.cuisine===id)+'">'+pic(ART[id]||"com","")+esc(CUISINES[id])+'</button>').join("")+'</div>'+
- '<div class="finder"><label class="search">'+ico("search")+'<input class="input" id="search" type="search" enterkeyhint="search" autocomplete="off" aria-label="Tìm tên quán, món hoặc tên đường" placeholder="Tên quán, món, tên đường" value="'+esc(filters.q)+'"></label>'+
- '<span class="count" id="count" role="status">'+(list.length?list.length+' quán':'Không có quán nào')+'</span>'+
- '<button class="btn" id="cheap" aria-pressed="'+cheapFirst+'">'+(cheapFirst?'Đang xếp rẻ trước':'Xếp rẻ trước')+'</button>'+
- '<button class="btn bare" id="resetFilters"'+(filtered?'':' hidden')+'>Bỏ hết điều kiện</button></div>'+
- '<div id="found">'+streetHtml(list)+'</div>'+compareBar();
+ const choices=filters.kind?KIND_CUISINES[filters.kind]:(ALL_POPULAR.concat(Object.values(KIND_CUISINES).flat()));
+ const cuisines=[...new Set(choices)].filter(id=>CUISINES[id]&&(available.has(id)||id===filters.cuisine));
+ const title=filters.kind==="dessert"?"Hôm nay muốn ăn món ngọt gì?":filters.kind==="coffee"?"Hôm nay uống cà phê gì?":filters.kind==="drinks"?"Hôm nay muốn uống gì?":"Hôm nay muốn ăn món gì?";
+ const budgetOptions=[30000,50000,70000,100000,150000,200000,300000,500000,1000000];
+ return '<div class="sectionHead"><h2>'+(saved?"Quán đã lưu":"Khám phá quán ăn")+'</h2><button class="btn tonal" data-action="newplace">＋ Tự thêm quán</button></div>'+
+ '<div class="filters">'+
+ '<label class="field"><span>Tìm tên quán hoặc món</span><input class="input" id="search" placeholder="Cơm tấm, bún bò, tên đường..." value="'+esc(filters.q)+'"></label>'+
+ '<label class="field"><span>Khu vực</span><select class="input" id="area">'+option([["","Cả 5 khu vực"],...AREAS.map(a=>[a,a])],filters.area)+'</select></label>'+
+ '<label class="field"><span>Loại địa điểm</span><select class="input" id="kind">'+option([["","Tất cả"],...Object.entries(kinds)],filters.kind)+'</select></label>'+
+ '<label class="field"><span>Ngân sách tối đa</span><select class="input" id="budget">'+option([["","Mọi mức"],...budgetOptions.map(n=>[n,money(n)])],filters.budget)+'</select></label></div>'+
+ '<div class="sectionHead"><span class="muted">'+list.length+' địa điểm phù hợp · Mức chi dự trù</span><div><button class="btn small" id="people" title="Đổi số người">👫 '+filters.people+' người</button> <button class="btn small" id="resetFilters">Xóa lọc</button></div></div>'+
+ '<div class="cuisine-title">'+esc(title)+'</div><div class="chips'+(chipsExpanded?" expanded":"")+'"><button class="chip '+(!filters.cuisine?'on':'')+'" data-cuisine="">'+(filters.kind==="dessert"?"Mọi món ngọt":filters.kind==="drinks"?"Mọi đồ uống":"Mọi món")+'</button>'+cuisines.map(id=>'<button class="chip '+(filters.cuisine===id?'on':'')+'" data-cuisine="'+id+'">'+esc(CUISINES[id])+'</button>').join("")+(cuisines.length>6?'<button class="chip moreChips" id="moreChips" aria-expanded="'+chipsExpanded+'">'+(chipsExpanded?'Thu gọn':'Thêm nhóm món')+'</button>':'')+'</div>'+compareBar()+
+ (list.length?'<div class="catalog">'+list.slice(0,pageSize).map(placeCard).join("")+'</div>'+(pageSize<list.length?'<p class="center"><button class="btn tonal" id="more">Xem thêm địa điểm ('+(list.length-pageSize)+' còn lại)</button></p>':""):'<div class="empty">Chưa có quán phù hợp. Thử bỏ bớt điều kiện hoặc thêm quán bạn thích.</div>');
 }
-function compareBar(){
- const selected=[...compareIds].map(find).filter(Boolean);
- if(!selected.length)return '';
- return '<div class="compareBar"><b>'+selected.length+'/3 quán đang lên bàn cân</b><div class="row">'+
- '<button class="btn" data-action="showComparison" '+(selected.length<2?'disabled':'')+'>'+(selected.length<2?'Chọn thêm một quán':'Cân thử')+'</button>'+
- '<button class="btn bare" data-action="clearComparison">Bỏ xuống</button></div></div>';
-}
-function comparison(){
- const selected=[...compareIds].map(find).filter(Boolean);
- if(selected.length<2)return toast("Chọn ít nhất 2 quán để cân.");
- const low=Math.min(...selected.map(p=>p.budgetMax||Infinity)),only=selected.filter(p=>p.budgetMax===low).length===1;
- showModal('Đi quán nào hơn?','<div class="comparisonGrid">'+selected.map(p=>'<div class="comparisonCard">'+sign(p,{tag:"div"})+
- '<p class="price">'+(priceRange(p)||'Chưa biết giá')+(only&&p.budgetMax===low?'<span class="cheap">rẻ nhất</span>':'')+'</p><p><b>'+esc(nameOf(p))+'</b></p><p>'+esc((p.dishes||[]).slice(0,5).join(', '))+'</p>'+
- '<p class="soft">'+esc(p.address)+'</p><p><a target="_blank" rel="noopener noreferrer" href="'+esc(mapUrl(p))+'">Xem trên Google Maps</a></p></div>').join('')+'</div>'+
- '<p class="row" style="margin-top:22px"><button class="btn primary" data-action="compareToPlan">Tạo lịch hẹn, đi hết luôn</button></p>');
-}
-
-/* ---------- Vòng quay kẹo kéo ---------- */
-const SLICE=[["#cf2a1e","#fff"],["#fffdf6","#1c2b33"],["#0b4ea2","#fff"],["#ffc72c","#3a1c0a"],["#0a6f3a","#fff"],["#f7b7c9","#5a1230"]];
-function wheelSvg(items,id=""){
- const n=items.length,step=360/Math.max(n,1),at=(deg,r)=>{const a=(deg-90)*Math.PI/180;return (200+r*Math.cos(a)).toFixed(1)+" "+(200+r*Math.sin(a)).toFixed(1)};
- const color=i=>SLICE[n%6===1&&i===n-1&&n>1?3:i%6],size=n>12?14:n>8?16:18.5,nails=n*nailsPer(n);
- let s='<svg viewBox="0 0 400 400"'+(id?' id="'+id+'" style="transform:rotate('+spins.toFixed(2)+'deg)"':'')+' aria-hidden="true"><circle cx="200" cy="200" r="198" fill="#4a2314"/><circle cx="200" cy="200" r="191" fill="#8a4a22"/>';
- if(n<2)s+='<circle cx="200" cy="200" r="174" fill="'+SLICE[n?0:1][0]+'"/>';
- else items.forEach((it,i)=>{s+='<path d="M200 200 L'+at(i*step,174)+' A174 174 0 '+(step>180?1:0)+' 1 '+at((i+1)*step,174)+' Z" fill="'+color(i)[0]+'"/>'});
- items.forEach((it,i)=>{const t=it.title.length>18?it.title.slice(0,17).trim()+"…":it.title;if(t)s+='<text transform="rotate('+((i+.5)*step).toFixed(2)+' 200 200) translate(200 37) rotate(90)" dominant-baseline="central" font-family="Barlow,sans-serif" font-weight="700" font-size="'+size+'" fill="'+(n<2?"#fff":color(i)[1])+'">'+esc(t)+'</text>'});
- for(let k=0;k<nails;k++){const [x,y]=at(k*360/nails,183).split(" ");s+='<circle cx="'+x+'" cy="'+y+'" r="4.6" fill="#ffd979" stroke="#4a2314" stroke-width="1.6"/>'}
- return s+'<circle cx="200" cy="200" r="31" fill="#4a2314"/><circle cx="200" cy="200" r="25" fill="#ffc72c"/><circle cx="200" cy="200" r="8" fill="#4a2314"/></svg>';
-}
-const nailsPer=n=>n<4?5:n<7?3:n<10?2:1;
-function dishPool(){
- const count=id=>catalog.filter(p=>(p.cuisineTags||[]).includes(id)).length;
- const good=Object.keys(CUISINES).filter(id=>id!=="khac"&&id!=="do-uong"&&count(id)>=3),likes=partOfDay().likes;
- return shuffled([...shuffled(good.filter(id=>likes.includes(id))).slice(0,6),...shuffled(good.filter(id=>!likes.includes(id)))].slice(0,10));
-}
-const mine=()=>data.favorites.filter(f=>f.enabled);
-const wheelSource=()=>wheelFrom||(mine().length>=2?"mine":"dishes");
-function wheelItems(){
- const from=wheelSource();
- if(from==="mine")return mine().map(f=>({id:f.id,title:f.title,type:"mine"}));
- if(!wheelPool.length||wheelPool.from!==from){wheelPool=from==="places"?shuffled(matches()).slice(0,10).map(p=>p.id):dishPool();wheelPool.from=from}
- return from==="places"?wheelPool.map(find).filter(Boolean).map(p=>({id:p.id,title:splitName(p.name).lead&&splitName(p.name).rest.length<5?splitName(p.name).lead+" "+splitName(p.name).rest:splitName(p.name).rest,type:"place"}))
-  :wheelPool.map(id=>({id,title:CUISINES[id],type:"dish"}));
-}
-const helpTabs=()=>'<div class="pages"><button class="page-tab'+(wheelView==="wheel"?' on':'')+'" data-view="wheel">Vòng quay</button><button class="page-tab'+(wheelView==="duel"?' on':'')+'" data-view="duel">Hai đứa cùng chọn</button></div>';
+function placeCard(p){const isSaved=data.saved.includes(p.id);return '<article class="place">'+venueImage(p)+'<div class="placeBody"><div class="placeName">'+esc(p.name)+'</div><div class="sub">📍 '+esc(p.address)+'</div><div class="tags">'+(p.cuisineTags||[]).slice(0,3).map(x=>'<span class="tag">'+esc(CUISINES[x]||x)+'</span>').join("")+'</div><div class="sub">'+esc((p.dishes||[]).slice(0,3).join(" · "))+'</div><div class="price">'+(p.budgetMax?money(p.budgetMin)+" – "+money(p.budgetMax)+" / người":"Chưa có giá")+'</div><div class="placeActions"><button class="btn small tonal" data-action="details" data-id="'+esc(p.id)+'">Chi tiết</button><button class="btn small" data-action="save" data-id="'+esc(p.id)+'">'+(isSaved?'✓ Đã lưu':'♡ Lưu quán')+'</button><button class="btn small" aria-pressed="'+compareIds.has(p.id)+'" data-action="compare" data-id="'+esc(p.id)+'">'+(compareIds.has(p.id)?'✓ So sánh':'⚖ So sánh')+'</button><button class="btn small" data-action="planadd" data-id="'+esc(p.id)+'">＋ Lịch hẹn</button></div></div></article>'}
+function favorites(){return '<div class="sectionHead"><h2>Món mình thích 💗</h2><button class="btn primary" data-action="newfavorite">＋ Thêm món</button></div><p class="muted">Thêm món hay ăn, kể cả món tự nấu. Bật “Tham gia quay” để đưa vào vòng quay.</p><div class="card">'+(data.favorites.length?data.favorites.map(f=>'<div class="itemRow"><div><b>'+esc(f.title)+'</b><small>'+esc(f.category||"Món chính")+' · '+esc(find(f.placeId)?.name||"Không gắn quán")+(f.often?' · Hay ăn':'')+'</small><div class="sub">'+esc(f.note||"")+'</div></div><div class="itemActions"><label class="sub"><input type="checkbox" data-enabled="'+esc(f.id)+'" '+(f.enabled?'checked':'')+'> Quay</label><button class="btn small" data-action="editfavorite" data-id="'+esc(f.id)+'">Sửa</button><button class="btn small" data-action="removefavorite" data-id="'+esc(f.id)+'">Xóa</button></div></div>').join(""):'<p class="muted">Chưa có món yêu thích. Hãy thêm món đầu tiên!</p>')+'</div>'}
 function wheel(){
- const items=wheelItems(),from=wheelSource(),n=items.length;
- const source=(id,label,ok=true)=>'<button data-source="'+id+'" aria-pressed="'+(from===id)+'"'+(ok?'':' disabled')+'>'+label+'</button>';
- return helpTabs()+'<div class="fair"><div><div class="board'+(isSpinning?' busy':'')+'" id="board"><svg class="flap" id="flap" viewBox="0 0 34 62" aria-hidden="true"><path d="M17 60 5 14C2 5 32 5 29 14Z" fill="#fffdf6" stroke="#4a2314" stroke-width="3" stroke-linejoin="round"/><circle cx="17" cy="11" r="5" fill="#cf2a1e" stroke="#4a2314" stroke-width="2.4"/></svg>'+wheelSvg(items,"wheelDisk")+'</div>'+
- '<p class="center" style="margin-top:22px"><button class="btn primary big" id="spin" '+(isSpinning||!n?'disabled':'')+'>Quay</button></p></div>'+
- '<div class="stack"><div id="wheelResult" class="verdict" role="status" aria-live="polite">'+verdictHtml()+'</div>'+
- '<div><p class="dish-title" style="margin-top:0">Trên vòng đang có</p><div class="src">'+source("dishes","Món dễ gặp")+source("mine","Món ruột ("+mine().length+")",mine().length>0)+source("places","Quán đang lọc")+(from==="duel"?source("duel","Món hai đứa chọn"):"")+'</div></div>'+
- '<ul class="in-wheel">'+items.map(it=>'<li><span>'+esc(it.title)+'</span><button class="icon-btn" data-action="dropslice" data-id="'+esc(it.id)+'" aria-label="Bỏ '+esc(it.title)+' khỏi vòng">'+ico("x")+'</button></li>').join('')+'</ul>'+
- '<div class="row">'+(from==="mine"?'<button class="btn" data-action="newfavorite">Thêm món ruột</button>':from==="duel"?'':'<button class="btn" id="reshuffle">Đổi mấy lựa chọn khác</button>')+
- '<button class="btn bare" id="mute">'+(data.sound===false?'Bật tiếng lách cách':'Tắt tiếng')+'</button></div></div></div>';
+ const active=data.favorites.filter(f=>f.enabled),res=data.lastWinner?data.favorites.find(f=>f.id===data.lastWinner):null;
+ const count=active.length,sector=count?360/count:360,colors=['#a2d4b1','#f3d8a4','#91c9ce','#f7ae9c','#b0c2f0','#d6b2d6'];
+ const segments=active.map((item,i)=>colors[i%colors.length]+' '+(i*sector)+'deg '+((i+1)*sector)+'deg').join(',');
+ const fill=count>1?'conic-gradient('+segments+')':count===1?'#a2d4b1':'linear-gradient(135deg,#a2d4b1,#f3d8a4)';
+ return '<div class="two"><div class="card center"><h2>Hôm nay ăn món gì? 🎡</h2><p class="muted">'+count+' món đang tham gia quay</p>'+
+ '<div class="wheelArea"><span class="wheelPointer" aria-hidden="true">▼</span><div class="wheel" id="wheelDisk" style="background:'+fill+';transform:rotate('+spins+'deg)"><div class="wheelCenter">🍴</div></div></div>'+
+ '<button class="btn primary" id="spin" '+(isSpinning||!count?'disabled':'')+'>'+(isSpinning?'Đang quay…':'🎲 Quay chọn món')+'</button>'+
+ '<div id="wheelResult" role="status" aria-live="polite" class="card" style="margin-top:16px">'+(isSpinning?'Đang chọn món…':res?'Kết quả gần nhất: <b>'+esc(res.title)+'</b>'+(res.placeId&&find(res.placeId)?' · '+esc(find(res.placeId).name):''):'Bấm quay để chọn ngẫu nhiên. Mỗi món có cơ hội như nhau.')+'</div></div>'+
+ '<div class="card"><h3>Danh sách tham gia</h3><p class="muted">Mỗi phần màu ứng với một món, kim ▼ chỉ món được chọn. Bỏ món đã ăn để không quay lại món đó.</p>'+
+ '<div class="wheelLegend">'+active.map((item,i)=>'<div class="wheelLegendItem"><span class="wheelLegendDot" style="background:'+colors[i%colors.length]+'"></span><span>'+esc(item.title)+'</span><button class="btn small" data-action="disable" data-id="'+esc(item.id)+'">Bỏ</button></div>').join('')+'</div>'+
+ (!count?'<p>Chưa có món bật tham gia. Vào Món yêu thích để thêm món.</p>':'')+
+ '<p><button class="btn tonal" data-action="switchtab" data-id="favorites">Quản lý món yêu thích</button></p></div></div>';
 }
-function guessArt(title,category=""){
- const t=norm(title),id=Object.keys(CUISINES).sort((a,b)=>CUISINES[b].length-CUISINES[a].length).find(k=>t.includes(norm(CUISINES[k]).replace(/^mon /,"")));
- return ART[id]||{"Đồ uống":"tra-sua","Tráng miệng":"che","Ăn vặt":"an-vat"}[category]||"com";
-}
-function verdictHtml(){
- if(!verdict){
-  const last=data.lastWinner&&data.favorites.find(f=>f.id===data.lastWinner);
-  return '<h1>Để vòng quay quyết</h1><p class="lede">Vuốt vòng gỗ hoặc bấm Quay. '+(last?'Lần trước trúng <b>'+esc(last.title)+'</b>.':'Trúng gì ăn đó, không được cãi.')+'</p>';
- }
- const nag=spinRow>=5?'Quay hoài không đói hả?':spinRow>=3?'Ba lượt rồi đó. Lượt này ăn thiệt nha.':'';
- let main='';
- if(verdict.type==="place"){const p=find(verdict.id);if(!p)return '';main=placeCard(p)+'<div class="row"><a class="btn primary" href="'+esc(mapUrl(p))+'" target="_blank" rel="noopener noreferrer">Đi thôi, chỉ đường</a><button class="btn" data-action="planadd" data-id="'+esc(p.id)+'">Hẹn ở đây</button></div>'}
- else{
-  const f=verdict.type==="mine"?data.favorites.find(x=>x.id===verdict.id):null,p=f&&find(f.placeId),art=f?guessArt(f.title,f.category):ART[verdict.id]||"com";
-  const count=f?0:catalog.filter(x=>(x.cuisineTags||[]).includes(verdict.id)).length;
-  main='<div class="big-dish">'+pic(art)+'<div><h2>'+esc(f?f.title:CUISINES[verdict.id]||"")+'!</h2><p>'+(p?'Ở '+esc(nameOf(p))+'.':f?esc(f.note||'Tự nấu hay ra quán đều được.'):count+' quán có món này.')+'</p></div></div>'+
-  '<div class="row">'+(p?'<button class="btn primary" data-action="details" data-id="'+esc(p.id)+'">Xem quán</button>':f?'':'<button class="btn primary" data-cuisine="'+esc(verdict.id)+'">Xem '+count+' quán</button>')+'</div>';
- }
- return main+(nag?'<p class="lede">'+nag+'</p>':'');
-}
-// push: độ mỗi mili giây khi người dùng vuốt vòng, bỏ trống khi bấm nút
-function spin(push){
- if(isSpinning)return;
- const items=wheelItems();if(!items.length)return;
- const index=randomIndex(items.length),winner=items[index],step=360/items.length;
- const finish=()=>{
-  if(winner.type==="mine"){data.lastWinner=winner.id;persist()}
-  isSpinning=false;spinTimeout=null;spinRow++;verdict=winner;sound("ting");
-  if(tab==="wheel"&&wheelView==="wheel"){$("#wheelResult").innerHTML=verdictHtml();$("#spin").disabled=false;$("#spin").textContent="Quay lại";$("#board")?.classList.toggle("busy",false)}
-  else toast("Vòng quay chọn "+winner.title);
- };
- isSpinning=true;if($("#spin"))$("#spin").disabled=true;
- $("#board")?.classList.toggle("busy",true);
- const inside=.14+.72*Math.random(),rest=((360-(index+inside)*step)%360+360)%360,dir=push<0?-1:1;
- const speed=Math.min(3.4,Math.max(1.05,Math.abs(push||0)||1.5+Math.random()*.5));
- const from=spins,want=speed*4700/3;let to=Math.floor(from/360)*360+rest;
- if(dir>0)while(to<from+want)to+=360;else while(to>from-want)to-=360;
- const time=3*Math.abs(to-from)/speed;
- spins=to;
- if(calm()){const disk=$("#wheelDisk");if(disk)disk.style.transform="rotate("+to+"deg)";finish();return}
- spinTimeout=setTimeout(finish,time+60);
- if(typeof requestAnimationFrame==="undefined")return;
- const gap=360/(items.length*nailsPer(items.length));let start=0,nail=Math.floor(from/gap),bend=0;
- const frame=now=>{
-  start||=now;const t=Math.min(1,(now-start)/time),angle=from+(to-from)*(1-(1-t)**3),fast=(1-t)**2;
-  const disk=$("#wheelDisk"),flap=$("#flap");
-  if(disk)disk.style.transform="rotate("+angle.toFixed(2)+"deg)";
-  const k=Math.floor(angle/gap);if(k!==nail){nail=k;bend=1;if(disk)sound("tick",fast)}
-  bend*=.8;if(flap)flap.style.transform="rotate("+(-dir*bend*(12+16*fast)).toFixed(1)+"deg)";
-  if(t<1)requestAnimationFrame(frame);
- };
- requestAnimationFrame(frame);
-}
-let hold=null;
-document.addEventListener("pointerdown",e=>{
- const board=e.target.closest?.("#board");if(!board||isSpinning||e.button>0)return;
- const r=board.querySelector("#wheelDisk").parentElement.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.bottom-r.width/2;
- const angle=ev=>Math.atan2(ev.clientY-cy,ev.clientX-cx)*180/Math.PI;
- hold={last:angle(e),trail:[],angle,id:e.pointerId};board.setPointerCapture?.(e.pointerId);
-});
-document.addEventListener("pointermove",e=>{
- if(!hold||e.pointerId!==hold.id)return;
- const a=hold.angle(e);let d=a-hold.last;if(d>180)d-=360;if(d<-180)d+=360;
- hold.last=a;spins+=d;hold.trail.push([e.timeStamp,d]);if(hold.trail.length>8)hold.trail.shift();
- const disk=$("#wheelDisk");if(disk)disk.style.transform="rotate("+spins.toFixed(2)+"deg)";
-});
-const letGo=e=>{
- if(!hold||e.pointerId!==hold.id)return;
- const recent=hold.trail.filter(([t])=>e.timeStamp-t<120),moved=recent.reduce((s,[,d])=>s+d,0),span=recent.length>1?Math.max(16,recent.at(-1)[0]-recent[0][0]):0;
- hold=null;if(span&&Math.abs(moved/span)>.12)spin(moved/span);
-};
-document.addEventListener("pointerup",letGo);document.addEventListener("pointercancel",letGo);
+function plans(){return '<div class="sectionHead"><h2>Lịch hẹn 🗓️</h2><button class="btn primary" data-action="newplan">＋ Tạo buổi hẹn</button></div><p class="muted">Mỗi kế hoạch gồm tối đa 5 địa điểm. Chi phí dự trù cho hai người dựa trên mức cao của từng quán.</p><div class="two">'+(data.plans.length?data.plans.map(plan=>'<div class="card"><h3>'+esc(plan.title)+'</h3><div class="sub">🗓 '+esc(plan.date||'Chưa chọn ngày')+' · '+esc(plan.time||'')+'</div><div class="stack">'+(plan.stops||[]).map((st,i)=>'<p>📍 '+esc(st.time||'')+' · '+esc(find(st.placeId)?.name||'Quán không còn trong danh mục')+'</p>').join("")+'</div><div class="price">Tổng dự trù: '+money((plan.stops||[]).reduce((s,st)=>s+(find(st.placeId)?.budgetMax||0)*2,0))+'</div><div class="placeActions"><button class="btn small tonal" data-action="route" data-id="'+esc(plan.id)+'">Google Maps</button><button class="btn small" data-action="editplan" data-id="'+esc(plan.id)+'">Sửa</button><button class="btn small" data-action="removeplan" data-id="'+esc(plan.id)+'">Xóa</button></div></div>').join(""):'<div class="empty">Chưa có lịch hẹn. Chọn quán và bấm “＋ Lịch hẹn” nhé!</div>')+'</div>'}
 
-/* ---------- Hai đứa cùng chọn ---------- */
-let duel=null;
-const newDuel=()=>({deck:dishPool().slice(0,9),turn:0,i:0,yes:[[],[]],stage:"start"});
-const cravePaint=id=>(PAINT[ART[id]]||["lam"])[0];
-const craveCard=(id,cls="")=>'<div class="crave '+cravePaint(id)+' sign-paint '+cls+'" data-dish="'+id+'"><span class="mark yes" aria-hidden="true">Thèm!</span><span class="mark no" aria-hidden="true">Thôi</span>'+pic(ART[id]||"com","")+'<b>'+esc(CUISINES[id])+'</b></div>';
-function duelPage(){
- duel??=newDuel();
- const d=duel,both=d.yes[0].filter(x=>d.yes[1].includes(x)),either=[...new Set([...d.yes[0],...d.yes[1]])];
- let body='';
- if(d.stage==="start")body='<div class="pass"><h1>Hai đứa cùng chọn</h1>'+pic("pho","")+'<p class="lede">Mỗi người xem '+d.deck.length+' món, thèm thì giữ, không thì thôi. Người này chọn thì người kia quay mặt đi. Xong sẽ biết hai đứa cùng thèm món gì.</p><button class="btn primary big" data-duel="play">Người thứ nhất chọn</button></div>';
- if(d.stage==="pass")body='<div class="pass"><h1>Đưa máy cho người kia</h1>'+pic("ca-phe","")+'<p class="lede">Bạn chọn xong rồi. Đừng nói mình đã chọn gì nhé, nói ra là hết vui.</p><button class="btn primary big" data-duel="play">Tới lượt tôi</button></div>';
- if(d.stage==="play")body='<h1>'+(d.turn?'Người thứ hai':'Người thứ nhất')+' thèm không?</h1><div class="deck" id="deck">'+(d.deck[d.i+1]?craveCard(d.deck[d.i+1],"back"):'')+craveCard(d.deck[d.i],"top")+'</div><div class="answer"><button class="btn" data-duel="no">Thôi</button><button class="btn primary" data-duel="yes">Thèm</button></div><div class="pips" role="img" aria-label="Món thứ '+(d.i+1)+' trên '+d.deck.length+'">'+d.deck.map((_,k)=>'<i'+(k<=d.i?' class="on"':'')+'></i>').join('')+'</div>';
- if(d.stage==="done")body=both.length?'<h1>'+(both.length===1?'Trúng tim rồi!':'Hợp nhau '+both.length+' món!')+'</h1><p class="lede">'+(both.length===1?'Cả hai chỉ cùng thèm đúng một món. Khỏi bàn nữa.':'Cả hai cùng thèm mấy món này. Bấm một món để xem quán.')+'</p><div class="match">'+both.map(id=>'<button class="'+cravePaint(id)+' sign-paint" data-cuisine="'+id+'">'+pic(ART[id]||"com","")+esc(CUISINES[id])+'<small>'+catalog.filter(p=>(p.cuisineTags||[]).includes(id)).length+' quán</small></button>').join('')+'</div>'+(both.length>1?'<button class="btn" data-duel="spin">Quay một món trong số này</button>':'')+'<button class="btn bare" data-duel="again">Chơi lại với món khác</button>'
-  :'<h1>'+(either.length?'Không trùng món nào':'Hai đứa chưa đói')+'</h1><p class="lede">'+(either.length?'Người này thèm món này, người kia thèm món khác. Để vòng quay phân xử cho công bằng.':'Không ai thèm món gì hết. Đi dạo một vòng rồi quay lại nhé.')+'</p>'+(either.length?'<button class="btn primary big" data-duel="spin">Quay trong '+either.length+' món đã chọn</button>':'')+'<button class="btn bare" data-duel="again">Chơi lại với món khác</button>';
- return helpTabs()+'<div class="duel">'+body+'</div>';
-}
-function duelStep(what){
- const d=duel;if(!d)return;
- if(what==="play"){if(d.stage==="pass"){d.turn=1;d.i=0}d.stage="play";render()}
- if(what==="again"){duel=newDuel();duel.stage="play";render()}
- if(what==="spin"){const both=d.yes[0].filter(x=>d.yes[1].includes(x));wheelPool=both.length>1?both:[...new Set([...d.yes[0],...d.yes[1]])];wheelPool.from=wheelFrom="duel";wheelView="wheel";verdict=null;spinRow=0;render();if(typeof scrollTo==="function")scrollTo(0,0)}
- if((what==="yes"||what==="no")&&d.stage==="play"&&!d.busy){
-  sound(what);if(what==="yes")d.yes[d.turn].push(d.deck[d.i]);
-  const next=()=>{d.busy=false;d.i++;if(d.i>=d.deck.length){d.stage=d.turn?"done":"pass";d.i=0;if(d.stage==="done")sound("ting")}render()};
-  const card=$("#deck .top");
-  if(!card||calm())return next();
-  d.busy=true;card.classList.add("go");card.style.transform="translate("+(what==="yes"?130:-130)+"%,-6%) rotate("+(what==="yes"?16:-16)+"deg)";card.style.opacity="0";
-  setTimeout(next,260);
- }
-}
-let swipe=null;
-document.addEventListener("pointerdown",e=>{
- const card=e.target.closest?.("#deck .top");if(!card||duel?.busy||e.button>0)return;
- swipe={card,x:e.clientX,y:e.clientY,dx:0,id:e.pointerId,trail:[]};card.classList.remove("home");card.setPointerCapture?.(e.pointerId);
-});
-document.addEventListener("pointermove",e=>{
- if(!swipe||e.pointerId!==swipe.id)return;
- swipe.dx=e.clientX-swipe.x;swipe.trail.push([e.timeStamp,e.clientX]);if(swipe.trail.length>6)swipe.trail.shift();
- const {card,dx}=swipe;card.style.transform="translate("+dx+"px,"+Math.abs(dx)*-.04+"px) rotate("+(dx*.05).toFixed(2)+"deg)";
- card.querySelector(".mark.yes").style.opacity=Math.max(0,Math.min(1,dx/90));card.querySelector(".mark.no").style.opacity=Math.max(0,Math.min(1,-dx/90));
-});
-const dropCard=e=>{
- if(!swipe||e.pointerId!==swipe.id)return;
- const {card,dx,trail}=swipe,a=trail[0],b=trail.at(-1),v=a&&b&&b[0]>a[0]?(b[1]-a[1])/(b[0]-a[0]):0;swipe=null;
- if(e.type==="pointerup"&&(Math.abs(dx)>96||Math.abs(v)>.55&&Math.abs(dx)>24))return duelStep(dx+v*60>0?"yes":"no");
- card.classList.add("home");card.style.transform="";for(const m of card.querySelectorAll(".mark"))m.style.opacity=0;
-};
-document.addEventListener("pointerup",dropCard);document.addEventListener("pointercancel",dropCard);
-
-/* ---------- Sổ ăn ---------- */
-const bookTabs=()=>'<div class="pages"><button class="page-tab'+(tab==="saved"?' on':'')+'" data-tab="saved">Quán để dành ('+data.saved.filter(find).length+')</button><button class="page-tab'+(tab==="favorites"?' on':'')+'" data-tab="favorites">Món ruột ('+data.favorites.length+')</button></div>';
-function savedPage(){
- const list=[...new Set([...data.saved].reverse())].map(find).filter(Boolean);
- return bookTabs()+(list.length?'<div class="street fresh">'+list.map(placeCard).join('')+'</div><p class="row" style="margin-top:32px"><button class="btn" data-action="newplace">Thêm quán mình biết</button></p>'+compareBar()
-  :'<div class="empty">'+pic("com-tam")+'<p>Thấy quán nào hay thì bấm dấu trang dưới bảng hiệu, quán sẽ nằm chờ ở đây tới khi hai đứa rảnh.</p><div class="row"><button class="btn primary" data-tab="explore">Đi dạo tìm quán</button><button class="btn" data-action="newplace">Thêm quán mình biết</button></div></div>');
-}
-function favorites(){
- return bookTabs()+(data.favorites.length?'<p class="lede">Món nào đánh dấu thì có mặt trên vòng quay.</p><ul class="menu-board">'+data.favorites.map(f=>{const p=find(f.placeId);return '<li>'+pic(guessArt(f.title,f.category))+'<div><b>'+esc(f.title)+'</b><small>'+(p?'<a href="'+esc(mapUrl(p))+'" target="_blank" rel="noopener noreferrer">'+esc(nameOf(p))+'</a>':'Ở đâu cũng được')+(f.often?', hay ăn':'')+(f.note?'. '+esc(f.note):'')+'</small></div>'+
- '<div class="acts"><label class="check"><input type="checkbox" data-enabled="'+esc(f.id)+'" '+(f.enabled?'checked':'')+'>Lên vòng</label><button class="icon-btn" data-action="editfavorite" data-id="'+esc(f.id)+'" aria-label="Sửa '+esc(f.title)+'">'+ico("pen")+'</button><button class="icon-btn" data-action="removefavorite" data-id="'+esc(f.id)+'" aria-label="Xóa '+esc(f.title)+'">'+ico("bin")+'</button></div></li>'}).join('')+'</ul><p class="row" style="margin-top:24px"><button class="btn primary" data-action="newfavorite">Thêm món ruột</button></p>'
-  :'<div class="empty">'+pic("pho")+'<p>Món ruột là món ăn hoài không chán. Ghi vài món vào đây, bữa nào bí thì cho vòng quay chọn giùm.</p><button class="btn primary" data-action="newfavorite">Ghi món đầu tiên</button></div>');
-}
-
-/* ---------- Phiếu hẹn ---------- */
-const isDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(String(d||""))&&!Number.isNaN(Date.parse(d+"T00:00"));
-const daysTo=(date,now=new Date())=>isDate(date)?Math.round((Date.parse(date+"T00:00")-Date.parse(dayKey(now)+"T00:00"))/864e5):null;
-const whenText=(date,time)=>(isDate(date)?new Date(date+"T00:00").toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"numeric"}):"Chưa chọn ngày")+(time?", "+time:"");
-const headcount=n=>(PEOPLE.find(([v])=>v===Number(n))||PEOPLE[1])[1];
-function billTable(plan,look=find){
- const n=plan.people||2;
- return '<table><thead><tr><th>Giờ</th><th>Quán</th><th>Chừng</th></tr></thead><tbody>'+(plan.stops||[]).map(st=>{const p=look(st.placeId);return '<tr><td>'+esc(st.time||'')+'</td><td><b>'+esc(nameOf(p)||'Quán không còn trong sổ')+'</b><br>'+esc(p?streetOf(p)+", "+shortArea(p.area):'')+'</td><td>'+(p?.budgetMax?kilo(p.budgetMax*n):'')+'</td></tr>'}).join('')+'</tbody></table>'+
- '<p class="sum"><span>Cầm theo <small>('+headcount(n).toLowerCase()+')</small></span><span>'+money((plan.stops||[]).reduce((s,st)=>s+(look(st.placeId)?.budgetMax||0)*n,0))+'</span></p>';
-}
-function bill(plan){
- const d=daysTo(plan.date),done=plan.status==="done",past=d!==null&&d<0;
- const soon=done||d===null||past?'':'<span class="soon">'+(d===0?'Hôm nay!':d===1?'Ngày mai':'Còn '+d+' ngày')+'</span>';
- return '<article class="bill" style="--tilt:'+(((hash(plan.id)%5)-2)*.35).toFixed(2)+'deg">'+(done?'<span class="stamp">ĐÃ ĐI</span>':'')+
- '<h3'+(done?' style="padding-right:92px"':'')+'>'+esc(plan.title)+'</h3><p class="when">'+esc(whenText(plan.date,plan.time))+soon+'</p>'+billTable(plan)+
- (plan.memory?'<p class="memory">“'+esc(plan.memory)+'”</p>':'')+
- '<div class="acts">'+(done?'<button class="btn" data-action="memory" data-id="'+esc(plan.id)+'">'+(plan.memory?'Viết lại':'Ghi vài dòng')+'</button>'
-  :past?'<button class="btn primary" data-action="memory" data-id="'+esc(plan.id)+'">Đi rồi, ghi lại</button>'
-  :'<button class="btn primary" data-action="invite" data-id="'+esc(plan.id)+'">'+ico("send")+'Rủ đi</button><button class="btn" data-action="route" data-id="'+esc(plan.id)+'">Chỉ đường</button>'+(d===0?'<button class="btn" data-action="memory" data-id="'+esc(plan.id)+'">Đi rồi</button>':''))+
- '<span style="margin-left:auto"></span><button class="icon-btn" data-action="editplan" data-id="'+esc(plan.id)+'" aria-label="Sửa phiếu '+esc(plan.title)+'">'+ico("pen")+'</button><button class="icon-btn" data-action="removeplan" data-id="'+esc(plan.id)+'" aria-label="Xóa phiếu '+esc(plan.title)+'">'+ico("bin")+'</button></div></article>';
-}
-function plans(){
- const later=data.plans.filter(p=>p.status!=="done"&&(daysTo(p.date)??0)>=0).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)),
-  before=data.plans.filter(p=>!later.includes(p)).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time));
- return '<div class="row" style="justify-content:space-between"><h1 class="headline">Lịch hẹn</h1>'+(data.plans.length?'<button class="btn primary" data-action="newplan">Viết phiếu mới</button>':'')+'</div>'+
- (data.plans.length?'':'<div class="empty" style="margin-top:20px">'+pic("che")+'<p>Chọn ngày, chọn vài quán, rồi gửi phiếu cho người kia. Đi về ghi lại một câu để nhớ.</p><button class="btn primary" data-action="newplan">Viết phiếu đầu tiên</button></div>')+
- (later.length?'<div class="bills">'+later.map(bill).join('')+'</div>':'')+
- (before.length?'<h2 style="margin-top:44px;font-size:30px">Những bữa đã qua</h2><div class="bills">'+before.map(bill).join('')+'</div>':'');
-}
-function memoryForm(plan){
- if(!plan)return;
- showModal('Bữa đó sao?','<form id="memoryForm" class="stack"><p>'+esc(plan.title)+', '+esc(whenText(plan.date))+'</p><label class="field"><span>Viết một câu để nhớ</span><textarea class="input" name="memory" maxlength="400" placeholder="Mưa ướt nhẹp mà tô phở vẫn nóng">'+esc(plan.memory||'')+'</textarea></label><div class="row"><button class="btn primary" type="submit">Đóng dấu đã đi</button>'+(plan.status==="done"?'<button class="btn bare" type="button" id="notYet">Chưa đi mà</button>':'')+'</div></form>');
- const set=change=>{data.plans=data.plans.map(x=>x.id===plan.id?{...x,...change}:x);persist();closeModal();render()};
- $("#memoryForm").onsubmit=e=>{e.preventDefault();set({memory:String(new FormData(e.target).get("memory")||"").trim(),status:"done"});sound("ting")};
- if(plan.status==="done")$("#notYet").onclick=()=>set({status:"planned"});
-}
-
-/* ---------- Lời rủ đi ăn (nằm trọn trong đường link) ---------- */
-function packInvite(plan,from="",words=""){
- const body={t:plan.title,d:plan.date,h:plan.time,n:plan.people||2,f:from,w:words,s:(plan.stops||[]).map(st=>{const p=find(st.placeId);return p&&!catalog.some(x=>x.id===p.id)?[p.id,st.time,p.name,p.address,p.area,p.budgetMin,p.budgetMax]:[st.placeId,st.time]})};
- const bytes=new TextEncoder().encode(JSON.stringify(body));let s="";for(const b of bytes)s+=String.fromCharCode(b);
- return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
-}
-function openInvite(token){
- if(typeof token!=="string"||token.length>6000||!/^[\w-]+$/.test(token))return null;
- try{
-  const raw=atob(token.replace(/-/g,"+").replace(/_/g,"/")),x=JSON.parse(new TextDecoder().decode(Uint8Array.from(raw,c=>c.charCodeAt(0))));
-  const text=(v,max)=>String(typeof v==="string"?v:"").trim().slice(0,max),clock=v=>/^([01]\d|2[0-3]):[0-5]\d$/.test(v)?v:"",guests=[];
-  if(!Array.isArray(x.s)||!x.s.length||x.s.length>5)return null;
-  const stops=x.s.map(row=>{
-   if(!Array.isArray(row))return null;
-   const id=text(row[0],180);if(catalog.some(p=>p.id===id))return {placeId:id,time:clock(row[1])};
-   const name=text(row[2],150),address=text(row[3],250),area=AREAS.includes(row[4])?row[4]:"";if(!id.startsWith("local-")||!name||!address||!area)return null;
-   const low=Math.max(0,Math.min(1e8,Number(row[5])||0)),high=Math.max(low,Math.min(1e8,Number(row[6])||0));
-   guests.push({id,name,address,area,kind:"food",cuisineTags:[],dishes:[],tags:[],sources:[],budgetMin:low,budgetMax:high,mapUrl:"",addressSource:"Do người rủ bạn ghi",description:"",curated:false});
-   return {placeId:id,time:clock(row[1])};
-  }).filter(Boolean);
-  if(!stops.length)return null;
-  return {from:text(x.f,40),words:text(x.w,240),guests,plan:{id:"ru-"+hash(token),title:text(x.t,120)||"Đi ăn không?",date:isDate(x.d)?x.d:"",time:clock(x.h),people:Math.min(6,Math.max(1,Math.round(Number(x.n))||2)),stops,status:"planned"}};
- }catch{return null}
-}
-async function send(text,url){
- if(typeof navigator.share==="function"&&matchMedia("(pointer: coarse)").matches){try{await navigator.share({text,url});return true}catch(e){if(e?.name==="AbortError")return false}}
- try{await navigator.clipboard.writeText(text+" "+url);toast("Đã chép. Dán vào Zalo hay Messenger là gửi được.");return true}
- catch{showModal("Chép lời nhắn này",'<textarea class="input" readonly style="min-height:150px">'+esc(text+" "+url)+'</textarea>');return true}
-}
-function inviteForm(plan){
- if(!plan)return;
- showModal('Rủ người ta đi','<form id="inviteForm" class="stack"><p>Người nhận mở link sẽ thấy phiếu hẹn này và bấm nhận lời. Không cần cài gì.</p><label class="field"><span>Bạn ký tên gì?</span><input class="input" name="from" maxlength="40" value="'+esc(data.signature||'')+'" placeholder="Tên hay biệt danh"></label><label class="field"><span>Nhắn thêm một câu</span><textarea class="input" name="words" maxlength="240" placeholder="Bữa nay tui bao"></textarea></label><div><button class="btn primary" type="submit">'+ico("send")+'Gửi lời rủ</button></div></form>');
- $("#inviteForm").onsubmit=async e=>{
-  e.preventDefault();const f=new FormData(e.target),from=String(f.get("from")||"").trim(),words=String(f.get("words")||"").trim();
-  if(from!==(data.signature||"")){data.signature=from;persist()}
-  const url=location.href.split("#")[0]+"#ru="+packInvite(plan,from,words);
-  if(await send((from?from+" rủ bạn":"Đi ăn không? Rủ bạn")+" "+whenText(plan.date,plan.time)+": "+plan.title+".",url))if($("#inviteForm"))closeModal();
- };
-}
-function showInvite(token){
- const inv=openInvite(token);
- if(!inv)return toast("Lời rủ này bị cắt mất một khúc. Nhờ người gửi chép lại link nhé.");
- const look=id=>inv.guests.find(p=>p.id===id)||find(id),known=data.plans.some(p=>p.id===inv.plan.id);
- showModal((inv.from||'Có người')+' rủ bạn đi ăn','<div class="stack"><article class="bill" style="margin:4px 2px 0"><h3>'+esc(inv.plan.title)+'</h3><p class="when">'+esc(whenText(inv.plan.date,inv.plan.time))+'</p>'+billTable(inv.plan,look)+(inv.words?'<p class="quote">“'+esc(inv.words)+'”</p>':'')+'</article>'+
- '<div class="row">'+(known?'<b>Bạn đã nhận lời rồi.</b><button class="btn" id="inviteLater">Đóng</button>':'<button class="btn primary big" id="inviteYes">Đi chứ!</button><button class="btn bare" id="inviteLater">Để xem đã</button>')+'</div></div>');
- $("#inviteLater").onclick=()=>closeModal();
- if(!known)$("#inviteYes").onclick=()=>{
-  for(const p of inv.guests)if(!find(p.id))data.customPlaces=[p,...data.customPlaces];
-  data.plans=[inv.plan,...data.plans];persist();sound("ting");
-  showModal('Nhận lời rồi đó','<div class="stack"><p style="font-size:19px">Phiếu đã nằm trong Lịch hẹn của bạn. Báo lại cho '+esc(inv.from||'người ta')+' một tiếng đi.</p><div class="row"><button class="btn primary" id="inviteReply">'+ico("send")+'Nhắn “Đi chứ!”</button><button class="btn" id="inviteSee">Xem phiếu</button></div></div>');
-  $("#inviteReply").onclick=()=>void send("Đi chứ! "+whenText(inv.plan.date,inv.plan.time)+" gặp nha.",location.href.split("#")[0]);
-  $("#inviteSee").onclick=()=>closeModal(false,()=>go("plans"));
- };
-}
-
-/* ---------- Cài đặt ---------- */
 function cloudPanel(){
- const s=window.HappyMealCloud?.view?.()||{phase:'checking',configured:false,message:''};
- const status={'synced':'Đã lưu lên Google','loading':'Đang đọc sổ trên Google','signing-in':'Đang mở đăng nhập Google','signed-out':'Sổ đang nằm trên máy này','checking':'Đang kiểm tra','no-config':'Sổ đang nằm trên máy này','connecting':'Đang kết nối','sending':'Đang lưu','pending':'Có thay đổi chưa gửi lên','offline':'Đang mất mạng, sổ vẫn lưu trên máy','conflict':'Hai máy đang có hai bản khác nhau','error':'Chưa đồng bộ được'}[s.phase]||'Đang kiểm tra';
- return '<p><b>'+esc(status)+'</b>'+(s.user?'<br>'+esc(s.account)+(s.email?', '+esc(s.email):''):'')+'</p>'+
- (s.message&&['error','offline','conflict'].includes(s.phase)?'<p class="soft">'+esc(s.message)+'</p>':'')+
- (s.user?'<div class="row"><button class="btn" data-action="cloudRetry">Lưu ngay</button><button class="btn bare" data-action="cloudSignOut">Đăng xuất</button></div>'
- :s.phase==='signed-out'?'<div><button class="btn primary" data-action="cloudSignIn">Đăng nhập bằng Google</button></div>'
- :s.configured&&['offline','error'].includes(s.phase)?'<div><button class="btn" data-action="cloudRetry">Thử lại</button></div>':'')+
- (s.conflict?'<div class="syncConflict"><p>Máy này và Google đều có thay đổi riêng. Bản bị thay sẽ được tải về máy trước để bạn không mất gì.</p><div class="row"><button class="btn" data-action="cloudUseCloud">Lấy bản trên Google</button><button class="btn" data-action="cloudUseDevice">Giữ bản trên máy này</button></div></div>':'')+
- '<p class="soft">Đăng nhập cùng một Gmail trên điện thoại và máy tính thì hai nơi dùng chung một sổ. Ảnh bạn tự thêm chỉ nằm trên máy này.</p>'+
- (s.configured?'':'<details><summary>Dành cho chủ trang: nối Firebase</summary><form id="firebaseSetup" class="formgrid"><label class="field"><span>API key của ứng dụng web</span><input class="input" name="apiKey" autocomplete="off" required maxlength="250"></label><label class="field"><span>Project ID</span><input class="input" name="projectId" autocomplete="off" required maxlength="100"></label><label class="field"><span>Auth domain</span><input class="input" name="authDomain" autocomplete="off" required maxlength="250"></label><label class="field"><span>App ID</span><input class="input" name="appId" autocomplete="off" required maxlength="250"></label><div class="wide row"><button class="btn primary" type="submit">Lưu và bật đăng nhập</button><a href="https://github.com/thanhlampro1012/Meal-Happy/blob/main/firebase/SETUP.md" target="_blank" rel="noopener noreferrer">Hướng dẫn từng bước</a></div></form></details>');
-}
-function settings(){
- const look=[["light","Ban ngày"],["dark","Ban đêm"],["system","Theo máy"]];
- return '<h1 class="headline">Cài đặt</h1>'+
- '<section class="setting"><h2>Phố xá</h2><div class="stack"><div class="src" role="group" aria-label="Giao diện">'+look.map(([v,t])=>'<button data-look="'+v+'" aria-pressed="'+(data.theme===v)+'">'+t+'</button>').join('')+'</div><div class="src"><button id="mute" aria-pressed="'+(data.sound!==false)+'">'+(data.sound===false?'Tiếng đang tắt':'Tiếng đang bật')+'</button></div></div></section>'+
- '<section class="setting"><h2>Tài khoản Google</h2><div class="stack">'+cloudPanel()+'</div></section>'+
- '<section class="setting"><h2>Bản sao lưu</h2><div class="stack"><p>Một tệp gồm quán, món, phiếu hẹn, ghi chú và cả ảnh bạn đã thêm. Mở trang này ở máy mới rồi nhập tệp vào là xong.</p><div class="row"><button class="btn" id="export">Tải bản sao lưu</button><button class="btn" data-action="pickBackup">Nhập tệp</button><input id="importFile" type="file" accept=".json,application/json" hidden></div></div></section>'+
- '<section class="setting"><h2>Quán thiếu?</h2><div class="stack"><p>Thêm quán bạn biết, quán sẽ đứng chung phố với các quán khác trên máy của bạn.</p><div><button class="btn" data-action="newplace">Thêm quán</button></div></div></section>';
+ const s=window.HappyMealCloud?.view?.()||{phase:'checking',configured:false,message:'Đang kiểm tra cấu hình…'};
+ const status={'synced':'✓ Đã lưu an toàn','loading':'⏳ Đang đọc dữ liệu','signing-in':'Đang đăng nhập Google','signed-out':'Đang lưu cục bộ','checking':'Đang kiểm tra','no-config':'Chưa kết nối Firebase','connecting':'Đang kết nối','sending':'Đang lưu…','pending':'Có dữ liệu cần đồng bộ','offline':'Ngoại tuyến','conflict':'Cần bạn chọn phiên bản','error':'Cần kiểm tra cấu hình'}[s.phase]||'Đang kiểm tra';
+ const setup='<details class="card"><summary>Cấu hình Firebase cho chủ ứng dụng</summary><p class="muted">Bản web vẫn lưu dữ liệu bình thường khi chưa kết nối. Để đồng bộ giữa điện thoại và máy tính, trước tiên cần tạo dự án Firebase của bạn, bật Google Authentication và Firestore với quy tắc bảo vệ từng tài khoản.</p><form id="firebaseSetup" class="formgrid"><label class="field"><span>Firebase API key (khóa web công khai)</span><input class="input" name="apiKey" autocomplete="off" required placeholder="AIza…" maxlength="250"></label><label class="field"><span>Project ID</span><input class="input" name="projectId" autocomplete="off" required placeholder="happy-meal-..." maxlength="100"></label><label class="field"><span>Auth domain</span><input class="input" name="authDomain" autocomplete="off" required placeholder="ten-du-an.firebaseapp.com" maxlength="250"></label><label class="field"><span>App ID</span><input class="input" name="appId" autocomplete="off" required placeholder="1:…:web:…" maxlength="250"></label><div class="wide"><button class="btn primary" type="submit">Lưu cấu hình và bật đăng nhập</button></div></form><p class="sub">Cấu hình ứng dụng web Firebase là thông tin công khai theo thiết kế; bảo mật dữ liệu dựa trên <strong>Firestore Rules</strong> và đăng nhập Google. Không nhập mật khẩu Gmail hoặc khóa tài khoản dịch vụ.</p><p><a class="btn tonal" href="https://console.firebase.google.com/" target="_blank" rel="noopener noreferrer">Mở Firebase Console ↗</a> <a class="btn" href="https://github.com/thanhlampro1012/Meal-Happy/blob/main/firebase/SETUP.md" target="_blank" rel="noopener noreferrer">Xem hướng dẫn từng bước</a></p></details>';
+ return '<section class="section"><h2>Đồng bộ và sao lưu</h2>'+
+ '<div class="card"><div class="sectionHead"><h3>'+esc(status)+'</h3><span class="sub">'+esc(s.projectId||'Dữ liệu trên thiết bị')+'</span></div><p>'+esc(s.message||'')+'</p>'+
+ (s.user?'<p><strong>👤 '+esc(s.account)+'</strong> <span class="sub">'+esc(s.email||'')+'</span></p><div class="placeActions"><button class="btn tonal" data-action="cloudRetry">Đồng bộ ngay</button><button class="btn" data-action="cloudSignOut">Đăng xuất Google</button></div>':
+ s.phase==='signed-out'?'<button class="btn primary" data-action="cloudSignIn">Đăng nhập bằng Google</button>':
+ s.configured?(['offline','error'].includes(s.phase)?'<button class="btn tonal" data-action="cloudRetry">Thử kết nối lại</button>':''):'<p class="note">Chưa kết nối máy chủ: mọi thay đổi hiện lưu trên thiết bị này. Sao lưu JSON để tránh mất dữ liệu.</p>')+
+ (s.conflict?'<div class="syncConflict"><h3>Hai phiên bản dữ liệu khác nhau</h3><p>Bản trong máy và bản Google có thay đổi riêng. Để tránh ghi đè mất dữ liệu, hãy tải bản sao lưu JSON trước khi chọn.</p><button class="btn tonal" data-action="cloudUseCloud">Dùng dữ liệu trên Google</button> <button class="btn" data-action="cloudUseDevice">Dùng dữ liệu trên máy này</button></div>':'')+
+ '</div>'+transferPanel()+(!s.configured?setup:'<div class="card"><h3>Cách sử dụng</h3><p>Đăng nhập cùng Gmail trên điện thoại và máy tính. Khi kết nối, những thay đổi được đồng bộ lên Firestore. Nếu hai thiết bị sửa cùng lúc hoặc máy bị mất mạng, ứng dụng sẽ giữ dữ liệu cục bộ và yêu cầu bạn giải quyết xung đột thay vì âm thầm ghi đè.</p><p class="sub">Ảnh cá nhân lưu trong trình duyệt không được đồng bộ qua Firebase. Nên dùng nút Sao lưu nếu có ảnh hoặc trước khi nhập dữ liệu từ thiết bị khác.</p></div>')+
+ '</section>';
 }
 
-/* ---------- Tấm trượt ---------- */
-let modalReturnFocus=null,sheetInHistory=false;
+function transferPanel(){
+ return '<div class="card"><h3>Chuyển sổ sang thiết bị khác</h3><p>Tải tệp sao lưu rồi gửi sang máy mới. Mở Happy Meal trên máy đó và chọn “Nhập tệp”. Tệp chứa cả ảnh riêng bạn đã thêm.</p><div class="placeActions"><button class="btn tonal" id="export">Tải bản sao lưu</button><button class="btn" data-action="pickBackup">Nhập tệp</button><input id="importFile" type="file" accept=".json,application/json" hidden></div></div>';
+}
+function settings(){return '<h2>Cài đặt & dữ liệu</h2><div class="two"><div class="card"><h3>💾 Sao lưu dữ liệu</h3><p class="muted">Dữ liệu luôn lưu trên trình duyệt này. Nếu bạn đã cấu hình Firebase trong tab Đồng bộ, ứng dụng còn lưu dữ liệu cá nhân lên tài khoản Google; ảnh riêng vẫn chỉ lưu trên thiết bị. Nếu xóa dữ liệu website, bạn có thể mất ghi chú nếu chưa sao lưu.</p><div class="placeActions"><button class="btn tonal" id="export">Xuất JSON</button><label class="btn" for="importFile" style="cursor:pointer">Nhập JSON</label><input id="importFile" class="hidden" type="file" accept=".json,application/json"></div></div><div class="card"><h3>🌗 Giao diện</h3><p class="muted">Chọn chế độ sáng, tối hoặc theo thiết bị.</p><select id="themeSelect" class="input">'+option([["system","Theo thiết bị"],["light","Sáng"],["dark","Tối"]],data.theme)+'</select><p class="note">Địa điểm được tìm kiếm theo tên và địa chỉ trên Google Maps; app không có quyền đọc số sao Google mới nhất. Không nhập dữ liệu riêng tư vào GitHub repository công khai.</p></div></div>'}
+let modalReturnFocus=null;
 function showModal(title,body){
- if(!modalReturnFocus)modalReturnFocus=document.activeElement;
- $("#modalHost").innerHTML='<div class="modalWrap" id="modalWrap"><div class="modal" role="dialog" aria-modal="true" aria-label="'+esc(title)+'"><div class="grab" aria-hidden="true"></div><div class="modalHead"><h2>'+esc(title)+'</h2><button class="icon-btn" id="closeModal" aria-label="Đóng">'+ico("x")+'</button></div>'+body+'</div></div>';
- document.documentElement.style.overflow="hidden";
- if(!sheetInHistory&&typeof history!=="undefined"){history.pushState({sheet:true},"");sheetInHistory=true}
- $("#closeModal").onclick=()=>closeModal();
- $("#modalWrap").addEventListener("pointerdown",e=>{if(e.target.id==="modalWrap")closeModal()});
+ modalReturnFocus=document.activeElement;
+ $("#modalHost").innerHTML='<div class="modalWrap" id="modalWrap"><div class="modal" role="dialog" aria-modal="true" aria-label="'+esc(title)+'"><div class="modalHead"><h2>'+esc(title)+'</h2><button class="btn small" id="closeModal" aria-label="Đóng">✕</button></div>'+body+'</div></div>';
+ $("#closeModal").onclick=closeModal;
+ $("#modalWrap").addEventListener("click",e=>{if(e.target.id==="modalWrap")closeModal()});
  $("#closeModal").focus();
 }
-// next: việc làm sau khi lịch sử trình duyệt đã lùi xong, để địa chỉ trang không bị lệch
-function closeModal(fromHistory=false,next=null){
+function closeModal(){
  $("#modalHost").innerHTML="";
- document.documentElement.style.overflow="";
  if(modalReturnFocus?.isConnected)modalReturnFocus.focus();
  modalReturnFocus=null;
- if(sheetInHistory){sheetInHistory=false;if(!fromHistory&&typeof history!=="undefined"){closeModal.skip=true;closeModal.next=next;history.back();return}}
- next?.();
 }
-let pull=null;
-document.addEventListener("pointerdown",e=>{const g=e.target.closest?.(".grab");if(!g)return;pull={sheet:g.parentElement,y:e.clientY,t:e.timeStamp,dy:0,id:e.pointerId};g.setPointerCapture?.(e.pointerId);pull.sheet.style.animation="none";pull.sheet.style.transition="none"});
-document.addEventListener("pointermove",e=>{if(!pull||e.pointerId!==pull.id)return;const y=e.clientY-pull.y;pull.dy=y>0?y:y*.18;pull.sheet.style.transform="translateY("+pull.dy+"px)"});
-const release=e=>{if(!pull||e.pointerId!==pull.id)return;const {sheet,dy,t}=pull,v=dy/Math.max(1,e.timeStamp-t);pull=null;sheet.style.transition="transform .32s cubic-bezier(.2,.8,.2,1)";if(dy>140||v>.6&&dy>30){sheet.style.transform="translateY(105%)";setTimeout(()=>closeModal(),calm()?0:200)}else sheet.style.transform=""};
-document.addEventListener("pointerup",release);document.addEventListener("pointercancel",release);
 document.addEventListener("keydown",e=>{
- if(tab==="wheel"&&wheelView==="duel"&&duel?.stage==="play"&&!$("#modalWrap")&&(e.key==="ArrowLeft"||e.key==="ArrowRight")){e.preventDefault();duelStep(e.key==="ArrowRight"?"yes":"no");return}
  if(!$("#modalWrap"))return;
  if(e.key==="Escape"){e.preventDefault();closeModal();return}
  if(e.key!=="Tab")return;
@@ -684,63 +339,32 @@ document.addEventListener("keydown",e=>{
  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
 });
-
-/* ---------- Xem một quán ---------- */
-const loves=(p,dish)=>data.favorites.find(f=>f.placeId===p.id&&norm(f.title)===norm(dish));
-function detail(id){
- const p=find(id);if(!p)return;selectedPlace=id;
- const two=p.budgetMax?'Hai đứa cầm chừng '+money(p.budgetMax*2)+' là vừa. Giá ước chừng, hỏi quán trước khi gọi.':'Chưa có giá, hỏi quán trước khi gọi.';
- const sources=(p.sources||[]).filter(s=>typeof s?.url==="string"&&/^https:\/\/[^\s<>"']+$/i.test(s.url)),text=p.description||"";
- showModal(nameOf(p),'<div class="place"><div class="stack">'+sign(p,{tag:"div"})+
- '<div><p class="addr">'+esc(p.address)+'</p>'+(p.address.includes(p.area)?'':'<p class="soft">'+esc(p.area)+' cũ</p>')+'</div>'+
- '<a class="btn primary" href="'+esc(mapUrl(p))+'" target="_blank" rel="noopener noreferrer">Chỉ đường</a><button class="btn" data-action="planadd" data-id="'+esc(p.id)+'">Hẹn ở đây</button>'+
- '<div class="row"><button class="btn bare" data-action="compare" data-id="'+esc(p.id)+'">'+(compareIds.has(p.id)?'Lấy khỏi bàn cân':'So với quán khác')+'</button><span style="margin-left:auto"></span>'+keepButton(p)+'</div></div>'+
- '<div class="stack"><p class="price">'+(priceRange(p)||'Chưa biết giá')+'<small>'+esc(two)+'</small></p>'+(text?'<p>'+esc(text)+'</p>':'')+
- ((p.dishes||[]).length?'<div><b>Nên gọi</b><ul class="order">'+p.dishes.slice(0,8).map((dish,i)=>'<li><span>'+esc(dish)+'</span><button class="keep" data-action="love" data-id="'+esc(p.id)+'" data-index="'+i+'" aria-pressed="'+!!loves(p,dish)+'" aria-label="'+esc(dish)+' là món ruột">'+ico("heart")+'</button></li>').join('')+'</ul></div>':'')+
- '<label class="field"><span>Ghi chú của mình</span><textarea class="input" id="placeNote" maxlength="3000" placeholder="Ngồi trong mát hơn, xin thêm rau">'+esc(data.notes[id]||"")+'</textarea></label><p class="saved-note" id="noteState" role="status"></p>'+
- '<div class="row"><label class="btn" for="customPhotoInput" tabindex="0" id="photoLabel">'+(personalPhotos[id]?'Đổi ảnh':'Treo ảnh bạn chụp')+'</label><input id="customPhotoInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>'+(personalPhotos[id]?'<button class="btn bare" id="removeCustomPhoto">Gỡ ảnh</button>':'')+(id.startsWith('local-')?'<button class="btn" id="editLocalPlace">Sửa quán</button>':'')+'</div>'+
- '<p class="credit">'+(sources.length?'Theo '+sources.map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a>').join(', ')+'. ':'')+(p.image&&!personalPhotos[id]&&/^https:\/\//.test(p.imageSource||'')?'Ảnh: <a href="'+esc(p.imageSource)+'" target="_blank" rel="noopener noreferrer">trang của quán</a>. ':'')+(p.checkedAt&&p.curated!==false?'Xem lại ngày '+esc(new Date(p.checkedAt).toLocaleDateString("vi-VN"))+'. Quán có thể đã đổi giờ hay dời chỗ, xem Google Maps trước khi đi.':'')+'</p></div></div>');
- let wait=0;
- $("#placeNote").oninput=e=>{const v=e.target.value;clearTimeout(wait);$("#noteState").textContent="";wait=setTimeout(()=>{if(v.trim())data.notes[id]=v;else delete data.notes[id];if(persist()&&$("#noteState"))$("#noteState").textContent="Đã ghi vào sổ"},450)};
- $("#placeNote").onblur=e=>{const v=e.target.value;if((data.notes[id]||"")!==v){if(v.trim())data.notes[id]=v;else delete data.notes[id];persist()}};
- if(id.startsWith('local-'))$("#editLocalPlace").onclick=()=>placeForm(p);
+function detail(id){const p=find(id);if(!p)return;selectedPlace=id;showModal(p.name,venueImage(p)+'<p class="sub">📍 '+esc(p.address)+' · '+esc(p.area)+'</p><p>'+esc(p.description||"")+'</p><p><b>Món gợi ý:</b> '+esc((p.dishes||[]).join(", "))+'</p><div class="quickDishes"><span class="sub">♡ Lưu món yêu thích:</span>'+(p.dishes||[]).slice(0,8).map((dish,i)=>'<button class="chip" data-action="favoriteFromPlace" data-id="'+esc(p.id)+'" data-index="'+i+'">＋ '+esc(dish)+'</button>').join("")+'</div><p><b>Dự trù:</b> '+money(p.budgetMin)+' – '+money(p.budgetMax)+' / người</p><p class="note">Nguồn địa chỉ: '+esc(p.addressSource)+'. '+esc(p.budgetNote||'Hãy xác minh giá và giờ hoạt động trước khi đi.')+'</p><p><a class="btn primary" href="'+esc(mapUrl(p))+'" target="_blank" rel="noopener noreferrer">📍 Mở Google Maps</a></p><p class="muted">Nguồn tham khảo: '+(p.sources||[]).filter(s=>typeof s?.url==="string"&&/^https:\/\/[^\s<>"']+$/i.test(s.url)).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a>').join(" · ")+'</p><label class="field"><span>Ghi chú riêng của bạn</span><textarea class="input" id="placeNote">'+esc(data.notes[id]||"")+'</textarea></label><div class="photoTools"><label class="btn tonal" for="customPhotoInput">📷 Thêm hoặc đổi ảnh quán</label><input id="customPhotoInput" class="hidden" type="file" accept="image/jpeg,image/png,image/webp"> '+(personalPhotos[id]?'<button class="btn small" id="removeCustomPhoto">Gỡ ảnh của tôi</button>':'')+'</div><p class="sub">Chỉ dùng ảnh bạn chụp hoặc được phép sử dụng. Ảnh lưu riêng trên thiết bị và có trong sao lưu JSON, không tự đồng bộ qua Firebase.</p><p><button class="btn tonal" id="saveNote">Lưu ghi chú</button> <button class="btn" id="addPlanFromDetail">＋ Thêm vào lịch</button> '+(id.startsWith('local-')?'<button class="btn" id="editLocalPlace">Sửa quán</button>':'')+'</p>');
+ $("#saveNote").onclick=()=>{data.notes[id]=$("#placeNote").value;if(persist())toast("Đã lưu ghi chú");closeModal()};
+ $("#addPlanFromDetail").onclick=()=>{closeModal();planForm(null,id)};
+ if($("#editLocalPlace"))$("#editLocalPlace").onclick=()=>placeForm(p);
  $("#customPhotoInput").addEventListener("change",e=>photoUpload(e.target.files?.[0],id));
- $("#photoLabel").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$("#customPhotoInput").click()}};
- if(personalPhotos[id])$("#removeCustomPhoto").onclick=()=>{if(confirm("Gỡ ảnh bạn đã treo ở quán này?"))photoStorage(id,null,()=>detail(id))};
+ if($("#removeCustomPhoto"))$("#removeCustomPhoto").onclick=()=>{if(confirm("Gỡ ảnh bạn đã thêm vào quán này?"))photoStorage(id,null,()=>detail(id))};
 }
-function placeForm(p){
- showModal(p?'Sửa quán':'Thêm quán mình biết','<form id="placeForm" class="formgrid"><label class="field wide"><span>Tên quán</span><input name="name" class="input" maxlength="150" required value="'+esc(p?.name||"")+'" placeholder="Bún riêu cô Ba"></label><label class="field wide"><span>Địa chỉ</span><input name="address" class="input" maxlength="250" required value="'+esc(p?.address||"")+'"></label><label class="field"><span>Khu vực</span><select name="area" class="input" required>'+option(AREAS.map(x=>[x,x]),p?.area||AREAS[0])+'</select></label><label class="field"><span>Đi để</span><select name="kind" class="input">'+option(Object.entries(kinds),p?.kind||"food")+'</select></label><label class="field"><span>Món chính</span><select name="cuisine" class="input">'+option(Object.entries(CUISINES),p?.cuisineTags?.[0]||"com")+'</select></label><label class="field"><span>Món nên gọi, cách nhau bằng dấu phẩy</span><input name="dishes" class="input" value="'+esc(p?.dishes?.join(", ")||"")+'"></label><label class="field"><span>Một người ít nhất (đồng)</span><input name="min" class="input" type="number" inputmode="numeric" min="0" step="1" value="'+esc(p?.budgetMin??30000)+'"></label><label class="field"><span>Nhiều nhất (đồng)</span><input name="max" class="input" type="number" inputmode="numeric" min="0" step="1" value="'+esc(p?.budgetMax??70000)+'"></label><label class="field wide"><span>Link Google Maps, nếu có</span><input name="maps" class="input" type="url" value="'+esc(p?.mapUrl||"")+'"></label><div class="wide row"><button class="btn primary" type="submit">'+(p?'Lưu lại':'Treo bảng hiệu')+'</button>'+(p?'<button class="btn bare" type="button" id="deleteLocal">Xóa quán</button>':'')+'</div></form>');
- $("#placeForm").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const url=String(f.get("maps")||"").trim();if(url&&!/^https:\/\/(?:maps\.app\.goo\.gl|(?:www\.)?google\.(?:com|com\.vn))\/[^\s<>"']*$/i.test(url)){toast("Link phải là link Google Maps nhé.");return}const name=String(f.get("name")).trim(),address=String(f.get("address")).trim();if(!name||!address)return toast("Còn thiếu tên hoặc địa chỉ quán.");const min=Number(f.get("min")),max=Number(f.get("max"));if(min<0||max<min){toast("Giá nhiều nhất đang nhỏ hơn giá ít nhất.");return}const place={id:p?.id||'local-'+uid(),name,address,area:String(f.get('area')),kind:String(f.get('kind')),cuisineTags:[String(f.get('cuisine'))],budgetMin:min,budgetMax:max,mapUrl:url,dishes:String(f.get('dishes')||'').split(",").map(s=>s.trim()).filter(Boolean),tags:[],sources:[],addressSource:"Do bạn tự thêm",description:"",curated:false,checkedAt:new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"})};data.customPlaces=p?data.customPlaces.map(x=>x.id===p.id?place:x):[place,...data.customPlaces];if(!p&&!data.saved.includes(place.id))data.saved=[...data.saved,place.id];const saved=persist();render();if(saved){toast(p?"Đã sửa quán.":"Bảng hiệu đã treo lên phố.");detail(place.id)}else closeModal()};
- if(p)$("#deleteLocal").onclick=()=>{if(!confirm("Xóa quán này khỏi sổ của bạn?"))return;data.customPlaces=data.customPlaces.filter(x=>x.id!==p.id);data.saved=data.saved.filter(id=>id!==p.id);persist();closeModal();render()};
+function placeForm(p){showModal(p?'Sửa quán tự thêm':'Thêm quán của bạn','<form id="placeForm" class="formgrid"><label class="field"><span>Tên quán *</span><input name="name" class="input" maxlength="150" required value="'+esc(p?.name||"")+'"></label><label class="field"><span>Quận *</span><select name="area" class="input" required>'+option(AREAS.map(x=>[x,x]),p?.area||AREAS[0])+'</select></label><label class="field wide"><span>Địa chỉ *</span><input name="address" class="input" maxlength="250" required value="'+esc(p?.address||"")+'"></label><label class="field"><span>Loại</span><select name="kind" class="input">'+option(Object.entries(kinds),p?.kind||"food")+'</select></label><label class="field"><span>Nhóm món</span><select name="cuisine" class="input">'+option(Object.entries(CUISINES),p?.cuisineTags?.[0]||"com")+'</select></label><label class="field"><span>Giá từ / người (đ)</span><input name="min" class="input" type="number" min="0" step="1" value="'+esc(p?.budgetMin??30000)+'"></label><label class="field"><span>Giá đến / người (đ)</span><input name="max" class="input" type="number" min="0" step="1" value="'+esc(p?.budgetMax??70000)+'"></label><label class="field wide"><span>Link Google Maps (không bắt buộc)</span><input name="maps" class="input" type="url" value="'+esc(p?.mapUrl||"")+'"></label><label class="field wide"><span>Món gợi ý (cách nhau bằng dấu phẩy)</span><input name="dishes" class="input" value="'+esc(p?.dishes?.join(", ")||"")+'"></label><div class="wide"><button class="btn primary" type="submit">Lưu quán</button> '+(p?'<button class="btn" type="button" id="deleteLocal">Xóa quán</button>':'')+'</div></form>');
+ $("#placeForm").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const url=String(f.get("maps")||"").trim();if(url&&!/^https:\/\/(?:maps\.app\.goo\.gl|(?:www\.)?google\.(?:com|com\.vn))\/[^\s<>"']*$/i.test(url)){toast("Chỉ dùng liên kết HTTPS Google Maps");return}const name=String(f.get("name")).trim(),address=String(f.get("address")).trim();if(!name||!address)return toast("Nhập tên và địa chỉ quán.");const min=Number(f.get("min")),max=Number(f.get("max"));if(min<0||max<min){toast("Hãy kiểm tra khoảng giá");return}const place={id:p?.id||'local-'+uid(),name,address,area:String(f.get('area')),kind:String(f.get('kind')),cuisineTags:[String(f.get('cuisine'))],budgetMin:min,budgetMax:max,mapUrl:url,dishes:String(f.get('dishes')||'').split(",").map(s=>s.trim()).filter(Boolean),tags:[],sources:[],addressSource:"Do bạn tự thêm",description:"Địa điểm do bạn tự ghi",curated:false,checkedAt:new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"})};data.customPlaces=p?data.customPlaces.map(x=>x.id===p.id?place:x):[place,...data.customPlaces];const saved=persist();closeModal();render();if(saved)toast("Đã lưu quán")};
+ if(p)$("#deleteLocal").onclick=()=>{if(!confirm("Xóa địa điểm này khỏi danh sách cá nhân?"))return;data.customPlaces=data.customPlaces.filter(x=>x.id!==p.id);data.saved=data.saved.filter(id=>id!==p.id);persist();closeModal();render()};
 }
-function favoriteForm(f=null,seed=null){
- showModal(f?'Sửa món ruột':'Thêm món ruột','<form id="favForm" class="formgrid"><label class="field"><span>Tên món</span><input name="title" class="input" required maxlength="180" value="'+esc(f?.title||seed?.title||"")+'" placeholder="Mì gói hai trứng"></label><label class="field"><span>Thuộc loại</span><select class="input" name="category">'+option(["Món chính","Ăn vặt","Đồ uống","Tráng miệng","Khác"].map(x=>[x,x]),f?.category||seed?.category||"Món chính")+'</select></label><label class="field wide"><span>Ăn ở quán nào</span><select class="input" name="placeId">'+option([["","Ở đâu cũng được"],...all().map(p=>[p.id,nameOf(p)+", "+p.area])],f?.placeId||seed?.placeId||"")+'</select></label><label class="field wide"><span>Ghi thêm</span><textarea class="input" name="note" maxlength="3000">'+esc(f?.note||"")+'</textarea></label><label class="check"><input name="enabled" type="checkbox" '+(!f||f.enabled?'checked':'')+'>Cho lên vòng quay</label><label class="check"><input name="often" type="checkbox" '+(f?.often?'checked':'')+'>Hay ăn</label><div class="wide"><button class="btn primary" type="submit">Ghi vào sổ</button></div></form>');
- $("#favForm").onsubmit=e=>{e.preventDefault();const a=new FormData(e.target),title=String(a.get("title")).trim(),placeId=String(a.get("placeId"));if(!title)return toast("Món này tên gì?");if(data.favorites.some(x=>x.id!==f?.id&&(x.placeId||"")===placeId&&norm(x.title).replace(/\s+/g," ")===norm(title).replace(/\s+/g," "))){toast("Món này có trong sổ rồi.");return}const item={id:f?.id||uid(),title,category:String(a.get("category")),placeId,note:String(a.get("note")||""),often:!!a.get("often"),enabled:!!a.get("enabled")};data.favorites=f?data.favorites.map(x=>x.id===f.id?item:x):[item,...data.favorites];const saved=persist();closeModal();render();if(saved)toast("Đã ghi món vào sổ.")};
+function favoriteForm(f=null,seed=null){showModal(f?'Sửa món yêu thích':'Thêm món yêu thích','<form id="favForm" class="formgrid"><label class="field"><span>Tên món *</span><input name="title" class="input" required maxlength="180" value="'+esc(f?.title||seed?.title||"")+'"></label><label class="field"><span>Phân loại</span><select class="input" name="category">'+option(["Món chính","Ăn vặt","Đồ uống","Tráng miệng","Khác"].map(x=>[x,x]),f?.category||seed?.category||"Món chính")+'</select></label><label class="field wide"><span>Quán (không bắt buộc)</span><select class="input" name="placeId">'+option([["","Không gắn quán"],...all().map(p=>[p.id,p.name+" — "+p.area])],f?.placeId||seed?.placeId||"")+'</select></label><label class="field wide"><span>Ghi chú</span><textarea class="input" name="note" maxlength="3000">'+esc(f?.note||"")+'</textarea></label><label><input name="often" type="checkbox" '+(f?.often?'checked':'')+'> Hay ăn</label><label><input name="enabled" type="checkbox" '+(!f||f.enabled?'checked':'')+'> Tham gia vòng quay</label><div class="wide"><button class="btn primary" type="submit">Lưu món</button></div></form>');
+ $("#favForm").onsubmit=e=>{e.preventDefault();const a=new FormData(e.target),title=String(a.get("title")).trim();if(!title)return toast("Nhập tên món trước khi lưu.");if(data.favorites.some(x=>x.id!==f?.id&&norm(x.title).replace(/\s+/g," ")===norm(title).replace(/\s+/g," "))){toast("Món đã có trong danh sách");return}const item={id:f?.id||uid(),title,category:String(a.get("category")),placeId:String(a.get("placeId")),note:String(a.get("note")||""),often:!!a.get("often"),enabled:!!a.get("enabled")};data.favorites=f?data.favorites.map(x=>x.id===f.id?item:x):[item,...data.favorites];const saved=persist();closeModal();render();if(saved)toast("Đã lưu món yêu thích")};
 }
-function planForm(p,addPlace,chosen=[]){
- const clock=i=>String(18+Math.floor(i*75/60)).padStart(2,"0")+":"+String(i*75%60).padStart(2,"0");
- const stops=p?.stops?.map(x=>({...x}))||chosen.map((placeId,i)=>({placeId,time:clock(i)}));
- if(addPlace&&stops.length<5&&!stops.some(x=>x.placeId===addPlace))stops.push({placeId:addPlace,time:clock(stops.length)});
- showModal(p?'Sửa phiếu hẹn':'Viết phiếu hẹn','<form id="planForm" class="stack"><div class="formgrid"><label class="field wide"><span>Bữa này tên gì?</span><input class="input" name="title" maxlength="120" required value="'+esc(p?.title||"Một tối của hai đứa")+'"></label><label class="field"><span>Ngày</span><input class="input" type="date" name="date" required value="'+esc(p?.date||dayKey())+'"></label><label class="field"><span>Mấy người</span><select class="input" name="people">'+option(PEOPLE,p?.people||2)+'</select></label></div><div><b>Đi đâu, mấy giờ</b><div id="stopsEditor"></div></div><div class="field"><label for="stopSearch"><b>Thêm quán vào phiếu</b></label><input class="input" id="stopSearch" type="search" autocomplete="off" placeholder="Gõ tên quán hoặc món"><ul class="found" id="stopFound"></ul></div><div><button type="submit" class="btn primary">'+(p?'Lưu phiếu':'Viết xong')+'</button></div></form>');
- function drawStops(){$("#stopsEditor").innerHTML=stops.length?stops.map((s,i)=>{const x=find(s.placeId);return '<div class="stop"><input class="input" type="time" data-time="'+i+'" value="'+esc(s.time||"18:00")+'" aria-label="Giờ tới '+esc(nameOf(x)||"quán")+'"><b>'+esc(nameOf(x)||"Quán không còn trong sổ")+'</b><button type="button" class="icon-btn" data-remove="'+i+'" aria-label="Bỏ '+esc(nameOf(x)||"quán")+'">'+ico("x")+'</button></div>'}).join(""):'<p class="soft" style="padding:10px 0">Chưa có quán nào. Tìm ở ô dưới.</p>'}
- function drawFound(){
-  const q=norm($("#stopSearch").value).trim(),used=new Set(stops.map(s=>s.placeId));
-  const list=(q?seek(all(),$("#stopSearch").value):data.saved.map(find).filter(Boolean)).filter(x=>!used.has(x.id)).slice(0,6);
-  $("#stopFound").innerHTML=list.map(x=>'<li><button type="button" data-pick="'+esc(x.id)+'"><b>'+esc(nameOf(x))+'</b><small>'+esc(streetOf(x)+", "+shortArea(x.area)+(priceRange(x)?", "+priceRange(x):""))+'</small></button></li>').join('')||(q?'<li class="soft" style="padding:8px 4px">Không thấy quán nào tên vậy.</li>':'');
- }
- drawStops();drawFound();
- $("#stopSearch").oninput=drawFound;
- $("#stopSearch").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();$("#stopFound").querySelector("[data-pick]")?.click()}};
- $("#stopFound").onclick=e=>{const b=e.target.closest("[data-pick]");if(!b)return;if(stops.length>=5)return toast("Năm quán là no lắm rồi.");stops.push({placeId:b.dataset.pick,time:clock(stops.length)});$("#stopSearch").value="";drawStops();drawFound()};
- $("#stopsEditor").onchange=e=>{const t=e.target;if(t.matches("[data-time]"))stops[+t.dataset.time].time=t.value};
- $("#stopsEditor").onclick=e=>{const b=e.target.closest("[data-remove]");if(!b)return;stops.splice(+b.dataset.remove,1);drawStops();drawFound()};
- $("#planForm").onsubmit=e=>{e.preventDefault();if(!stops.length)return toast("Phiếu còn trống, thêm ít nhất một quán nhé.");if(new Set(stops.map(x=>x.placeId)).size!==stops.length)return toast("Có quán bị ghi hai lần.");const form=new FormData(e.target);stops.sort((a,b)=>(a.time||"99").localeCompare(b.time||"99"));const plan={...p,id:p?.id||uid(),title:String(form.get("title")).trim()||"Đi ăn",date:String(form.get("date")),time:stops[0].time||"",people:Number(form.get("people"))||2,stops:stops.map(x=>({...x})),status:p?.status||"planned"};data.plans=p?data.plans.map(x=>x.id===p.id?plan:x):[plan,...data.plans];compareIds.clear();const saved=persist();closeModal(false,()=>go("plans"));if(saved)toast(p?"Đã sửa phiếu.":"Phiếu viết xong. Giờ rủ người ta thôi.")};
+function planForm(p,addPlace,chosen=[]){const stops=p?.stops?.map(x=>({...x}))||chosen.map((placeId,i)=>({placeId,time:String(18+Math.floor(i*55/60)).padStart(2,"0")+":"+String(i*55%60).padStart(2,"0")}));if(addPlace&&stops.length<5&&!stops.some(x=>x.placeId===addPlace))stops.push({placeId:addPlace,time:"18:00"});showModal(p?'Chỉnh lịch hẹn':'Lên lịch hẹn','<form id="planForm"><div class="formgrid"><label class="field"><span>Tên lịch hẹn</span><input class="input" name="title" maxlength="120" required value="'+esc(p?.title||"Một tối của hai đứa")+'"></label><label class="field"><span>Ngày đi</span><input class="input" type="date" name="date" required value="'+esc(p?.date||new Date().toLocaleDateString("en-CA"))+'"></label><label class="field"><span>Giờ bắt đầu</span><input class="input" type="time" name="time" value="'+esc(p?.time||"18:00")+'"></label></div><div id="stopsEditor" class="card"></div><p><button type="button" class="btn tonal" id="addStop">＋ Thêm điểm dừng</button></p><button type="submit" class="btn primary">Lưu lịch hẹn</button></form>');
+ function drawStops(){const options=all().map(x=>[x.id,x.name+' — '+x.area]);$("#stopsEditor").innerHTML='<h3>Các điểm dừng (tối đa 5)</h3>'+stops.map((s,i)=>'<div class="itemRow"><div style="flex:1"><label class="field"><span>Điểm '+(i+1)+'</span><select class="input" data-stop="'+i+'">'+option(options,s.placeId)+'</select></label><input class="input" type="time" data-time="'+i+'" value="'+esc(s.time||"18:00")+'"></div><button type="button" class="btn small" data-remove="'+i+'">Xóa</button></div>').join("")}
+ drawStops();$("#addStop").onclick=()=>{if(stops.length>=5)return toast("Tối đa 5 điểm dừng");if(!all().length)return toast("Chưa có địa điểm");stops.push({placeId:all()[0].id,time:"18:00"});drawStops()};
+ $("#stopsEditor").onchange=e=>{const t=e.target;if(t.matches("[data-stop]"))stops[+t.dataset.stop].placeId=t.value;if(t.matches("[data-time]"))stops[+t.dataset.time].time=t.value};
+ $("#stopsEditor").onclick=e=>{const b=e.target.closest("[data-remove]");if(!b)return;stops.splice(+b.dataset.remove,1);drawStops()};
+ $("#planForm").onsubmit=e=>{e.preventDefault();if(!stops.length)return toast("Cần ít nhất một địa điểm");if(new Set(stops.map(x=>x.placeId)).size!==stops.length)return toast("Mỗi điểm dừng chỉ được xuất hiện một lần");const form=new FormData(e.target);const plan={id:p?.id||uid(),title:String(form.get("title")),date:String(form.get("date")),time:String(form.get("time")),stops:stops.map(x=>({...x})),status:p?.status||"planned"};data.plans=p?data.plans.map(x=>x.id===p.id?plan:x):[plan,...data.plans];const saved=persist();closeModal();render();if(saved)toast("Đã lưu lịch hẹn")};
 }
 function exportBackup(){
  let images=personalPhotos;
  if("indexedDB" in window && !photosReady){
-  if(!photoStoreFailed){toast("Đang đọc ảnh trên máy. Bạn thử lại sau vài giây.");return false}
-  if(!confirm("Không đọc được ảnh trên máy này. Tải bản sao chỉ gồm chữ?"))return false;
+  if(!photoStoreFailed){toast("Đang đọc ảnh trên thiết bị. Vui lòng thử lại sau.");return false}
+  if(!confirm("Không đọc được bộ nhớ ảnh. Tải bản sao chỉ gồm dữ liệu sổ?"))return false;
   images=undefined;
  }
  const file=new Blob([JSON.stringify({schema:KEY,exportedAt:new Date().toISOString(),data,images})],{type:"application/json"});
@@ -754,96 +378,85 @@ async function importBackup(file){
  try{
   const parsed=JSON.parse(await file.text());
   if(parsed?.schema!==KEY||!validNotebook(parsed.data)||(parsed.images!==undefined&&!validPhotos(parsed.images))){
-   toast("Tệp này không phải bản sao lưu của Happy Meal.");return;
+   toast("Tệp không phải bản sao lưu Happy Meal hợp lệ.");return;
   }
   const book=parsed.data,cloud=window.HappyMealCloud?.view?.();
-  const summary=book.saved.length+" quán để dành, "+book.favorites.length+" món ruột và "+book.plans.length+" phiếu hẹn.";
-  if(!confirm("Thay sổ trên máy này bằng bản sao gồm "+summary+
-    (parsed.images!==undefined?" Ảnh riêng cũng được khôi phục.":"")+
-    (cloud?.user?" Sổ mới sẽ được lưu lên tài khoản Google đang đăng nhập.":"")))return;
+  const summary=book.saved.length+" quán đã lưu, "+book.favorites.length+" món yêu thích và "+book.plans.length+" lịch hẹn.";
+  if(!confirm("Thay sổ trên thiết bị này bằng bản sao gồm "+summary+
+    (parsed.images!==undefined?" Ảnh riêng cũng sẽ được khôi phục.":"")+
+    (cloud?.user?" Sổ mới sẽ được đồng bộ lên tài khoản đang đăng nhập.":"")))return;
   await restoreBackup(book,parsed.images);
-  toast("Đã mở lại sổ từ bản sao.");
- }catch(error){toast(error instanceof SyntaxError?"Tệp bị hỏng, không đọc được.":(error.message||"Không khôi phục được bản sao."))}
+  toast("Đã khôi phục sổ Happy Meal.");
+ }catch(error){toast(error instanceof SyntaxError?"Tệp không đúng định dạng JSON.":(error.message||"Không thể khôi phục bản sao."))}
 }
-function route(plan){const stops=(plan.stops||[]).map(x=>find(x.placeId)).filter(Boolean);if(!stops.length)return toast("Phiếu này không còn quán nào.");const q=p=>p.name+", "+p.address;const url=new URL("https://www.google.com/maps/dir/");url.searchParams.set("api","1");url.searchParams.set("destination",q(stops[stops.length-1]));if(stops.length>1)url.searchParams.set("origin",q(stops[0]));if(stops.length>2)url.searchParams.set("waypoints",stops.slice(1,-1).map(q).join("|"));window.open(url.toString(),"_blank","noopener,noreferrer")}
-
-/* ---------- Bấm, gõ, đổi ---------- */
-const clearFilters=()=>{filters={q:"",area:"",kind:"",cuisine:"",budget:"",people:filters.people};cheapFirst=false;pageSize=24;render()};
+function route(plan){const stops=(plan.stops||[]).map(x=>find(x.placeId)).filter(Boolean);if(!stops.length)return toast("Lịch không có quán hợp lệ");const q=p=>p.name+", "+p.address;const url=new URL("https://www.google.com/maps/dir/");url.searchParams.set("api","1");url.searchParams.set("destination",q(stops[stops.length-1]));if(stops.length>1)url.searchParams.set("origin",q(stops[0]));if(stops.length>2)url.searchParams.set("waypoints",stops.slice(1,-1).map(q).join("|"));window.open(url.toString(),"_blank","noopener,noreferrer")}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
- if(b.dataset.tab){if(b.dataset.tab==="wheel"&&b.classList?.contains?.("lazy")){wheelView="wheel";verdict=null}clearTimeout(toast.timer);$("#toastHost").innerHTML="";go(b.dataset.tab);return}
- if(b.dataset.view){wheelView=b.dataset.view;render();return}
- if(b.dataset.duel){duelStep(b.dataset.duel);return}
- if(b.dataset.source){wheelFrom=b.dataset.source;wheelPool=wheelFrom==="duel"?wheelPool:[];verdict=null;spinRow=0;render();return}
- if(b.dataset.look){data.theme=b.dataset.look;theme();persist();render();return}
- if(b.dataset.cuisine!==undefined){
-  filters.cuisine=b.dataset.cuisine;pageSize=24;
-  if(tab!=="explore"){filters={q:"",area:"",kind:"",cuisine:b.dataset.cuisine,budget:"",people:filters.people};go("explore");return}
-  const left=$(".dishes")?.scrollLeft;render();if($(".dishes"))$(".dishes").scrollLeft=left;return;
- }
+ if(b.dataset.tab){tab=b.dataset.tab;pageSize=24;render();return}
+ if(b.id==='syncTopButton'){tab='cloud';render();return}
+ if(b.dataset.cuisine!==undefined){filters.cuisine=b.dataset.cuisine;pageSize=24;render();return}
  if(b.id==="themeToggle"){data.theme=isDark()?"light":"dark";theme();persist();if(tab==="settings")render();return}
- if(b.id==="mute"){data.sound=data.sound===false;persist();if(tab==="settings")render();else b.textContent=data.sound===false?"Bật tiếng lách cách":"Tắt tiếng";return}
- if(b.id==="export"){exportBackup();return}
- if(b.id==="cheap"){cheapFirst=!cheapFirst;pageSize=24;render();return}
- if(b.id==="resetFilters"||b.id==="resetFilters2"){clearFilters();return}
- if(b.id==="more"){const seen=pageSize;pageSize+=24;$("#found").innerHTML=results(false);$("#found").querySelectorAll(".sign")[seen]?.focus({preventScroll:true});return}
- if(b.id==="reshuffle"){wheelPool=[];verdict=null;render();return}
- if(b.id==="spin"){spin();return}
+ if(b.id==="backupBtn"||b.id==="export"){exportBackup();return}
+ if(b.id==="moreChips"){chipsExpanded=!chipsExpanded;render();$("#moreChips")?.focus();return}
+ if(b.id==="people"){filters.people=filters.people===1?2:1;render();return}
+ if(b.id==="resetFilters"){filters={q:"",area:"",kind:"",cuisine:"",budget:"",people:1};pageSize=24;render();return}
+ if(b.id==="more"){pageSize+=24;render();return}
+ if(b.id==="spin"){
+ if(isSpinning)return;
+ const active=data.favorites.filter(x=>x.enabled);if(!active.length)return;
+ const index=randomIndex(active.length),winner=active[index],sector=360/active.length;
+ isSpinning=true;b.disabled=true;
+ $("#wheelResult").textContent="Đang chọn món…";
+ spins=Math.ceil(spins/360)*360+1440+(360-(index+.5)*sector)%360;
+ const disk=$("#wheelDisk");if(disk)disk.style.transform="rotate("+spins+"deg)";
+ const finish=()=>{
+  data.lastWinner=winner.id;persist();isSpinning=false;spinTimeout=null;
+  if(tab==="wheel")render();else toast("Vòng quay đã chọn "+winner.title);
+ };
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches)finish();
+ else spinTimeout=setTimeout(finish,1800);
+ return;
+}
  const id=b.dataset.id;switch(b.dataset.action){
  case "pickBackup":$("#importFile").click();break;
  case "cloudSignIn":window.HappyMealCloud?.signIn?.();break;
  case "cloudSignOut":window.HappyMealCloud?.signOut?.();break;
  case "cloudRetry":window.HappyMealCloud?.retry?.();break;
- case "cloudUseCloud":if(confirm("Lấy bản trên Google thay cho bản ở máy này? Bản ở máy sẽ được tải về trước."))if(exportBackup())window.HappyMealCloud?.useCloud?.();break;
- case "cloudUseDevice":if(confirm("Lấy bản ở máy này thay cho bản trên Google? Thay đổi từ máy khác chưa kịp về đây sẽ mất."))if(exportBackup())window.HappyMealCloud?.useDevice?.();break;
+ case "cloudUseCloud":if(confirm("Dùng dữ liệu trên Google sẽ thay bản hiện tại của thiết bị. Trình duyệt sẽ tải sao lưu trước khi thay. Tiếp tục?")){if(exportBackup())window.HappyMealCloud?.useCloud?.()}break;
+ case "cloudUseDevice":if(confirm("Ghi đè bản Google bằng dữ liệu trên thiết bị này? Nếu một thiết bị khác vừa thay đổi, dữ liệu trên đó có thể bị thay. Tiếp tục?")){if(exportBackup())window.HappyMealCloud?.useDevice?.()}break;
  case "compare":
   if(compareIds.has(id))compareIds.delete(id);
-  else if(compareIds.size>=3){toast("Bàn cân để được ba quán thôi. Bỏ bớt một quán đã.");break}
+  else if(compareIds.size>=3)toast("Bạn chỉ so sánh tối đa ba quán. Hãy bỏ chọn một quán trước.");
   else compareIds.add(id);
-  closeModal();render();break;
+  render();break;
  case "showComparison":comparison();break;
  case "clearComparison":compareIds.clear();render();break;
- case "compareToPlan":planForm(null,null,[...compareIds].filter(x=>!!find(x)));break;
- case "love":{
-  const place=find(id),dish=place?.dishes?.[Number(b.dataset.index)];if(!dish)return;
-  const had=loves(place,dish);
-  data.favorites=had?data.favorites.filter(f=>f!==had):[{id:uid(),title:dish,category:place.kind==="dessert"?"Tráng miệng":place.kind==="food"?"Món chính":"Đồ uống",placeId:id,note:"",often:false,enabled:true},...data.favorites];
-  persist();b.setAttribute("aria-pressed",String(!had));if(isBook(tab))render();break;
+ case "compareToPlan":{const chosen=[...compareIds].filter(x=>!!find(x));closeModal();planForm(null,null,chosen);break}
+ case "favoriteFromPlace":{
+  const place=find(id),index=Number(b.dataset.index),dish=place?.dishes?.[index];
+  if(!dish)return;
+  closeModal();
+  favoriteForm(null,{title:dish,placeId:id,category:place.kind==="dessert"?"Tráng miệng":place.kind==="food"?"Món chính":"Đồ uống"});
+  break;
  }
  case "details":detail(id);break;case "newplace":placeForm();break;
- case "save":{
-  const on=!data.saved.includes(id);data.saved=on?[...data.saved,id]:data.saved.filter(x=>x!==id);persist();
-  for(const k of document.querySelectorAll('.keep[data-action="save"]'))if(k.dataset.id===id)k.setAttribute("aria-pressed",String(on));
-  if(on&&data.saved.length===1)toast("Quán nằm trong Sổ ăn rồi nha.");break;
- }
+ case "save":data.saved=data.saved.includes(id)?data.saved.filter(x=>x!==id):[...data.saved,id];persist();render();break;
  case "planadd":planForm(null,id);break;case "newfavorite":favoriteForm();break;
  case "editfavorite":favoriteForm(data.favorites.find(x=>x.id===id));break;
- case "removefavorite":if(confirm("Bỏ món này khỏi sổ?")){data.favorites=data.favorites.filter(x=>x.id!==id);persist();render()}break;
- case "dropslice":if(isSpinning)break;if(wheelSource()==="mine"){const f=data.favorites.find(x=>x.id===id);if(f)f.enabled=false;persist()}else{const from=wheelPool.from;wheelPool=wheelPool.filter(x=>x!==id);wheelPool.from=from}verdict=null;render();break;
- case "newplan":planForm();break;
+ case "removefavorite":if(confirm("Xóa món yêu thích này?")){data.favorites=data.favorites.filter(x=>x.id!==id);persist();render()}break;
+ case "disable":{const f=data.favorites.find(x=>x.id===id);if(f)f.enabled=false;persist();render();break}
+ case "switchtab":tab=id;render();break;case "newplan":planForm();break;
  case "editplan":planForm(data.plans.find(x=>x.id===id));break;
- case "removeplan":if(confirm("Xé phiếu hẹn này?")){data.plans=data.plans.filter(x=>x.id!==id);persist();render()}break;
- case "memory":memoryForm(data.plans.find(x=>x.id===id));break;
- case "invite":inviteForm(data.plans.find(x=>x.id===id));break;
+ case "removeplan":if(confirm("Xóa lịch hẹn này?")){data.plans=data.plans.filter(x=>x.id!==id);persist();render()}break;
  case "route":route(data.plans.find(x=>x.id===id));break;
  }});
-document.addEventListener("change",e=>{const t=e.target;if(t.dataset.enabled){const f=data.favorites.find(x=>x.id===t.dataset.enabled);if(f)f.enabled=t.checked;persist();return}if(t.id==="people"){filters.people=Number(t.value)||2;pageSize=24;render();$("#people")?.focus();return}if(["area","kind","budget"].includes(t.id)){filters[t.id]=t.value;if(t.id==="kind")filters.cuisine="";pageSize=24;render();$("#"+t.id)?.focus();return}if(t.id==="importFile"){const file=t.files?.[0];t.value="";void importBackup(file);return}});
-// Chỉ vẽ lại danh sách khi gõ, ô tìm giữ nguyên để gõ dấu tiếng Việt không bị ngắt
-document.addEventListener("input",e=>{if(e.target.id==="search"){filters.q=e.target.value;pageSize=24;$("#found").innerHTML=results(false)}});
+document.addEventListener("change",e=>{const t=e.target;if(t.dataset.enabled){const f=data.favorites.find(x=>x.id===t.dataset.enabled);if(f)f.enabled=t.checked;persist();return}if(["area","kind","budget"].includes(t.id)){filters[t.id]=t.value;if(t.id==="kind")chipsExpanded=false;if(t.id==="kind")filters.cuisine="";pageSize=24;render();return}if(t.id==="themeSelect"){data.theme=t.value;theme();persist();return}if(t.id==="importFile"){const file=t.files?.[0];t.value="";void importBackup(file);return}});
+document.addEventListener("input",e=>{if(e.target.id==="search"){filters.q=e.target.value;const pos=e.target.selectionStart;pageSize=24;const body=$("#app");const section=body.querySelector(".catalog")||body.querySelector(".empty");const height=window.scrollY;render();const input=$("#search");input.focus();input.setSelectionRange(pos,pos);window.scrollTo(0,height)}});
+
 document.addEventListener("submit",e=>{
  if(e.target?.id!=="firebaseSetup")return;
  e.preventDefault();
  const f=new FormData(e.target);
  window.HappyMealCloud?.configure?.({apiKey:f.get('apiKey'),projectId:f.get('projectId'),authDomain:f.get('authDomain'),appId:f.get('appId')});
-});
-function readHash(){
- const h=typeof location==="undefined"?"":location.hash;
- if(h.startsWith("#ru=")){history.replaceState(null,"",location.pathname+location.search);tab="explore";render();showInvite(h.slice(4));return}
- tab=Object.keys(HASH).find(k=>HASH[k]&&HASH[k]===h)||"explore";render();
-}
-window.addEventListener("popstate",()=>{
- if(closeModal.skip){const next=closeModal.next;closeModal.skip=false;closeModal.next=null;next?.();return}
- if($("#modalWrap")){closeModal(true);return}
- readHash();
 });
 window.HappyMealHost={
  get:()=>JSON.parse(JSON.stringify(data)),
@@ -856,10 +469,10 @@ window.HappyMealHost={
   data=next;$("#storageWarning").hidden=true;
   theme();render();
  },
- refresh:()=>{if(tab==="settings"&&!$("#firebaseSetup")?.contains?.(document.activeElement))render()}
+ refresh:()=>{if(tab==="cloud")render();else updateSyncButton()}
 };
 if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 
-fetch("./catalog.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(json=>{catalog=(json.places||[]).filter(p=>AREAS.includes(p.area));readHash()}).catch(()=>{render();toast("Không tải được danh sách quán. Có mạng thì tải lại trang nhé.")});
+fetch("./catalog.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(json=>{catalog=(json.places||[]).filter(p=>AREAS.includes(p.area));render()}).catch(()=>{render();toast("Không tải được danh mục địa điểm. Hãy tải lại trang khi có mạng.")});
 load();render();initPhotoStore();if(matchMedia)matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>{if(data.theme==="system")theme()});
 </script><script type="module" src="./firebase-sync.js"></script></body></html>

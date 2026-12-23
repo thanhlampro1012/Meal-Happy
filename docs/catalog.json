@@ -17,7 +17,7 @@
       "address": "8 Thủ Khoa Huân, phường Bến Thành, TP.HCM",
       "addressSource": "Website chính thức Pizza 4P’s",
       "mapUrl": "https://maps.app.goo.gl/g599auJNcDBpAbZN7",
-      "description": "Có ban công nhìn ra khu Bến Thành. Gọi pizza nửa này nửa kia để ăn được hai vị. Cuối tuần nên đặt bàn trước.",
+      "description": "Pizza để chia đôi, một bữa tối thong thả trong căn nhà có ban công nhìn ra khu Bến Thành. Đặt bàn trước vào cuối tuần. Có thể gọi pizza nửa này nửa kia để thử hai vị.",
       "dishes": [
         "Pizza bốn loại phô mai",
         "Pizza nửa–nửa",
@@ -65,7 +65,7 @@
       "address": "10 Đặng Tất, phường Tân Định, TP.HCM",
       "addressSource": "Website chính thức Cục Gạch Quán, đối chiếu MICHELIN",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%E1%BB%A5c%20G%E1%BA%A1ch%20Qu%C3%A1n%2010%20%C4%90%E1%BA%B7ng%20T%E1%BA%A5t%2C%20ph%C6%B0%E1%BB%9Dng%20T%C3%A2n%20%C4%90%E1%BB%8Bnh%2C%20TP.HCM",
-      "description": "Cơm Việt trong căn nhà cũ có cây xanh và hồ cá. Gọi vài món ăn chung mới vui. Muốn ngồi nói chuyện lâu thì xin bàn xa nhóm đông.",
+      "description": "Bữa cơm Việt để cùng chia sẻ trong không gian nhà cũ, có cây xanh và hồ cá. Gọi vài món dùng chung sẽ dễ thử nhiều vị. Nếu muốn nói chuyện lâu, nhờ quán xếp bàn xa nhóm đông.",
       "dishes": [
         "Đậu hũ chiên sả ớt",
         "Canh chua cá hú",
@@ -116,7 +116,7 @@
       "address": "52 Võ Văn Tần, phường Xuân Hòa, TP.HCM",
       "addressSource": "Website chính thức Chay Garden",
       "mapUrl": "https://maps.app.goo.gl/JPEVuUR9CyeQzCvt6",
-      "description": "Quán chay trong hẻm, có vườn, món bày đẹp. Nhớ là chi nhánh Võ Văn Tần. Đi buổi tối thì hỏi trước giờ nhận món cuối.",
+      "description": "Một khu vườn trong hẻm với món chay trình bày đẹp, dễ chọn cho buổi hẹn nhẹ nhàng. Chọn đúng chi nhánh Võ Văn Tần. Có thể hỏi quán giờ nhận món cuối trước khi đến buổi tối.",
       "dishes": [
         "Gỏi nấm khoai môn sốt chanh dây",
         "Lẩu thuyền hoa",
@@ -164,7 +164,7 @@
       "address": "136/9 Lê Thánh Tôn, phường Bến Thành, TP.HCM",
       "addressSource": "MICHELIN Guide; đối chiếu hồ sơ Tripadvisor",
       "mapUrl": "https://maps.app.goo.gl/ZqPLaaz2ptgiLMUU9",
-      "description": "Quán trong hẻm gần chợ Bến Thành, gọi bánh xèo với cơm chiên rồi chia nhau. Số nhà là 136/9, đừng lộn với chi nhánh Nguyễn Thái Bình.",
+      "description": "Quán trong hẻm gần chợ Bến Thành, hợp cùng gọi bánh xèo và cơm chiên để chia sẻ. Địa chỉ đầy đủ có số hẻm 136/9; đừng nhầm với chi nhánh Nguyễn Thái Bình.",
       "dishes": [
         "Bánh xèo tôm thịt",
         "Cơm chiên tôm trứng trong trái dừa"
@@ -213,7 +213,7 @@
       "address": "89 Tôn Thất Đạm, Quận 1, TP.HCM",
       "addressSource": "Website chính thức Anan Saigon",
       "mapUrl": "https://www.google.com/maps/place/Anan+Saigon/@10.771729,106.7007043,17z/data=!4m16!1m10!4m9!1m0!1m6!1m2!1s0x31752f412769f767:0xef37ef32f9a503e7!2zQW5hbiBTYWlnb24sIDg5IFTDtG4gVGjhuqV0IMSQ4bqhbSwgQuG6v24gTmdow6ksIEhvIENoaSBNaW5oIENpdHksIEjhu5MgQ2jDrSBNaW5oLCBWaWV0bmFt!2m2!1d106.702893!2d10.771729!3e0!3m4!1s0x31752f412769f767:0xef37ef32f9a503e7!8m2!3d10.771729!4d106.702893",
-      "description": "Món Việt làm kiểu mới trong căn nhà phố giữa chợ cũ. Tasting menu phải đặt trước, giá ở đây tính theo bữa đó, gọi món lẻ sẽ khác.",
+      "description": "Món Việt được biến tấu trong căn nhà phố giữa chợ cũ, dành cho một buổi tối muốn trải nghiệm ẩm thực. Tasting menu cần đặt trước. Dự trù bên dưới dành cho bữa trải nghiệm; gọi món lẻ và đồ uống có mức chi khác.",
       "dishes": [
         "Bánh xèo taco",
         "Bún chả Bourdain",
@@ -266,7 +266,7 @@
       "address": "19 Ngô Văn Năm, Quận 1, TP.HCM",
       "addressSource": "Website chính thức Quán Bụi",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20B%E1%BB%A5i%20Original%2019%20Ng%C3%B4%20V%C4%83n%20N%C4%83m%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "Món Việt ba miền, nhà gỗ ấm cúng. Quán có nhiều chi nhánh, chỗ này là Original ở số 19 Ngô Văn Năm.",
+      "description": "Món Việt ba miền và những góc nhà gỗ ấm, hợp một bữa cơm chung sau ngày làm việc. Quán có nhiều chi nhánh; chọn Original ở số 19 Ngô Văn Năm. Hỏi chỗ ngồi khi đặt bàn.",
       "dishes": [
         "Bánh xèo",
         "Phở",
@@ -315,7 +315,7 @@
       "address": "Lầu 2, 27 Ngô Đức Kế, Quận 1, TP.HCM",
       "addressSource": "Hồ sơ do quán quản lý trên Tripadvisor",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=The%20Workshop%20Coffee%20L%E1%BA%A7u%202%2C%2027%20Ng%C3%B4%20%C4%90%E1%BB%A9c%20K%E1%BA%BF%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "Cà phê pha tay và bữa sáng trên lầu một căn nhà cũ, phải leo cầu thang. Uống xong đi bộ loanh quanh Đồng Khởi là vừa.",
+      "description": "Cà phê pha thủ công và bữa sáng trên lầu một căn nhà cũ, hợp buổi hẹn ban ngày. Có cầu thang lên quán. Dễ kết hợp đi bộ khu Đồng Khởi sau khi uống cà phê.",
       "dishes": [
         "Cà phê pour-over",
         "Cappuccino",
@@ -360,7 +360,7 @@
       "address": "120–122 Lê Lợi, Quận 1, TP.HCM",
       "addressSource": "Hồ sơ do quán quản lý trên Tripadvisor",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=OKKIO%20Caffe%20%C2%B7%20L%C3%AA%20L%E1%BB%A3i%20120%E2%80%93122%20L%C3%AA%20L%E1%BB%A3i%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "Tiệm cà phê nhỏ gần Bến Thành, ghé sau bữa trưa hoặc lúc đi dạo mỏi chân. Cuối tuần hay hết chỗ.",
+      "description": "Một điểm dừng cà phê nhỏ gần Bến Thành, phù hợp nối tiếp sau bữa trưa hoặc một vòng đi dạo. Chọn đúng chi nhánh Lê Lợi; kiểm tra chỗ ngồi khi đi vào cuối tuần.",
       "dishes": [
         "Cà phê",
         "Trà"
@@ -404,7 +404,7 @@
       "address": "19 Lê Thánh Tôn, Quận 1, TP.HCM",
       "addressSource": "Hồ sơ do quán quản lý trên Tripadvisor",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Usine%20%C2%B7%20L%C3%AA%20Th%C3%A1nh%20T%C3%B4n%2019%20L%C3%AA%20Th%C3%A1nh%20T%C3%B4n%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "Vừa là quán cà phê vừa bán đồ xinh, ăn brunch xong ngắm đồ. Nhớ là chi nhánh Lê Thánh Tôn.",
+      "description": "Café kết hợp cửa hàng lifestyle, hợp cùng ăn brunch rồi thong thả xem đồ. Chi nhánh Lê Thánh Tôn khác các điểm L’Usine còn lại. Kiểm tra menu và giờ phục vụ món trước khi đi.",
       "dishes": [
         "Cà phê",
         "Brunch kiểu Âu"
@@ -445,7 +445,7 @@
       "address": "46A Đinh Công Tráng, TP.HCM",
       "addressSource": "Tripadvisor và MICHELIN Guide trong hồ sơ địa điểm",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20X%C3%A8o%2046A%2046A%20%C4%90inh%20C%C3%B4ng%20Tr%C3%A1ng%2C%20TP.HCM",
-      "description": "Bánh to, hỏi trước rồi hãy gọi. Bếp mở nên hôm nào trời oi thì hơi nóng.",
+      "description": "Cùng cuốn bánh xèo tôm thịt trong buổi hẹn ăn uống thoải mái, không cần quá cầu kỳ. Khẩu phần bánh lớn, có thể hỏi trước rồi gọi để chia sẻ. Bếp mở có thể nóng vào ngày oi.",
       "dishes": [
         "Bánh xèo tôm thịt",
         "Gỏi gà",
@@ -485,7 +485,7 @@
       "address": "14/5 Bis Kỳ Đồng, phường Xuân Hòa, TP.HCM",
       "addressSource": "MICHELIN Guide",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20Mi%E1%BA%BFn%20G%C3%A0%20K%E1%BB%B3%20%C4%90%E1%BB%93ng%2014%2F5%20Bis%20K%E1%BB%B3%20%C4%90%E1%BB%93ng%2C%20ph%C6%B0%E1%BB%9Dng%20Xu%C3%A2n%20H%C3%B2a%2C%20TP.HCM",
-      "description": "Phở gà, miến gà cho buổi sáng. Tìm đường thì gõ đủ 14/5 Bis.",
+      "description": "Phở hoặc miến gà nóng cho một buổi sáng đi cùng nhau, rồi tìm thêm quán nước gần đó. Lưu đủ phần 14/5 Bis khi tìm đường. Đây là điểm ăn sáng hoặc ăn nhanh.",
       "dishes": [
         "Phở gà",
         "Miến gà"
@@ -528,7 +528,7 @@
       "address": "169 Calmette, Quận 1, TP.HCM",
       "addressSource": "Website chính thức Maison Marou",
       "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=Maison+Marou+Flagship+Saigon,+169+%C4%90.+Calmette,+Qu%E1%BA%ADn+1,+H%E1%BB%93+Ch%C3%AD+Minh",
-      "description": "Bánh và đồ uống chocolate, ngọt ngào cho cuối buổi. Trang của quán ghi số 169, chỗ khác có khi ghi 167–169.",
+      "description": "Chia nhau một chiếc bánh và đồ uống chocolate, một điểm kết thúc ngọt ngào sau bữa ăn. Website hiện ghi số 169; các hồ sơ cũ có thể ghi 167–169. Mua chocolate mang về là lựa chọn thêm.",
       "dishes": [
         "Chocolate nóng",
         "Bánh chocolate",
@@ -575,7 +575,7 @@
       "area": "Quận 1",
       "address": "100 Thạch Thị Thanh, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Cơm tấm khu Tân Định, no rồi đi dạo. Gọi dĩa nhiều món thì hỏi giá trước.",
+      "description": "Thêm một lựa chọn cơm tấm ở khu Tân Định để hẹn ăn no rồi đi dạo. Nên hỏi giá phần kết hợp nhiều món trước khi chọn.",
       "budgetMin": 45000,
       "budgetMax": 85000,
       "dishes": [
@@ -609,7 +609,7 @@
       "area": "Quận 1",
       "address": "139 Đề Thám, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Tô bún thịt nướng gọn lẹ ở trung tâm. Đói thì thêm chả giò.",
+      "description": "Bún thịt nướng cho một bữa ăn gọn ở trung tâm. Có thể chọn thêm chả giò nếu đói; ghi lại khẩu vị nước mắm để lần sau dễ đặt.",
       "budgetMin": 30000,
       "budgetMax": 55000,
       "dishes": [
@@ -643,7 +643,7 @@
       "area": "Quận 1",
       "address": "175C Cô Giang, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bún thịt nướng trên đường Cô Giang, dành cho hôm ngán cơm.",
+      "description": "Một điểm bún thịt nướng trên đường Cô Giang để thử khi muốn đổi bữa cơm. Dự trù thêm nếu gọi phần nhiều thịt hoặc món ăn kèm.",
       "budgetMin": 55000,
       "budgetMax": 85000,
       "dishes": [
@@ -677,7 +677,7 @@
       "area": "Quận 1",
       "address": "163 Lê Thánh Tôn, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Đang đi chơi quanh Bến Thành mà đói thì ghé làm tô bún riêu.",
+      "description": "Ghé ăn bún riêu khi hai bạn đang đi chơi khu Bến Thành. Phù hợp một điểm ăn no trong lịch trình dạo phố; hỏi giá phần thường trước khi gọi.",
       "budgetMin": 45000,
       "budgetMax": 70000,
       "dishes": [
@@ -709,7 +709,7 @@
       "area": "Tân Bình",
       "address": "135 Bành Văn Trân, Tân Bình, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bún bò ăn sáng hay ăn no đều được. Nhớ ghi lại mức cay của người kia.",
+      "description": "Bún bò cho buổi hẹn ăn sáng hoặc ăn no ở Tân Bình. Hai bạn có thể ghi lại phần thịt yêu thích và mức cay để quay lại dễ hơn.",
       "budgetMin": 40000,
       "budgetMax": 70000,
       "dishes": [
@@ -742,7 +742,7 @@
       "area": "Tân Bình",
       "address": "39 Ni Sư Huỳnh Liên, Tân Bình, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bún bò bình dân khu Bảy Hiền. Thêm giò, thêm thịt thì hỏi giá.",
+      "description": "Một địa chỉ bún bò bình dân ở khu Bảy Hiền cho ngày muốn ăn đơn giản. Chọn tô cơ bản rồi hỏi giá nếu thêm giò hoặc thịt.",
       "budgetMin": 35000,
       "budgetMax": 60000,
       "dishes": [
@@ -775,7 +775,7 @@
       "area": "Quận 3",
       "address": "300 Võ Văn Tần, Quận 3, TP.HCM",
       "addressSource": "Restaurant Guru — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bún bò trên đường Võ Văn Tần, ăn xong gần đó có chè.",
+      "description": "Thử một bữa bún bò trên tuyến Võ Văn Tần rồi nối lịch hẹn với quán chè gần đó. Phần nhiều thịt sẽ cần ngân sách cao hơn phần thường.",
       "budgetMin": 55000,
       "budgetMax": 90000,
       "dishes": [
@@ -808,7 +808,7 @@
       "area": "Gò Vấp",
       "address": "129A Đường Số 3, Gò Vấp, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bún riêu ở Gò Vấp. Nên xem quán bán giờ nào rồi hãy chạy qua.",
+      "description": "Bổ sung một quán bún riêu ở Gò Vấp cho những ngày muốn ăn gần khu mình ở. Nên kiểm tra menu và thời gian bán trước khi đến.",
       "budgetMin": 30000,
       "budgetMax": 55000,
       "dishes": [
@@ -840,7 +840,7 @@
       "area": "Quận 5",
       "address": "413–415 Nguyễn Trãi, phường An Đông, TP.HCM",
       "addressSource": "MICHELIN Guide — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Phở bò được MICHELIN giới thiệu, ở Chợ Lớn. Giá cao hơn phở bình dân.",
+      "description": "Địa chỉ phở bò được MICHELIN giới thiệu để dành cho một bữa ăn đổi vị ở Chợ Lớn. Dự trù cao hơn nhóm phở bình dân.",
       "budgetMin": 80000,
       "budgetMax": 120000,
       "dishes": [
@@ -876,7 +876,7 @@
       "area": "Quận 1",
       "address": "63/6 Pasteur, phường Sài Gòn, TP.HCM",
       "addressSource": "MICHELIN Guide — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Quán phở trong hẻm Pasteur. Mở bản đồ đúng số 63/6, và xem giờ bán trước khi tới.",
+      "description": "Một bữa phở trong hẻm Pasteur cho lịch hẹn ở trung tâm. Mở bản đồ theo đúng số 63/6 và kiểm tra giờ bán trước khi ghé.",
       "budgetMin": 50000,
       "budgetMax": 80000,
       "dishes": [
@@ -908,7 +908,7 @@
       "area": "Tân Bình",
       "address": "339 Lê Văn Sỹ, Tân Bình, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Phở trên đường Lê Văn Sỹ. Thêm thịt, thêm trứng thì tính thêm.",
+      "description": "Một lựa chọn phở trên đường Lê Văn Sỹ để hẹn ăn sáng hoặc ăn no. Chọn phần vừa sức và hỏi giá khi thêm thịt, trứng hay nước uống.",
       "budgetMin": 55000,
       "budgetMax": 95000,
       "dishes": [
@@ -940,7 +940,7 @@
       "area": "Quận 1",
       "address": "34 Cô Bắc, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Hai đứa gọi một tô khô, một tô nước rồi đổi nhau. Ăn xong đi dạo Cô Giang, kiếm ly chè.",
+      "description": "Hai người có thể thử một tô khô và một tô nước để tìm kiểu mình thích. Đây là điểm ăn no để nối với một món chè hoặc đi dạo khu Cô Giang.",
       "budgetMin": 50000,
       "budgetMax": 80000,
       "dishes": [
@@ -973,7 +973,7 @@
       "area": "Quận 3",
       "address": "389 Võ Văn Tần, Quận 3, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Hủ tiếu ngồi quán, giá cao hơn ngoài vỉa hè.",
+      "description": "Thêm một bữa hủ tiếu vào danh sách khám phá Quận 3. Đây là lựa chọn giá cao hơn quán hủ tiếu vỉa hè, nên xem menu trước để giữ kế hoạch chi tiêu.",
       "budgetMin": 70000,
       "budgetMax": 120000,
       "dishes": [
@@ -1007,7 +1007,7 @@
       "area": "Quận 1",
       "address": "62 Tôn Thất Thiệp, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Hủ tiếu ngay trung tâm. Tô thường với tô có cua giá khác nhau, nhớ hỏi.",
+      "description": "Một điểm hủ tiếu để thử khi hai bạn hẹn nhau ở trung tâm. Hỏi rõ phần thường và phần có cua vì ngân sách có thể khác nhau.",
       "budgetMin": 45000,
       "budgetMax": 75000,
       "dishes": [
@@ -1040,7 +1040,7 @@
       "area": "Quận 5",
       "address": "455 Nguyễn Trãi, Quận 5, TP.HCM",
       "addressSource": "Tripadvisor — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Mì kiểu Hoa ở Chợ Lớn. Mì vịt tiềm mắc hơn mấy loại còn lại.",
+      "description": "Một bữa mì kiểu Hoa cho dịp muốn đổi món ở Chợ Lớn. Giá mì vịt tiềm có thể cao hơn các loại mì cơ bản, nên xem menu trước khi chọn.",
       "budgetMin": 65000,
       "budgetMax": 150000,
       "dishes": [
@@ -1074,7 +1074,7 @@
       "area": "Quận 5",
       "address": "349–351 Nguyễn Trãi, Quận 5, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Mì Chợ Lớn. Phần vịt nên hỏi giá trước khi gọi.",
+      "description": "Lưu cho một bữa mì ở Chợ Lớn khi muốn ăn khác các món quen hằng ngày. Hỏi giá từng loại và phần vịt trước khi gọi để tránh vượt ngân sách.",
       "budgetMin": 60000,
       "budgetMax": 140000,
       "dishes": [
@@ -1109,7 +1109,7 @@
       "area": "Quận 1",
       "address": "25 Huỳnh Khương Ninh, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Mỗi đứa một ổ, mua mang đi rồi kiếm chỗ ngồi. Giá tính theo một ổ.",
+      "description": "Gợi ý bánh mì mang đi cho buổi hẹn ngắn, nhẹ ví. Hai bạn có thể mua mỗi người một ổ rồi chọn nơi được phép ngồi ăn gần đó. Dự trù cho một ổ bánh mì/người.",
       "budgetMin": 25000,
       "budgetMax": 40000,
       "dishes": [
@@ -1142,7 +1142,7 @@
       "area": "Quận 1",
       "address": "52–54 Nguyễn Văn Tráng, phường Bến Thành, TP.HCM",
       "addressSource": "Website Bánh Mì Hồng Hoa — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bánh mì mang đi ở trung tâm. Giá tùy nhân và phần thêm.",
+      "description": "Bánh mì cho lịch hẹn gọn ở trung tâm, thuận tiện chọn phần mang đi. Giá tùy nhân và phần thêm, nên đối chiếu menu hiện tại của tiệm. Dự trù cho một ổ bánh mì/người.",
       "budgetMin": 30000,
       "budgetMax": 55000,
       "dishes": [
@@ -1175,7 +1175,7 @@
       "area": "Quận 3",
       "address": "53 Cao Thắng, Quận 3, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bánh mì chảo cho bữa sáng. Nước và món gọi thêm tính riêng.",
+      "description": "Một bữa bánh mì chảo để hai bạn đổi kiểu ăn sáng. Dự trù thêm cho thức uống và món gọi riêng ngoài phần chảo cơ bản.",
       "budgetMin": 60000,
       "budgetMax": 95000,
       "dishes": [
@@ -1207,7 +1207,7 @@
       "area": "Gò Vấp",
       "address": "36 Đường Số 18, Gò Vấp, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bánh mì chảo ở Gò Vấp. Xem trong chảo có mấy món rồi chọn phần vừa bụng.",
+      "description": "Lựa chọn bánh mì chảo ở Gò Vấp cho buổi hẹn giản dị. Xem số món trong từng phần trước khi gọi để chọn vừa sức ăn và túi tiền.",
       "budgetMin": 30000,
       "budgetMax": 60000,
       "dishes": [
@@ -1239,7 +1239,7 @@
       "area": "Quận 1",
       "address": "127 Đinh Tiên Hoàng, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bánh cuốn khu Đa Kao, ăn sáng hoặc ăn nhẹ. Gọi vừa phải trước, thiếu thì thêm chả.",
+      "description": "Lưu một bữa bánh cuốn cho lịch hẹn ăn sáng hoặc ăn nhẹ ở Đa Kao. Gọi phần vừa sức trước, rồi thêm chả hoặc món khác nếu cần.",
       "budgetMin": 50000,
       "budgetMax": 80000,
       "dishes": [
@@ -1271,7 +1271,7 @@
       "area": "Tân Bình",
       "address": "154 Hoàng Hoa Thám, Tân Bình, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bánh cuốn, bánh ướt ở Tân Bình cho lúc tan học. Chưa thấy bảng giá rõ, tới nơi hãy hỏi.",
+      "description": "Một lựa chọn bánh cuốn, bánh ướt ở Tân Bình để ăn cùng nhau sau giờ học. Giá cần kiểm tra tại chi nhánh vì nguồn danh bạ chưa có bảng giá rõ.",
       "budgetMin": 30000,
       "budgetMax": 55000,
       "dishes": [
@@ -1308,7 +1308,7 @@
       "area": "Quận 1",
       "address": "17A Nguyễn Thị Minh Khai, Quận 1, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Một người ăn bánh cuốn, người kia ăn bánh Huế, vậy là hết cãi nhau.",
+      "description": "Phù hợp cho hai người thích gọi hai món khác nhau: bánh cuốn và một món bánh Huế. Dự trù trong thẻ dành cho phần cơ bản; gọi thêm sẽ tăng chi phí.",
       "budgetMin": 35000,
       "budgetMax": 60000,
       "dishes": [
@@ -1343,7 +1343,7 @@
       "area": "Quận 3",
       "address": "11A Tú Xương, Quận 3, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Bánh xèo cuốn rau. Hỏi bánh to cỡ nào rồi hãy gọi số lượng.",
+      "description": "Để dành cho bữa hẹn muốn ngồi ăn bánh xèo và cuốn rau cùng nhau. Hai người nên hỏi kích thước bánh và giá nhân trước khi quyết định số lượng.",
       "budgetMin": 80000,
       "budgetMax": 140000,
       "dishes": [
@@ -1375,7 +1375,7 @@
       "area": "Quận 3",
       "address": "Hẻm 258/34 Võ Văn Tần, phường Bàn Cờ, TP.HCM",
       "addressSource": "Báo Thanh Niên — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Địa chỉ mới, báo ghi nhận từ tháng 10/2026. Chủ yếu bán mang đi.",
+      "description": "Địa chỉ mới được báo ghi nhận tháng 10/2026, chủ yếu bán mang đi. Hợp mua phần bột chiên cho một buổi hẹn ăn vặt giản dị. Dự trù cho một phần ăn nhẹ/người.",
       "budgetMin": 35000,
       "budgetMax": 60000,
       "dishes": [
@@ -1409,7 +1409,7 @@
       "area": "Quận 3",
       "address": "38 Nguyễn Thượng Hiền, Quận 3, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Mua một bịch bánh tráng trộn, hai đứa ăn chung. Phần đặc biệt mắc hơn phần thường.",
+      "description": "Gợi ý mua bánh tráng trộn để chia nhau trong buổi hẹn ăn vặt. Chọn phần cơ bản trước; phần đặc biệt và topping sẽ làm tăng chi phí. Dự trù cho một phần ăn nhẹ/người.",
       "budgetMin": 30000,
       "budgetMax": 55000,
       "dishes": [
@@ -1442,7 +1442,7 @@
       "area": "Quận 3",
       "address": "Vỉa hè 259A Hai Bà Trưng, đối diện công viên Lê Văn Tám, Quận 3, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Gỏi khô bò vỉa hè cạnh công viên Lê Văn Tám. Có chỗ ngồi hay không còn tùy hôm.",
+      "description": "Gợi ý một đĩa gỏi ăn nhẹ khi hai bạn hẹn đi dạo khu Lê Văn Tám. Đây là điểm vỉa hè; chỗ ngồi và cách phục vụ cần xem tại thời điểm đến. Dự trù cho một phần ăn nhẹ/người.",
       "budgetMin": 25000,
       "budgetMax": 45000,
       "dishes": [
@@ -1474,7 +1474,7 @@
       "area": "Quận 5",
       "address": "138 Châu Văn Liêm, Quận 5, TP.HCM",
       "addressSource": "Báo VTC News — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Chè kiểu Hoa ở Chợ Lớn. Mỗi đứa một món rồi nếm ké của nhau.",
+      "description": "Chọn mỗi người một món chè kiểu Hoa để thử và ghi lại món hợp khẩu vị. Dễ ghép với một buổi đi chơi Chợ Lớn. Dự trù cho một phần chè/người.",
       "budgetMin": 30000,
       "budgetMax": 60000,
       "dishes": [
@@ -1509,7 +1509,7 @@
       "area": "Quận 5",
       "address": "83 An Điềm, Quận 5, TP.HCM",
       "addressSource": "Báo VTC News — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Đồ ngọt kiểu Hoa, có nhiều món lạ để thử.",
+      "description": "Một điểm tráng miệng kiểu Hoa để hai người chia sẻ vài món mới. Chọn một phần mỗi người trước khi gọi thêm để buổi hẹn nhẹ bụng. Dự trù cho một phần chè/người.",
       "budgetMin": 25000,
       "budgetMax": 50000,
       "dishes": [
@@ -1543,7 +1543,7 @@
       "area": "Quận 5",
       "address": "476 Trần Hưng Đạo B, Quận 5, TP.HCM",
       "addressSource": "Báo VTC News — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Hàng chè ở Chợ Lớn. Hỏi hôm nay có món nóng hay món lạnh.",
+      "description": "Ghé một hàng chè ở khu Chợ Lớn để kết thúc buổi hẹn bằng món ngọt. Hỏi món nóng hoặc lạnh đang có rồi chọn theo khẩu vị của hai người. Dự trù cho một phần chè/người.",
       "budgetMin": 25000,
       "budgetMax": 50000,
       "dishes": [
@@ -1577,7 +1577,7 @@
       "area": "Quận 3",
       "address": "16C Kỳ Đồng, Quận 3, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Chè trên đường Kỳ Đồng, một ly là vừa.",
+      "description": "Một buổi hẹn nhẹ với chè trên đường Kỳ Đồng. Chọn một phần vừa đủ, rồi ghi lại mức ngọt và món yêu thích cho lần gặp tiếp theo. Dự trù cho một phần chè/người.",
       "budgetMin": 25000,
       "budgetMax": 50000,
       "dishes": [
@@ -1611,7 +1611,7 @@
       "area": "Quận 3",
       "address": "718 Nguyễn Đình Chiểu, Quận 3, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Chè Quận 3, có thêm bánh ăn kèm. Hỏi hôm nay còn món gì.",
+      "description": "Gợi ý món ngọt để kết thúc buổi đi chơi Quận 3. Có thể hỏi món chè và bánh ăn kèm đang bán trước khi gọi. Dự trù cho một phần chè/người.",
       "budgetMin": 25000,
       "budgetMax": 50000,
       "dishes": [
@@ -1645,7 +1645,7 @@
       "area": "Quận 5",
       "address": "528 Phan Văn Trị, Quận 5, TP.HCM",
       "addressSource": "Foody — địa chỉ được công bố; chưa xác minh qua Google Places",
-      "description": "Chè kiểu Hoa ở Quận 5, ăn sau tô mì hay dĩa sủi cảo là đúng bài.",
+      "description": "Thêm một điểm chè kiểu Hoa để tự tìm món hợp khẩu vị trong khu Quận 5. Dễ ghép làm món tráng miệng sau bữa mì hoặc sủi cảo. Dự trù cho một phần chè/người.",
       "budgetMin": 30000,
       "budgetMax": 60000,
       "dishes": [
@@ -1678,7 +1678,7 @@
       "area": "Quận 3",
       "address": "109/36 Nguyễn Thiện Thuật, Phường 2, Quận 3, TP.HCM",
       "addressSource": "Foody · Cheo Leo Cafe · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Cà phê vợt trong hẻm Nguyễn Thiện Thuật.",
+      "description": "Cà phê vợt trong con hẻm Nguyễn Thiện Thuật, dễ ghép với một bữa ăn bình dân ở Quận 3. Chọn một ly mỗi người để giữ buổi hẹn gọn chi phí.",
       "budgetMin": 20000,
       "budgetMax": 40000,
       "dishes": [
@@ -1711,7 +1711,7 @@
       "area": "Quận 5",
       "address": "193 Phùng Hưng, Phường 14, Quận 5, TP.HCM",
       "addressSource": "Foody · Cà phê vợt Ba Lù · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Cà phê vợt kiểu Chợ Lớn. Uống xong đi quanh chợ kiếm đồ ăn Hoa.",
+      "description": "Ghé uống cà phê kiểu Chợ Lớn trước khi đi dạo hoặc tìm món Hoa quanh khu chợ. Phù hợp buổi hẹn đời thường, ngắn và ít tốn tiền.",
       "budgetMin": 15000,
       "budgetMax": 40000,
       "dishes": [
@@ -1748,7 +1748,7 @@
       "area": "Quận 1",
       "address": "113A Đặng Dung, phường Tân Định, TP.HCM",
       "addressSource": "VOV · cà phê và chứng tích lịch sử · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Quán cà phê gắn với một câu chuyện về Sài Gòn xưa, có chỗ tham quan và có cả cơm tấm.",
+      "description": "Một buổi cà phê có thêm câu chuyện về Sài Gòn, hợp hai bạn thích những địa điểm gắn với lịch sử. Có thể kết hợp tham quan và một phần cơm tấm nếu còn ngân sách.",
       "budgetMin": 35000,
       "budgetMax": 85000,
       "dishes": [
@@ -1786,7 +1786,7 @@
       "area": "Quận 1",
       "address": "42 Ngô Đức Kế, phường Sài Gòn, TP.HCM",
       "addressSource": "Phúc Long · danh sách cửa hàng chính thức · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Mua ly trà rồi ra Nguyễn Huệ đi bộ. Giờ đông có thể hết chỗ ngồi.",
+      "description": "Điểm uống trà tiện ghép với đi bộ Nguyễn Huệ. Một ly mỗi người là cách dễ kiểm soát tiền cho buổi hẹn ở trung tâm; kiểm tra chỗ ngồi khi đến.",
       "budgetMin": 45000,
       "budgetMax": 90000,
       "dishes": [
@@ -1822,7 +1822,7 @@
       "area": "Quận 1",
       "address": "91 Đồng Khởi, Phường Bến Nghé, Quận 1, TP.HCM",
       "addressSource": "ShopeeFood · KATINAT Đồng Khởi · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Trà và cà phê ngay Đồng Khởi, tiện lúc đi dạo trung tâm.",
+      "description": "Một điểm trà và cà phê cho buổi hẹn quanh Đồng Khởi. Dễ thêm vào lịch đi dạo trung tâm; chọn đồ uống trước để không vượt ngân sách vì món thêm.",
       "budgetMin": 50000,
       "budgetMax": 100000,
       "dishes": [
@@ -1858,7 +1858,7 @@
       "area": "Tân Bình",
       "address": "103 Đồng Đen, Phường 12, Tân Bình, TP.HCM",
       "addressSource": "ShopeeFood · danh sách chi nhánh Phê La · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Trà và trà sữa ở Tân Bình, uống xong qua Bàu Cát kiếm đồ ăn.",
+      "description": "Lựa chọn trà ở Tân Bình cho hôm hai bạn muốn hẹn gần nhà. Gọi một ly trà hoặc trà sữa rồi ghép với bữa ăn quanh khu Bàu Cát.",
       "budgetMin": 45000,
       "budgetMax": 85000,
       "dishes": [
@@ -1896,7 +1896,7 @@
       "area": "Quận 1",
       "address": "Tầng 1, chung cư 26 Lý Tự Trọng, Phường Bến Nghé, Quận 1, TP.HCM",
       "addressSource": "ShopeeFood · Cộng Cà Phê Lý Tự Trọng · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Cà phê trong chung cư cũ. Xem trước lối lên lầu kẻo hẹn mà lạc nhau.",
+      "description": "Cà phê trong chung cư cũ, thích hợp một điểm nghỉ giữa lịch đi bộ trung tâm. Nhớ xem lối lên tầng trước khi hẹn để hai người dễ tìm nhau.",
       "budgetMin": 45000,
       "budgetMax": 90000,
       "dishes": [
@@ -1930,7 +1930,7 @@
       "area": "Gò Vấp",
       "address": "7 Phan Văn Trị, Phường 10, Gò Vấp, TP.HCM",
       "addressSource": "Báo Công Thương · Du Miên Garden · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Cà phê sân vườn ở Gò Vấp, nhiều cây. Giá tính theo nước uống, đồ ăn tính riêng.",
+      "description": "Một buổi hẹn cà phê sân vườn ở Gò Vấp cho hai bạn thích cây xanh và nhiều góc ngắm. Mức dự trù dành cho đồ uống; gọi thêm đồ ăn cần tính riêng.",
       "budgetMin": 50000,
       "budgetMax": 100000,
       "dishes": [
@@ -1964,7 +1964,7 @@
       "area": "Gò Vấp",
       "address": "18C Phan Văn Trị, Phường 10, Gò Vấp, TP.HCM",
       "addressSource": "Tripadvisor · Country Houses Cafe · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Quán cà phê trên đường Phan Văn Trị, ngồi cuối tuần rồi đi ăn gần đó.",
+      "description": "Quán cà phê ở Phan Văn Trị để hẹn cuối tuần tại Gò Vấp. Hợp lịch một đồ uống rồi đi ăn gần đó, giúp hai bạn chia ngân sách thành từng chặng.",
       "budgetMin": 50000,
       "budgetMax": 100000,
       "dishes": [
@@ -1998,7 +1998,7 @@
       "area": "Quận 3",
       "address": "6B Ngô Thời Nhiệm, Quận 3, TP.HCM",
       "addressSource": "Riviu · Sỏi Đá Cafe · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Quán cà phê kiểu mộc ở Quận 3, hợp ngồi nói chuyện sau bữa trưa.",
+      "description": "Một điểm cà phê phong cách mộc ở Quận 3. Có thể xếp sau bữa trưa để hai bạn ngồi nói chuyện, với dự trù vừa phải nếu chỉ gọi nước.",
       "budgetMin": 45000,
       "budgetMax": 95000,
       "dishes": [
@@ -2041,7 +2041,7 @@
       "area": "Quận 1",
       "address": "Lầu 5, chung cư 42 Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP.HCM",
       "addressSource": "Sài Gòn Ơi · website chính thức · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Nằm trên chung cư Nguyễn Huệ, ngồi ngó xuống phố đi bộ.",
+      "description": "Cà phê trên chung cư Nguyễn Huệ, hợp buổi hẹn đi bộ rồi ngồi nghỉ. Hai bạn có thể dành ngân sách cho một ly và cùng ngắm nhịp phố từ trên cao.",
       "budgetMin": 55000,
       "budgetMax": 100000,
       "dishes": [
@@ -2075,7 +2075,7 @@
       "area": "Quận 1",
       "address": "119/5 Yersin, Phường Phạm Ngũ Lão, Quận 1, TP.HCM",
       "addressSource": "RMIT · cẩm nang cho sinh viên quốc tế · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Cà phê trứng ở trung tâm, có cả đồ ăn sáng.",
+      "description": "Thử cà phê trứng trong một buổi hẹn ngắn ở trung tâm. Nếu hai bạn muốn ăn sáng kèm theo, nên xem thực đơn trước để tách tiền ăn và tiền cà phê.",
       "budgetMin": 50000,
       "budgetMax": 100000,
       "dishes": [
@@ -2108,7 +2108,7 @@
       "area": "Quận 3",
       "address": "193/7 Hai Bà Trưng, phường Xuân Hòa, TP.HCM",
       "addressSource": "Là Việt · hệ thống quán chính thức · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Quán trong hẻm, số 193/7. Dành cho ai mê cà phê thật sự.",
+      "description": "Một lựa chọn cho hai bạn muốn tập trung vào cà phê và trò chuyện. Quán nằm trong hẻm; lưu đúng số 193/7 để đến đúng điểm hẹn.",
       "budgetMin": 50000,
       "budgetMax": 100000,
       "dishes": [
@@ -2140,7 +2140,7 @@
       "area": "Quận 1",
       "address": "2 Trương Hán Siêu, Phường Đa Kao, Quận 1, TP.HCM",
       "addressSource": "Riviu · Kem Nhãn Chú Tám · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Ly kem nhãn khu Đa Kao, ghé nhanh lúc cuối buổi.",
+      "description": "Thêm một ly kem nhãn vào cuối buổi hẹn mà không cần đặt cả bàn tráng miệng đắt tiền. Hợp lúc hai bạn muốn ăn ngọt và ghé nhanh quanh Đa Kao.",
       "budgetMin": 25000,
       "budgetMax": 70000,
       "dishes": [
@@ -2177,7 +2177,7 @@
       "area": "Quận 3",
       "address": "193A/D3 Nam Kỳ Khởi Nghĩa, Quận 3, TP.HCM",
       "addressSource": "Tripadvisor · Oromia Coffee & Lounge · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Quán cà phê trong hẻm, tách khỏi tiếng xe. Bánh tính riêng.",
+      "description": "Một quán cà phê trong hẻm để hai bạn tách khỏi nhịp đường lớn và ngồi nói chuyện. Giữ dự trù ở mức một ly; ăn bánh hoặc gọi thêm món cần cộng riêng.",
       "budgetMin": 50000,
       "budgetMax": 100000,
       "dishes": [
@@ -2215,7 +2215,7 @@
       "area": "Quận 3",
       "address": "40A Trần Cao Vân, phường Xuân Hòa, TP.HCM",
       "addressSource": "MICHELIN Guide · Bà Cô Lốc Cốc · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Ốc làm đủ kiểu, gọi vài dĩa ăn chung. Hải sản thì hỏi giá từng phần trước khi gọi.",
+      "description": "Hai bạn có thể chia vài món ốc với cách nấu khác nhau để thử được nhiều vị. Nên hỏi giá từng phần trước khi gọi, nhất là các loại hải sản giá cao.",
       "budgetMin": 200000,
       "budgetMax": 400000,
       "dishes": [
@@ -2250,7 +2250,7 @@
       "area": "Quận 5",
       "address": "99 Châu Văn Liêm, Phường 14, Quận 5, TP.HCM",
       "addressSource": "Tuổi Trẻ · Lẩu Cá Dân Ích · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Lẩu cá kiểu Chợ Lớn, ngồi lâu mới đã. Hai người thì hỏi nồi nhỏ.",
+      "description": "Nồi lẩu cá kiểu Chợ Lớn hợp bữa hẹn muốn ăn chung và ngồi lâu hơn một món nhanh. Hai người nên hỏi cỡ nồi nhỏ, phần thêm và món tính riêng trước khi gọi.",
       "budgetMin": 170000,
       "budgetMax": 320000,
       "dishes": [
@@ -2289,7 +2289,7 @@
       "area": "Quận 3",
       "address": "87 Bà Huyện Thanh Quan, Quận 3, TP.HCM",
       "addressSource": "Foody · Lẩu Cá Kèo Bà Huyện · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Lẩu cá kèo chua thanh. Hỏi phần cho hai người kẻo gọi dư.",
+      "description": "Chia một nồi lẩu cá kèo chua thanh cho buổi hẹn muốn ăn nóng và no. Hỏi khẩu phần cho hai người để tránh gọi quá nhiều món ăn kèm.",
       "budgetMin": 130000,
       "budgetMax": 260000,
       "dishes": [
@@ -2323,7 +2323,7 @@
       "area": "Tân Bình",
       "address": "47 Nguyễn Thị Nhỏ, Phường 9, Tân Bình, TP.HCM",
       "addressSource": "Foody · Lẩu Dê Lâm Ký · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Lẩu dê, nhớ hỏi người kia có ăn được dê không đã. Gọi ít trước, đói thì thêm.",
+      "description": "Bữa lẩu dê để hai bạn đổi khỏi các món quen, phù hợp khi cả hai đều thích mùi vị thịt dê. Gọi theo khẩu phần nhỏ trước rồi thêm nếu vẫn còn đói.",
       "budgetMin": 150000,
       "budgetMax": 320000,
       "dishes": [
@@ -2355,7 +2355,7 @@
       "area": "Gò Vấp",
       "address": "366A3 Phan Văn Trị, Phường 5, Gò Vấp, TP.HCM",
       "addressSource": "Foody · Tokyo Deli Phan Văn Trị · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Sushi và món nóng kiểu Nhật ở Gò Vấp. Gọi món chính trước, sashimi tính sau.",
+      "description": "Lựa chọn ăn Nhật ở Gò Vấp cho một bữa hẹn có sushi và món nóng. Hai bạn có thể đặt ngân sách cho phần chính trước, rồi mới quyết định có gọi thêm sashimi.",
       "budgetMin": 170000,
       "budgetMax": 350000,
       "dishes": [
@@ -2392,7 +2392,7 @@
       "area": "Quận 3",
       "address": "155 Nguyễn Đình Chiểu, Quận 3, TP.HCM",
       "addressSource": "Bông Súng · địa điểm chính thức · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Quán chay Quận 3 nhiều món rau, nấm, đậu. Gọi vài món rồi chia nhau.",
+      "description": "Một bữa chay ở Quận 3 để hai bạn đổi sang các món rau, nấm và đậu. Gọi vài món cùng chia giúp bữa hẹn đa dạng mà vẫn dễ giữ ngân sách.",
       "budgetMin": 150000,
       "budgetMax": 300000,
       "dishes": [
@@ -2429,7 +2429,7 @@
       "area": "Quận 5",
       "address": "10 Nguyễn Tri Phương, Phường 6, Quận 5, TP.HCM",
       "addressSource": "MoMo · Nhà hàng chay An Duyên · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Quán chay Quận 5. Ngày rằm, mùng một thường đông, nên giữ bàn trước.",
+      "description": "Một địa chỉ ăn chay ở Quận 5 cho bữa hẹn đổi vị với rau, nấm và đậu hũ. Hai bạn nên chọn vài phần chia chung và xác nhận bàn nếu đi vào ngày chay đông.",
       "budgetMin": 140000,
       "budgetMax": 300000,
       "dishes": [
@@ -2467,7 +2467,7 @@
       "area": "Quận 1",
       "address": "Tầng 9, Le Méridien Saigon, 3C Tôn Đức Thắng, phường Sài Gòn, TP.HCM",
       "addressSource": "MICHELIN Guide · Akuna · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Thực đơn nếm thử dọn từng món. Để dành cho ngày kỷ niệm, hỏi tổng giá và thời gian ăn trước khi đặt.",
+      "description": "Dành cho dịp kỷ niệm khi hai bạn muốn trải nghiệm một thực đơn nếm thử được phục vụ theo trình tự. Nên xem thực đơn, hỏi tổng giá và thời lượng trước khi đặt bàn.",
       "budgetMin": 5700000,
       "budgetMax": 9500000,
       "dishes": [
@@ -2509,7 +2509,7 @@
       "area": "Quận 3",
       "address": "143 Nam Kỳ Khởi Nghĩa, phường Xuân Hòa, TP.HCM",
       "addressSource": "MICHELIN Guide · Coco Dining · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Món Việt sáng tạo, dọn theo thực đơn nếm thử. Phải tính từ trước, không hợp kiểu hứng lên là đi.",
+      "description": "Một buổi hẹn dành riêng cho trải nghiệm ẩm thực Việt sáng tạo theo thực đơn nếm thử. Hợp dịp cần lên kế hoạch và dành ngân sách từ trước hơn là quyết định sát giờ.",
       "budgetMin": 4000000,
       "budgetMax": 7000000,
       "dishes": [
@@ -2547,7 +2547,7 @@
       "area": "Quận 1",
       "address": "Tầng 4, The Reverie Saigon, Times Square, 22–36 Nguyễn Huệ, phường Sài Gòn, TP.HCM",
       "addressSource": "MICHELIN Guide · Long Triều · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Món Quảng Đông trong khách sạn, có gọi món lẻ và có set. Hợp sinh nhật.",
+      "description": "Bữa món Quảng Đông trong khách sạn cho dịp kỷ niệm hoặc sinh nhật. Xem cả thực đơn gọi món lẫn set và hỏi phần cho hai người trước khi quyết định.",
       "budgetMin": 800000,
       "budgetMax": 1800000,
       "dishes": [
@@ -2582,7 +2582,7 @@
       "area": "Quận 1",
       "address": "2 Công trường Lam Sơn, phường Sài Gòn, TP.HCM",
       "addressSource": "MICHELIN Guide · Square One · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Món Việt và món Pháp trong khách sạn. Hỏi món nào chia được cho hai người.",
+      "description": "Một lựa chọn cho bữa hẹn đặc biệt khi hai bạn thích món Việt hoặc Pháp. Xem thực đơn theo nhóm món và hỏi rõ các phần chia chung để chọn vừa ngân sách.",
       "budgetMin": 800000,
       "budgetMax": 1800000,
       "dishes": [
@@ -2616,7 +2616,7 @@
       "area": "Quận 1",
       "address": "37Bis Ký Con, phường Bến Thành, TP.HCM",
       "addressSource": "MICHELIN Guide · Quince Eatery · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Đồ nướng và hương vị Địa Trung Hải, gọi vài món rồi chia nhau. Hỏi phần thịt cho hai người.",
+      "description": "Bữa tối với món nướng và hương vị Địa Trung Hải cho hai bạn thích chia món. Phù hợp kỷ niệm nhỏ; nên hỏi các phần thịt và món ăn kèm cho hai người.",
       "budgetMin": 800000,
       "budgetMax": 1600000,
       "dishes": [
@@ -2651,7 +2651,7 @@
       "area": "Quận 3",
       "address": "Tầng 23, Hôtel des Arts Saigon, 76–78 Nguyễn Thị Minh Khai, phường Xuân Hòa, TP.HCM",
       "addressSource": "MICHELIN Guide · The Albion · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Món Anh hiện đại, ngồi trên cao. Đặt bàn thì hỏi luôn chỗ ngồi đẹp.",
+      "description": "Một buổi hẹn trên cao với món Anh đương đại, phù hợp sinh nhật hoặc ngày kỷ niệm. Nên hỏi vị trí bàn và giá thực đơn trước để cân bằng trải nghiệm với ngân sách.",
       "budgetMin": 900000,
       "budgetMax": 1800000,
       "dishes": [
@@ -2685,7 +2685,7 @@
       "area": "Quận 1",
       "address": "122/2 Trần Đình Xu, Quận 1, TP.HCM",
       "addressSource": "MICHELIN Guide · Nén Light · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Nhiều món nhỏ, món nào cũng có chuyện kể. Đặt trước, báo dị ứng, và để trống cả buổi tối.",
+      "description": "Buổi hẹn ăn theo trình tự nhiều món, hợp hai bạn thích nghe câu chuyện đằng sau nguyên liệu. Nên đặt trước, báo dị ứng và dành riêng thời gian cho toàn bộ bữa tối.",
       "budgetMin": 2400000,
       "budgetMax": 3600000,
       "dishes": [
@@ -2722,7 +2722,7 @@
       "area": "Quận 1",
       "address": "44 Mạc Thị Bưởi, phường Sài Gòn, TP.HCM",
       "addressSource": "MICHELIN Guide · Stoker Saigon · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Tiệm steak. Hỏi rõ nặng bao nhiêu, giá bao nhiêu, rồi chọn độ chín.",
+      "description": "Một bữa steak cho hai bạn muốn dành ngân sách cho thịt nướng và món ăn kèm. Hỏi trọng lượng, mức giá từng phần và độ chín để gọi đúng nhu cầu.",
       "budgetMin": 700000,
       "budgetMax": 1500000,
       "dishes": [
@@ -2756,7 +2756,7 @@
       "area": "Quận 1",
       "address": "Tầng 28, Sedona Suites, 92–94 Nam Kỳ Khởi Nghĩa, phường Sài Gòn, TP.HCM",
       "addressSource": "Lai · website chính thức · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Món Quảng Đông trên tầng cao, nhìn xuống thành phố. Hỏi phụ thu trước khi giữ bàn.",
+      "description": "Món Quảng Đông trên cao cho buổi hẹn đặc biệt muốn kết hợp ngắm thành phố. Hỏi bàn, thực đơn cho hai người và các khoản phụ thu trước khi xác nhận đặt chỗ.",
       "budgetMin": 600000,
       "budgetMax": 1300000,
       "dishes": [
@@ -2793,7 +2793,7 @@
       "area": "Quận 1",
       "address": "Tầng 6, 12 Phan Kế Bính, phường Tân Định, TP.HCM",
       "addressSource": "MICHELIN Guide · Hoi An Sense · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Món Việt trong không gian gợi nhớ Hội An. Gọi món chia chung để khỏi dư.",
+      "description": "Bữa món Việt trong không gian gợi Hội An cho hai bạn muốn tổ chức một dịp nhỏ. Chọn món chia và hỏi phần cho hai người để trải nghiệm vừa đủ, không dư nhiều.",
       "budgetMin": 350000,
       "budgetMax": 700000,
       "dishes": [
@@ -2828,7 +2828,7 @@
       "area": "Quận 1",
       "address": "Tầng 2, Sofitel Saigon Plaza, 17 Lê Duẩn, phường Sài Gòn, TP.HCM",
       "addressSource": "MICHELIN Guide · ST25 by KOTO · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Món Việt hiện đại trong khách sạn, cho hôm muốn ăn mặc đẹp một chút.",
+      "description": "Một bữa Việt đương đại trong khách sạn cho dịp hai bạn muốn ăn chỉn chu hơn ngày thường. Xem thực đơn và hỏi suất cho hai người để chọn món theo ngân sách có sẵn.",
       "budgetMin": 400000,
       "budgetMax": 850000,
       "dishes": [
@@ -2867,7 +2867,7 @@
       "area": "Quận 1",
       "address": "10E1–10E Nguyễn Thị Minh Khai, phường Sài Gòn, TP.HCM",
       "addressSource": "Sushi Rei · website chính thức · chưa xác minh trực tiếp bằng Google Places",
-      "description": "Sushi omakase, ngồi tại quầy, món đổi theo nguyên liệu trong ngày. Phải để dành tiền và đặt trước.",
+      "description": "Trải nghiệm sushi omakase cho dịp kỷ niệm cần chuẩn bị ngân sách riêng. Hỏi giá thực đơn, chỗ tại quầy và yêu cầu ăn uống trước; món thay đổi theo nguyên liệu trong ngày.",
       "budgetMin": 4700000,
       "budgetMax": 6500000,
       "dishes": [
@@ -2902,7 +2902,7 @@
       "address": "179 Trần Bình Trọng, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%20S%C3%A0%20B%C3%AC%20Ch%C6%B0%E1%BB%9Fng%20%E2%80%94%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%20179%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm tấm sườn",
         "Cơm tấm bì chả"
@@ -2938,7 +2938,7 @@
       "address": "301B An Dương Vương, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%20Ph%C3%BAc%20L%E1%BB%99c%20Th%E1%BB%8D%20%E2%80%94%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%20301B%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm tấm sườn",
         "Cơm tấm bì chả"
@@ -2974,7 +2974,7 @@
       "address": "245 Trần Bình Trọng, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Atispho%20%E2%80%94%20Ph%E1%BB%9F%20Atiso%20Qu%E1%BA%ADn%205%20245%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -3010,7 +3010,7 @@
       "address": "1 Phan Phú Tiên, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20B%C3%B2%20Thanh%20C%E1%BA%A3nh%201%20Phan%20Ph%C3%BA%20Ti%C3%AAn%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -3046,7 +3046,7 @@
       "address": "93 Huỳnh Mẫn Đạt, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20H%E1%BA%A1nh%20%E2%80%94%20Hu%E1%BB%B3nh%20M%E1%BA%ABn%20%C4%90%E1%BA%A1t%2093%20Hu%E1%BB%B3nh%20M%E1%BA%ABn%20%C4%90%E1%BA%A1t%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -3082,7 +3082,7 @@
       "address": "18 Ký Hòa, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ti%E1%BA%BFn%20Ph%C3%A1t%20%E2%80%94%20%C4%90i%E1%BB%83m%20T%C3%A2m%20H%E1%BB%93ng%20K%C3%B4ng%2018%20K%C3%BD%20H%C3%B2a%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -3118,7 +3118,7 @@
       "address": "82–88 Nguyễn Tri Phương, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Baoz%20Dimsum%20%E2%80%94%20Nguy%E1%BB%85n%20Tri%20Ph%C6%B0%C6%A1ng%2082%E2%80%9388%20Nguy%E1%BB%85n%20Tri%20Ph%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -3154,7 +3154,7 @@
       "address": "57–59 Phù Đổng Thiên Vương, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shan%20Dimsum%20%E2%80%94%20Ph%C3%B9%20%C4%90%E1%BB%95ng%20Thi%C3%AAn%20V%C6%B0%C6%A1ng%2057%E2%80%9359%20Ph%C3%B9%20%C4%90%E1%BB%95ng%20Thi%C3%AAn%20V%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -3190,7 +3190,7 @@
       "address": "Tầng 3, Hùng Vương Plaza, 126 Hồng Bàng, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dim%20Tu%20Tac%20%E2%80%94%20H%C3%B9ng%20V%C6%B0%C6%A1ng%20Plaza%20T%E1%BA%A7ng%203%2C%20H%C3%B9ng%20V%C6%B0%C6%A1ng%20Plaza%2C%20126%20H%E1%BB%93ng%20B%C3%A0ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -3226,7 +3226,7 @@
       "address": "175 Trần Tuấn Khải, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dimsum%20Mr.%20H%C3%A0o%20175%20Tr%E1%BA%A7n%20Tu%E1%BA%A5n%20Kh%E1%BA%A3i%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -3262,7 +3262,7 @@
       "address": "844 Võ Văn Kiệt, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20Nh%C3%A0%20BBQ%20%E2%80%94%20V%C3%B5%20V%C4%83n%20Ki%E1%BB%87t%20844%20V%C3%B5%20V%C4%83n%20Ki%E1%BB%87t%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Thịt nướng"
       ],
@@ -3297,7 +3297,7 @@
       "address": "143/8 An Bình, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hanoi%20Ngon%20%E2%80%94%20An%20B%C3%ACnh%20143%2F8%20An%20B%C3%ACnh%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Ăn vặt",
         "Món ăn nhẹ"
@@ -3333,7 +3333,7 @@
       "address": "822 Nguyễn Trãi, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C3%AC%20T%C4%83ng%20%E2%80%94%20Nguy%E1%BB%85n%20Tr%C3%A3i%20822%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bánh mì thịt"
       ],
@@ -3368,7 +3368,7 @@
       "address": "25 Học Lạc, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Tr%C3%A1ng%20Ma%20%E2%80%94%20H%E1%BB%8Dc%20L%E1%BA%A1c%2025%20H%E1%BB%8Dc%20L%E1%BA%A1c%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bánh tráng trộn"
       ],
@@ -3403,7 +3403,7 @@
       "address": "152 Nguyễn Biểu, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Cu%E1%BB%91n%20Nam%20Vi%E1%BB%87t%20152%20Nguy%E1%BB%85n%20Bi%E1%BB%83u%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bánh cuốn"
       ],
@@ -3438,7 +3438,7 @@
       "address": "499 An Dương Vương, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20Gia%20Truy%E1%BB%81n%20%E2%80%94%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%20499%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -3474,7 +3474,7 @@
       "address": "131–133 Trần Tuấn Khải, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20T%C3%B4m%20Chi%C3%AAn%20%E2%80%94%20Tr%E1%BA%A7n%20Tu%E1%BA%A5n%20Kh%E1%BA%A3i%20131%E2%80%93133%20Tr%E1%BA%A7n%20Tu%E1%BA%A5n%20Kh%E1%BA%A3i%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Ăn vặt",
         "Món ăn nhẹ"
@@ -3510,7 +3510,7 @@
       "address": "205 Nguyễn Tri Phương, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20Tr%C3%A0ng%20Ti%E1%BB%81n%20S%C3%A0i%20Th%C3%A0nh%20%E2%80%94%20Nguy%E1%BB%85n%20Tri%20Ph%C6%B0%C6%A1ng%20205%20Nguy%E1%BB%85n%20Tri%20Ph%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Kem",
         "Bingsu"
@@ -3546,7 +3546,7 @@
       "address": "131 Lê Hồng Phong, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Canh%20T%C3%B4m%20B%E1%BB%99t%20G%E1%BA%A1o%20%E2%80%94%20L%C3%AA%20H%E1%BB%93ng%20Phong%20131%20L%C3%AA%20H%E1%BB%93ng%20Phong%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bánh canh"
       ],
@@ -3581,7 +3581,7 @@
       "address": "447 An Dương Vương, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i%20B%C3%A1t%20B%E1%BB%ADu%20%26%20X%C3%B4i%20S%E1%BA%A7u%20Ri%C3%AAng%20%E2%80%94%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%20447%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Xôi"
       ],
@@ -3616,7 +3616,7 @@
       "address": "319 Hùng Vương, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lu%E2%80%99s%20Corner%20%E2%80%94%20H%C3%B9ng%20V%C6%B0%C6%A1ng%20319%20H%C3%B9ng%20V%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -3652,7 +3652,7 @@
       "address": "185 Trần Bình Trọng, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%2044%20%E2%80%94%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%20185%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm tấm sườn",
         "Cơm tấm bì chả"
@@ -3688,7 +3688,7 @@
       "address": "125 Nguyễn Chí Thanh, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%20Cali%20%E2%80%94%20Nguy%E1%BB%85n%20Ch%C3%AD%20Thanh%20125%20Nguy%E1%BB%85n%20Ch%C3%AD%20Thanh%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm tấm sườn",
         "Cơm tấm bì chả"
@@ -3724,7 +3724,7 @@
       "address": "38B Học Lạc, Quận 5, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dimsum%20H%E1%BB%8Dc%20L%E1%BA%A1c%2038B%20H%E1%BB%8Dc%20L%E1%BA%A1c%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 5, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -3760,7 +3760,7 @@
       "address": "100 Nguyễn Văn Nghi, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%20T%C3%A0i%20%E2%80%94%20Nguy%E1%BB%85n%20V%C4%83n%20Nghi%20100%20Nguy%E1%BB%85n%20V%C4%83n%20Nghi%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm tấm sườn",
         "Cơm tấm bì chả"
@@ -3796,7 +3796,7 @@
       "address": "142 Nguyễn Văn Khối, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20Ki%C3%AAm%202%20%E2%80%94%20Nguy%E1%BB%85n%20V%C4%83n%20Kh%E1%BB%91i%20142%20Nguy%E1%BB%85n%20V%C4%83n%20Kh%E1%BB%91i%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -3832,7 +3832,7 @@
       "address": "125 Lê Đức Thọ, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20Vi%E1%BB%87t%20Nam%20%E2%80%94%20L%C3%AA%20%C4%90%E1%BB%A9c%20Th%E1%BB%8D%20125%20L%C3%AA%20%C4%90%E1%BB%A9c%20Th%E1%BB%8D%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -3868,7 +3868,7 @@
       "address": "301 Nguyễn Văn Lượng, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20Th%E1%BB%91%20%C4%90%C3%A1%20B%E1%BA%BFp%20%C3%94ng%20L%E1%BA%ADp%20%E2%80%94%20Nguy%E1%BB%85n%20V%C4%83n%20L%C6%B0%E1%BB%A3ng%20301%20Nguy%E1%BB%85n%20V%C4%83n%20L%C6%B0%E1%BB%A3ng%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bún bò",
         "Bún bò thố đá"
@@ -3904,7 +3904,7 @@
       "address": "32/18 Lê Thị Hồng, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%20Hai%20L%C3%A2m%20%E2%80%94%20L%C3%AA%20Th%E1%BB%8B%20H%E1%BB%93ng%2032%2F18%20L%C3%AA%20Th%E1%BB%8B%20H%E1%BB%93ng%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm tấm sườn",
         "Cơm tấm bì chả"
@@ -3940,7 +3940,7 @@
       "address": "18A Phan Văn Trị, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=KATINAT%20%E2%80%94%20Phan%20V%C4%83n%20Tr%E1%BB%8B%2018A%20Phan%20V%C4%83n%20Tr%E1%BB%8B%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cà phê",
         "Nước ép"
@@ -3976,7 +3976,7 @@
       "address": "438 Phan Văn Trị, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Family%20Gardens%20Cafe%20%E2%80%94%20Phan%20V%C4%83n%20Tr%E1%BB%8B%20438%20Phan%20V%C4%83n%20Tr%E1%BB%8B%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cà phê",
         "Nước ép"
@@ -4012,7 +4012,7 @@
       "address": "729/9A Nguyễn Kiệm, Gò Vấp, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20L%C3%BD%20Qu%E1%BB%91c%20S%C6%B0%20%E2%80%94%20Nguy%E1%BB%85n%20Ki%E1%BB%87m%20729%2F9A%20Nguy%E1%BB%85n%20Ki%E1%BB%87m%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Gò Vấp, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4048,7 +4048,7 @@
       "address": "786 Âu Cơ, Tân Bình, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20Ni%C3%AAu%20Thi%C3%AAn%20L%C3%BD%20%E2%80%94%20%C3%82u%20C%C6%A1%20786%20%C3%82u%20C%C6%A1%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Tân Bình, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm nhà",
         "Cơm niêu"
@@ -4084,7 +4084,7 @@
       "address": "49 Phổ Quang, Tân Bình, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Izzibing%20%E2%80%94%20Ph%E1%BB%95%20Quang%2049%20Ph%E1%BB%95%20Quang%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Tân Bình, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Kem",
         "Bingsu"
@@ -4120,7 +4120,7 @@
       "address": "61A Bình Giã, Tân Bình, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20Ni%C3%AAu%20B%E1%BA%BFp%20X%C6%B0a%20%E2%80%94%20B%C3%ACnh%20Gi%C3%A3%2061A%20B%C3%ACnh%20Gi%C3%A3%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Tân Bình, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm nhà",
         "Cơm niêu"
@@ -4156,7 +4156,7 @@
       "address": "107 Hoàng Hoa Thám, Tân Bình, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Seor%20Bingsu%20%E2%80%94%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%20107%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Tân Bình, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Kem",
         "Bingsu"
@@ -4192,7 +4192,7 @@
       "address": "495 Cộng Hòa, Tân Bình, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A3i%20S%E1%BA%A3n%20Giang%20Gh%E1%BA%B9%20%E2%80%94%20C%E1%BB%99ng%20H%C3%B2a%20495%20C%E1%BB%99ng%20H%C3%B2a%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Tân Bình, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Hải sản"
       ],
@@ -4227,7 +4227,7 @@
       "address": "248 Nguyễn Hồng Đào, Tân Bình, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Izakaya%20Unatoto%20%E2%80%94%20Nguy%E1%BB%85n%20H%E1%BB%93ng%20%C4%90%C3%A0o%20248%20Nguy%E1%BB%85n%20H%E1%BB%93ng%20%C4%90%C3%A0o%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Tân Bình, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Món Nhật"
       ],
@@ -4262,7 +4262,7 @@
       "address": "30 Đồng Đen, Tân Bình, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=N%C3%B3n%20Qu%C3%AA%20Qu%C3%A1n%20%E2%80%94%20%C4%90%E1%BB%93ng%20%C4%90en%2030%20%C4%90%E1%BB%93ng%20%C4%90en%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Tân Bình, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bún chả",
         "Bún đậu"
@@ -4298,7 +4298,7 @@
       "address": "260C Pasteur, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20H%C3%B2a%20Pasteur%20%E2%80%94%20260C%20260C%20Pasteur%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4334,7 +4334,7 @@
       "address": "148 Võ Thị Sáu, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20H%C6%B0%C6%A1ng%20B%C3%ACnh%20%E2%80%94%20V%C3%B5%20Th%E1%BB%8B%20S%C3%A1u%20148%20V%C3%B5%20Th%E1%BB%8B%20S%C3%A1u%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4370,7 +4370,7 @@
       "address": "66 Trần Quốc Toản, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20Vi%E1%BB%87t%20Nam%20%E2%80%94%20Tr%E1%BA%A7n%20Qu%E1%BB%91c%20To%E1%BA%A3n%2066%20Tr%E1%BA%A7n%20Qu%E1%BB%91c%20To%E1%BA%A3n%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4406,7 +4406,7 @@
       "address": "52 Nguyễn Thông, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20NHON%20%E2%80%94%20Nguy%E1%BB%85n%20Th%C3%B4ng%2052%20Nguy%E1%BB%85n%20Th%C3%B4ng%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4442,7 +4442,7 @@
       "address": "116 Võ Văn Tần, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=H%C3%A0%20N%E1%BB%99i%20Ph%E1%BB%9F%20Ph%C3%BA%20Lai%20%E2%80%94%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%20116%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4478,7 +4478,7 @@
       "address": "825 Hoàng Sa, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%E1%BB%99t%E2%80%99s%20Food%20%E2%80%94%20Ho%C3%A0ng%20Sa%20825%20Ho%C3%A0ng%20Sa%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Ăn vặt",
         "Món ăn nhẹ"
@@ -4514,7 +4514,7 @@
       "address": "72C Trần Quốc Toản, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Atispho%20%E2%80%94%20Tr%E1%BA%A7n%20Qu%E1%BB%91c%20To%E1%BA%A3n%2072C%20Tr%E1%BA%A7n%20Qu%E1%BB%91c%20To%E1%BA%A3n%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4550,7 +4550,7 @@
       "address": "108/22 Trần Quang Diệu, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20L%C3%B2ng%20D%E1%BB%93i%20Chi%C3%AAn%20C%C3%B4%20Ch%C3%ADnh%20%E2%80%94%20Tr%E1%BA%A7n%20Quang%20Di%E1%BB%87u%20108%2F22%20Tr%E1%BA%A7n%20Quang%20Di%E1%BB%87u%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cháo",
         "Súp"
@@ -4586,7 +4586,7 @@
       "address": "322 Nguyễn Thị Minh Khai, Quận 3, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Dimsum%20T%C3%A2n%20Sanh%20Ho%E1%BA%A1t%20%E2%80%94%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Minh%20Khai%20322%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Minh%20Khai%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 3, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Dimsum",
         "Món Hoa"
@@ -4622,7 +4622,7 @@
       "address": "18B/17 Nguyễn Thị Minh Khai, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hanoi%20Corner%20%E2%80%94%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Minh%20Khai%2018B%2F17%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Minh%20Khai%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bún chả",
         "Bún đậu"
@@ -4658,7 +4658,7 @@
       "address": "38 Lê Lợi, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Shancha%20%E2%80%94%20L%C3%AA%20L%E1%BB%A3i%2038%20L%C3%AA%20L%E1%BB%A3i%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Trà sữa",
         "Trà trái cây"
@@ -4694,7 +4694,7 @@
       "address": "241–243 Nguyễn Trãi, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20H%C3%B9ng%20%E2%80%94%20Nguy%E1%BB%85n%20Tr%C3%A3i%20241%E2%80%93243%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -4730,7 +4730,7 @@
       "address": "57 Nguyễn Thái Bình, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ng%E1%BB%8Dc%20Th%E1%BA%A1ch%20Qu%C3%A1n%20%E2%80%94%20Qu%E1%BA%ADn%201%2057%20Nguy%E1%BB%85n%20Th%C3%A1i%20B%C3%ACnh%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Chè",
         "Khúc bạch"
@@ -4766,7 +4766,7 @@
       "address": "36/3 Lê Lợi, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20B%E1%BA%A5c%20%E2%80%94%20L%C3%AA%20L%E1%BB%A3i%2036%2F3%20L%C3%AA%20L%E1%BB%A3i%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm nhà",
         "Cơm niêu"
@@ -4802,7 +4802,7 @@
       "address": "56 Đinh Tiên Hoàng, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=FUTEA%20%E2%80%94%20%C4%90inh%20Ti%C3%AAn%20Ho%C3%A0ng%2056%20%C4%90inh%20Ti%C3%AAn%20Ho%C3%A0ng%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Trà sữa",
         "Trà trái cây"
@@ -4838,7 +4838,7 @@
       "address": "48 Trịnh Văn Cấn, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%20%402%20S%C3%A0i%20G%C3%B2n%20%E2%80%94%20Tr%E1%BB%8Bnh%20V%C4%83n%20C%E1%BA%A5n%2048%20Tr%E1%BB%8Bnh%20V%C4%83n%20C%E1%BA%A5n%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm tấm sườn",
         "Cơm tấm bì chả"
@@ -4874,7 +4874,7 @@
       "address": "315 Lý Tự Trọng, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Pearl%20%E2%80%94%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%20315%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Trà sữa",
         "Trà trái cây"
@@ -4910,7 +4910,7 @@
       "address": "26 Lê Thị Riêng, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C3%AC%20Hu%E1%BB%B3nh%20Hoa%20%E2%80%94%20L%C3%AA%20Th%E1%BB%8B%20Ri%C3%AAng%2026%20L%C3%AA%20Th%E1%BB%8B%20Ri%C3%AAng%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Bánh mì thịt"
       ],
@@ -4945,7 +4945,7 @@
       "address": "160 Pasteur, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0%20H%C3%A0ng%20Ngon%20%E2%80%94%20Pasteur%20160%20Pasteur%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Cơm nhà",
         "Cơm niêu"
@@ -4981,7 +4981,7 @@
       "address": "15 Nguyễn Trung Trực, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i%20G%C3%A0%20Number%20One%20%E2%80%94%20Nguy%E1%BB%85n%20Trung%20Tr%E1%BB%B1c%2015%20Nguy%E1%BB%85n%20Trung%20Tr%E1%BB%B1c%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Xôi"
       ],
@@ -5016,7 +5016,7 @@
       "address": "323 Phạm Ngũ Lão, Quận 1, TP.HCM",
       "addressSource": "Kết quả tra cứu danh bạ địa điểm công khai; chưa đối chiếu bằng Google Places API",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20Qu%E1%BB%B3nh%20%E2%80%94%20Ph%E1%BA%A1m%20Ng%C5%A9%20L%C3%A3o%20323%20Ph%E1%BA%A1m%20Ng%C5%A9%20L%C3%A3o%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Địa điểm thuộc Quận 1, phù hợp tham khảo trước buổi đi ăn hoặc hẹn hò. Vui lòng đối chiếu tên chi nhánh, thực đơn, giá và giờ mở cửa trước khi đi.",
       "dishes": [
         "Phở bò",
         "Phở đặc biệt"
@@ -5052,7 +5052,7 @@
       "address": "21B/5 Nguyễn Đình Chiểu, Quận 1, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nantha%20%E2%80%94%20X%C3%B4i%20Xo%C3%A0i%20%26%20Ch%C3%A8%20Th%C3%A1i%2021B%2F5%20Nguy%E1%BB%85n%20%C4%90%C3%ACnh%20Chi%E1%BB%83u%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Xôi xoài Thái",
         "Chè Thái"
@@ -5089,7 +5089,7 @@
       "address": "Sạp 127B, Chợ Tôn Thất Đạm, Quận 1, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bi%20L%C3%B9n%20%E2%80%94%20X%C3%B4i%20Xo%C3%A0i%20Ch%E1%BB%A3%20T%C3%B4n%20Th%E1%BA%A5t%20%C4%90%E1%BA%A1m%20S%E1%BA%A1p%20127B%2C%20Ch%E1%BB%A3%20T%C3%B4n%20Th%E1%BA%A5t%20%C4%90%E1%BA%A1m%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Xôi xoài cốt dừa"
       ],
@@ -5124,7 +5124,7 @@
       "address": "149 Nguyễn Thái Bình, Quận 1, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A8%20M%C3%A8%20%C4%90en%20%E2%80%94%20Nguy%E1%BB%85n%20Th%C3%A1i%20B%C3%ACnh%20149%20Nguy%E1%BB%85n%20Th%C3%A1i%20B%C3%ACnh%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Chè mè đen",
         "Flan mè đen"
@@ -5157,7 +5157,7 @@
       "address": "82 Nguyễn Văn Thủ, Quận 1, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A8%20Th%C3%A1i%20Kim%E2%80%99s%20%E2%80%94%20Nguy%E1%BB%85n%20V%C4%83n%20Th%E1%BB%A7%2082%20Nguy%E1%BB%85n%20V%C4%83n%20Th%E1%BB%A7%2C%20Qu%E1%BA%ADn%201%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Chè Thái",
         "Chè sầu riêng"
@@ -5189,7 +5189,7 @@
       "address": "31 Trần Quốc Toản, Quận 3, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20T%C6%B0%C6%A1i%20V%C5%A9%20D%C5%A9ng%2031%20Tr%E1%BA%A7n%20Qu%E1%BB%91c%20To%E1%BA%A3n%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem tươi",
         "Kem ốc quế"
@@ -5225,7 +5225,7 @@
       "address": "191 Cách Mạng Tháng 8, Quận 3, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A0-rem%20Kem%20D%E1%BB%ABa%20Th%C3%A1i%20%E2%80%94%20C%C3%A1ch%20M%E1%BA%A1ng%20Th%C3%A1ng%20T%C3%A1m%20191%20C%C3%A1ch%20M%E1%BA%A1ng%20Th%C3%A1ng%208%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem dừa Thái",
         "Kem xôi dừa"
@@ -5262,7 +5262,7 @@
       "address": "782 Nguyễn Đình Chiểu, Quận 3, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20D%E1%BB%ABa%20Phaya%20Th%C3%A1i%20%E2%80%94%20Nguy%E1%BB%85n%20%C4%90%C3%ACnh%20Chi%E1%BB%83u%20782%20Nguy%E1%BB%85n%20%C4%90%C3%ACnh%20Chi%E1%BB%83u%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem dừa",
         "Kem xôi"
@@ -5295,7 +5295,7 @@
       "address": "223 Trần Bình Trọng, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Flan%20223%20%E2%80%94%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%20223%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Bánh flan caramel",
         "Chè"
@@ -5328,7 +5328,7 @@
       "address": "14 Trần Xuân Hòa, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A8%20T%C3%A2m%20T%C3%A2m%20%E2%80%94%20Tr%E1%BA%A7n%20Xu%C3%A2n%20H%C3%B2a%2014%20Tr%E1%BA%A7n%20Xu%C3%A2n%20H%C3%B2a%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Chè khúc bạch",
         "Chè thập cẩm",
@@ -5362,7 +5362,7 @@
       "address": "634A Nguyễn Trãi, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20Ch%C3%A8%20613%20%E2%80%94%20Nguy%E1%BB%85n%20Tr%C3%A3i%20634A%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Chè sầu riêng",
         "Chè kiểu Hoa"
@@ -5395,7 +5395,7 @@
       "address": "181/6 Lê Hồng Phong, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Fruit%20Crush%20%E2%80%94%20Tr%C3%A1i%20C%C3%A2y%20T%C6%B0%C6%A1i%20181%2F6%20L%C3%AA%20H%E1%BB%93ng%20Phong%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Trái cây tô",
         "Trái cây tươi",
@@ -5428,7 +5428,7 @@
       "address": "541 Phan Văn Trị, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A1i%20C%C3%A2y%20T%C3%B4%20541%20%E2%80%94%20Phan%20V%C4%83n%20Tr%E1%BB%8B%20541%20Phan%20V%C4%83n%20Tr%E1%BB%8B%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Trái cây tô",
         "Sinh tố bơ"
@@ -5461,7 +5461,7 @@
       "address": "146 Nguyễn Biểu, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20D%E1%BB%ABa%20Phaya%20Thai%20%E2%80%94%20Nguy%E1%BB%85n%20Bi%E1%BB%83u%20146%20Nguy%E1%BB%85n%20Bi%E1%BB%83u%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem dừa trong trái dừa"
       ],
@@ -5493,7 +5493,7 @@
       "address": "119 Đường Số 1, Gò Vấp, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Flan%20T%C3%A2y%20Ban%20Nha%20%E2%80%94%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%201%20119%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%201%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Bánh flan caramel",
         "Flan phô mai"
@@ -5529,7 +5529,7 @@
       "address": "106 Lê Văn Thọ, Gò Vấp, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Boobo%E2%80%99s%20Flan%20%E2%80%94%20L%C3%AA%20V%C4%83n%20Th%E1%BB%8D%20106%20L%C3%AA%20V%C4%83n%20Th%E1%BB%8D%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Bánh flan nhiều vị",
         "Flan cà phê"
@@ -5561,7 +5561,7 @@
       "address": "42 Đường Số 45, Gò Vấp, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Th%C3%A0nh%20Ph%C3%BAc%20%E2%80%94%20Flan%20%26%20Rau%20C%C3%A2u%2042%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%2045%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Bánh flan",
         "Rau câu",
@@ -5598,7 +5598,7 @@
       "address": "61 Nguyễn Văn Bảo, Gò Vấp, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20D%E1%BB%ABa%20Siam%20%E2%80%94%20Nguy%E1%BB%85n%20V%C4%83n%20B%E1%BA%A3o%2061%20Nguy%E1%BB%85n%20V%C4%83n%20B%E1%BA%A3o%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem dừa Thái",
         "Kem xôi dừa"
@@ -5631,7 +5631,7 @@
       "address": "14 Đường Số 3, KDC Cityland, Gò Vấp, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20D%E1%BB%ABa%20H%E1%BA%A1nh%20Ph%C3%BAc%20%E2%80%94%20Cityland%2014%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%203%2C%20KDC%20Cityland%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem dừa sầu riêng",
         "Kem dừa"
@@ -5664,7 +5664,7 @@
       "address": "26/32 Trương Minh Giảng, Gò Vấp, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A1i%20C%C3%A2y%20T%C3%B4%20%E2%80%94%20Tr%C6%B0%C6%A1ng%20Minh%20Gi%E1%BA%A3ng%2026%2F32%20Tr%C6%B0%C6%A1ng%20Minh%20Gi%E1%BA%A3ng%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Trái cây tô",
         "Sữa chua trái cây"
@@ -5696,7 +5696,7 @@
       "address": "40/38 Lê Thị Hồng, Gò Vấp, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20B%C6%A1%20%E2%80%94%20Tr%C3%A1i%20C%C3%A2y%20T%C3%B4%20L%C3%AA%20Th%E1%BB%8B%20H%E1%BB%93ng%2040%2F38%20L%C3%AA%20Th%E1%BB%8B%20H%E1%BB%93ng%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem bơ",
         "Trái cây tô"
@@ -5730,7 +5730,7 @@
       "address": "220 Trương Công Định, Tân Bình, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A8%20Mai%20Gia%20Lai%20%E2%80%94%20Tr%C6%B0%C6%A1ng%20C%C3%B4ng%20%C4%90%E1%BB%8Bnh%20220%20Tr%C6%B0%C6%A1ng%20C%C3%B4ng%20%C4%90%E1%BB%8Bnh%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Chè Gia Lai",
         "Bánh flan"
@@ -5763,7 +5763,7 @@
       "address": "143 Nguyễn Sỹ Sách, Tân Bình, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A8%20Chi%20Tr%E1%BA%A7n%20%E2%80%94%20Nguy%E1%BB%85n%20S%E1%BB%B9%20S%C3%A1ch%20143%20Nguy%E1%BB%85n%20S%E1%BB%B9%20S%C3%A1ch%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Chè xứ Quảng",
         "Trái cây tô",
@@ -5797,7 +5797,7 @@
       "address": "84 Đồng Đen, Tân Bình, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A1i%20C%C3%A2y%20T%C3%B4%20241%20%E2%80%94%20%C4%90%E1%BB%93ng%20%C4%90en%2084%20%C4%90%E1%BB%93ng%20%C4%90en%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Trái cây tô",
         "Nước ép",
@@ -5831,7 +5831,7 @@
       "address": "355 Lê Văn Sỹ, Tân Bình, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=I%20Love%20Kem%20%E2%80%94%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%20355%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem tự chọn",
         "Kem socola",
@@ -5868,7 +5868,7 @@
       "address": "110 Ca Văn Thỉnh, Tân Bình, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Qu%E1%BA%BF%20Ph%C6%B0%C6%A1ng%20%E2%80%94%20Kem%20D%C4%A9a%20110%20Ca%20V%C4%83n%20Th%E1%BB%89nh%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Kem dĩa",
         "Kem ký",
@@ -5906,7 +5906,7 @@
       "address": "B15 Phố Chợ, Hoàng Hoa Thám, Tân Bình, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Flan%20Thanh%20Ch%C3%A2u%20%E2%80%94%20Ch%E1%BB%A3%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%20B15%20Ph%E1%BB%91%20Ch%E1%BB%A3%2C%20Ho%C3%A0ng%20Hoa%20Th%C3%A1m%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Gợi ý tráng miệng dễ ghé sau bữa chính: món ngọt mát, giá dự trù phù hợp đi học và đi chơi.",
       "dishes": [
         "Bánh flan caramel",
         "Rau câu"
@@ -5938,7 +5938,7 @@
       "address": "58/11 Phạm Ngọc Thạch, Quận 3, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=ViDa%20Cafe%20%E2%80%94%20Ph%E1%BA%A1m%20Ng%E1%BB%8Dc%20Th%E1%BA%A1ch%2058%2F11%20Ph%E1%BA%A1m%20Ng%E1%BB%8Dc%20Th%E1%BA%A1ch%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê sữa",
         "Bạc xỉu",
@@ -5971,7 +5971,7 @@
       "address": "52/13 Cao Thắng, Quận 3, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ti%E1%BB%87m%20C%C3%A0%20Ph%C3%AA%20M%C6%A1%20%E2%80%94%20Cao%20Th%E1%BA%AFng%2052%2F13%20Cao%20Th%E1%BA%AFng%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê nâu",
         "Cold brew",
@@ -6005,7 +6005,7 @@
       "address": "22/53 Trần Bình Trọng, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=TR%E1%BA%A6N%20Coffee%20%E2%80%94%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2022%2F53%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê sữa",
         "Cà phê đen"
@@ -6037,7 +6037,7 @@
       "address": "11 Nguyễn Oanh, Gò Vấp, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Moda%20House%20Coffee%20%E2%80%94%20Nguy%E1%BB%85n%20Oanh%2011%20Nguy%E1%BB%85n%20Oanh%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê",
         "Trà đào",
@@ -6075,7 +6075,7 @@
       "address": "200 Đường Số 9, Gò Vấp, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Caffuzzy%20%E2%80%94%20Cafe%20Cozy%20Fuzzy%20200%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%209%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê sữa",
         "Latte",
@@ -6112,7 +6112,7 @@
       "address": "41/6 Đồng Xoài, Tân Bình, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%A1%20An%20Corner%20%E2%80%94%20%C4%90%E1%BB%93ng%20Xo%C3%A0i%2041%2F6%20%C4%90%E1%BB%93ng%20Xo%C3%A0i%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê",
         "Bạc xỉu",
@@ -6150,7 +6150,7 @@
       "address": "145–147 Bàu Cát, Tân Bình, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ticos%20Coffee%20%E2%80%94%20B%C3%A0u%20C%C3%A1t%20145%E2%80%93147%20B%C3%A0u%20C%C3%A1t%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê",
         "Cold brew",
@@ -6188,7 +6188,7 @@
       "address": "64 Út Tịch, Tân Bình, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wego%20Coffee%20%E2%80%94%20%C3%9At%20T%E1%BB%8Bch%2064%20%C3%9At%20T%E1%BB%8Bch%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê sữa",
         "Latte"
@@ -6224,7 +6224,7 @@
       "address": "291/17 Trường Chinh, Tân Bình, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=b%C3%A9o.%20cafe%20%E2%80%94%20Tr%C6%B0%E1%BB%9Dng%20Chinh%20291%2F17%20Tr%C6%B0%E1%BB%9Dng%20Chinh%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Đi cà phê hoặc học bài, ưu tiên mức giá vừa túi tiền.",
       "dishes": [
         "Cà phê",
         "Trà mãng cầu",
@@ -6258,7 +6258,7 @@
       "address": "386/35 Lê Văn Sỹ, Quận 3, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ti%E1%BB%87m%20Tr%C3%A0%20S%E1%BB%AFa%20Tr%C3%A2n%20Ch%C3%A2u%20%E2%80%94%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%20386%2F35%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa Thái",
         "Trà trái cây"
@@ -6291,7 +6291,7 @@
       "address": "202/10 Võ Văn Tần, Quận 3, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A0%20S%E1%BB%AFa%20B%C3%B4ng%20M%E1%BA%ADp%20%E2%80%94%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%20202%2F10%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20Qu%E1%BA%ADn%203%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa trân châu",
         "Trà sữa kem cheese"
@@ -6327,7 +6327,7 @@
       "address": "126C Trần Bình Trọng, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A0%20%C4%90%C3%AAm%20126%20%E2%80%94%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%20126C%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà trái cây",
         "Trà sữa"
@@ -6360,7 +6360,7 @@
       "address": "118 An Dương Vương, Quận 5, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Juice%20Time%20%E2%80%94%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%20118%20An%20D%C6%B0%C6%A1ng%20V%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Nước ép cam",
         "Sinh tố bơ",
@@ -6395,7 +6395,7 @@
       "address": "233 Trần Bình Trọng, Quận 5, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Bobapop%20%E2%80%94%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%20233%20Tr%E1%BA%A7n%20B%C3%ACnh%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%205%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa trân châu",
         "Trà đào"
@@ -6432,7 +6432,7 @@
       "address": "80/101 Dương Quảng Hàm, Gò Vấp, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=OLA%20Ngon%20Nha%20%E2%80%94%20D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%2080%2F101%20D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa",
         "Trà dâu",
@@ -6470,7 +6470,7 @@
       "address": "710/6/6 Phan Văn Trị, Gò Vấp, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A0%20S%E1%BB%AFa%20H%E1%BA%A3i%20Y%E1%BA%BFn%20%E2%80%94%20Phan%20V%C4%83n%20Tr%E1%BB%8B%20710%2F6%2F6%20Phan%20V%C4%83n%20Tr%E1%BB%8B%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa",
         "Sinh tố",
@@ -6504,7 +6504,7 @@
       "address": "32 Đường Số 10, KDC Cityland, Gò Vấp, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ai-CHA%20Cityland%20%E2%80%94%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%2010%2032%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%2010%2C%20KDC%20Cityland%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa",
         "Trà trái cây",
@@ -6538,7 +6538,7 @@
       "address": "42A Nguyễn Quang Bích, Tân Bình, TP.HCM",
       "addressSource": "Danh bạ địa điểm/Google Maps, cần xác minh trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nh%E1%BB%8F%20X%C3%ADu%20Qu%C3%A1n%20%E2%80%94%20Nguy%E1%BB%85n%20Quang%20B%C3%ADch%2042A%20Nguy%E1%BB%85n%20Quang%20B%C3%ADch%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa",
         "Trà trái cây",
@@ -6573,7 +6573,7 @@
       "address": "766/83 Cách Mạng Tháng 8, Tân Bình, TP.HCM",
       "addressSource": "Nguồn địa chỉ công khai, kiểm tra lại giờ hoạt động trước khi đến",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=OLA%20Ngon%20Nha%20%E2%80%94%20C%C3%A1ch%20M%E1%BA%A1ng%20Th%C3%A1ng%20T%C3%A1m%20766%2F83%20C%C3%A1ch%20M%E1%BA%A1ng%20Th%C3%A1ng%208%2C%20T%C3%A2n%20B%C3%ACnh%2C%20TP.HCM",
-      "description": "",
+      "description": "Món nước giải khát, trà sữa hoặc sinh tố phù hợp hẹn nhẹ nhàng.",
       "dishes": [
         "Trà sữa",
         "Trà dâu"
