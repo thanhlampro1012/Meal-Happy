@@ -1,0 +1,6 @@
+Anton, Lobster và Barlow Semi Condensed đều dùng giấy phép SIL Open Font License 1.1
+(https://openfontlicense.org). Tệp lấy từ Google Fonts, chỉ giữ phần chữ Latin và tiếng Việt.
+
+Anton: The Anton Project Authors (https://github.com/googlefonts/AntonFont)
+Lobster: The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font)
+Barlow: The Barlow Project Authors (https://github.com/jpt/barlow)

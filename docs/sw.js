@@ -1,6 +1,8 @@
 // Only cache this app's public files, including its public Firebase web identifiers.
-const CACHE='happy-meal-shell-v2';
-const FILES=['./','./index.html','./catalog.json','./site.webmanifest','./icon.svg','./icon-maskable.svg',
+const CACHE='happy-meal-shell-v3';
+const FILES=['./','./index.html','./catalog.json','./site.webmanifest','./icon.svg','./icon-maskable.svg','./style.css',
+ './fonts/anton-400-latin.woff2','./fonts/anton-400-vietnamese.woff2','./fonts/lobster-400-latin.woff2','./fonts/lobster-400-vietnamese.woff2',
+ './fonts/barlow-semi-condensed-500-latin.woff2','./fonts/barlow-semi-condensed-500-vietnamese.woff2','./fonts/barlow-semi-condensed-700-latin.woff2','./fonts/barlow-semi-condensed-700-vietnamese.woff2',
  './firebase-config.json','./firebase-sync.js','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
 const allowed=new Set(FILES.map(path=>new URL(path,self.registration.scope).href));
 const venuePrefix=new URL('./venues/',self.registration.scope).href;
@@ -9,7 +11,9 @@ self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate',event=>{
- event.waitUntil(Promise.all([caches.delete('happy-meal-shell-v1'),self.clients.claim()]));
+ event.waitUntil(caches.keys()
+  .then(names=>Promise.all(names.filter(n=>n.startsWith('happy-meal-shell-')&&n!==CACHE).map(n=>caches.delete(n))))
+  .then(()=>self.clients.claim()));
 });
 async function fromNetworkOrCache(request,key){
  const cache=await caches.open(CACHE);

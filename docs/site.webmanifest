@@ -1,15 +1,15 @@
 {
-  "name": "Happy Meal — Ăn ngon, hẹn vui",
+  "name": "Happy Meal: hôm nay ăn gì?",
   "short_name": "Happy Meal",
-  "description": "Khám phá quán ngon Sài Gòn, lưu món yêu thích, lịch hẹn và đồng bộ Google khi đã kết nối Firebase.",
+  "description": "184 quán ăn Sài Gòn trên những tấm bảng hiệu vẽ tay, vòng quay chọn món và phiếu hẹn cho hai người.",
   "lang": "vi",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#064e36",
-  "background_color": "#f7f6f0",
+  "theme_color": "#bfe0d3",
+  "background_color": "#bfe0d3",
   "icons": [
     {
       "src": "./icon.svg",
