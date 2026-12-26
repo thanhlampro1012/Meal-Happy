@@ -17,17 +17,31 @@ let phase = 'checking', message = 'Đang kiểm tra cấu hình đồng bộ…'
 
 const host = () => window.HappyMealHost;
 const clone = value => JSON.parse(JSON.stringify(value));
+const MAX_CLOUD_BYTES = 512 * 1024;
+function stripDeviceFields(book) {
+  if (!book || typeof book !== 'object') return book;
+  const copy = clone(book);
+  delete copy.theme;
+  return copy;
+}
+function payloadBytes(value) {
+  const text = JSON.stringify(value);
+  if (typeof TextEncoder !== 'undefined') return new TextEncoder().encode(text).length;
+  return unescape(encodeURIComponent(text)).length;
+}
 const stable = value => JSON.stringify(value, function(_key, val){
   if (val && !Array.isArray(val) && Object.prototype.toString.call(val) === '[object Object]') {
     return Object.fromEntries(Object.entries(val).sort(([a],[b]) => a.localeCompare(b)));
   }
   return val;
 });
-const same = (a,b) => stable(a) === stable(b);
+const same = (a,b) => stable(stripDeviceFields(a)) === stable(stripDeviceFields(b));
 function hasContent(book) {
   if(!book)return false;
   return ['customPlaces','saved','favorites','plans'].some(key=>book[key]?.length)
-    || Object.keys(book.notes || {}).length>0 || !!book.lastWinner || !!(book.theme && book.theme!=='system');
+    || Object.keys(book.notes || {}).length>0
+    || Object.keys(book.placePrefs || {}).length>0
+    || !!book.lastWinner;
 }
 function show(status, info = '') {phase = status; message = info; host()?.refresh(); }
 function readConfig(c) {
@@ -52,12 +66,13 @@ function baseKey(){return SYNC_BASE + user?.uid;}
 function sessionMatches(seq, uid){return seq===generation && user?.uid===uid;}
 function markSynced(book){
   if(!user)return;
-  baseline=clone(book);
+  baseline=stripDeviceFields(book);
   try {localStorage.setItem(baseKey(),JSON.stringify(baseline)); localStorage.setItem(LAST_USER,user.uid);}
   catch { /* Low storage cannot break sync for the current tab. */ }
 }
 function setLocal(book){
-  host()?.applyRemote(clone(book)); markSynced(book);
+  const clean=stripDeviceFields(book);
+  host()?.applyRemote(clean); markSynced(clean);
 }
 function disconnect(){
   generation++; clearTimeout(syncTimer); unlisten?.(); unlisten=null;
@@ -109,11 +124,12 @@ async function startAccount(account){
     if(!sessionMatches(seq,account.uid))return;
     const remote=snap.exists()?snap.data():null;
     rev=Number.isSafeInteger(remote?.revision)?remote.revision:0;
-    const book=remote?.notebook && typeof remote.notebook==='object'?remote.notebook:null;
-    const local=clone(host().get());
+    const book=remote?.notebook && typeof remote.notebook==='object'?stripDeviceFields(remote.notebook):null;
+    const local=stripDeviceFields(host().get());
     let previous=null;
-    try {previous=JSON.parse(localStorage.getItem(baseKey())||'null');}catch{}
-    const previousUid=localStorage.getItem(LAST_USER);
+    try {previous=stripDeviceFields(JSON.parse(localStorage.getItem(baseKey())||'null'));}catch{}
+    let previousUid=null;
+    try {previousUid=localStorage.getItem(LAST_USER);}catch{}
     if(book){
       // Never silently switch between two Google identities on a shared browser.
       if(previousUid && previousUid!==account.uid && hasContent(local) && !same(local,book)){
@@ -192,8 +208,13 @@ function changed(){
 }
 async function push(force=false){
   if(sending||!connected||!docRef||!user||conflict)return;
-  const local=clone(host().get());
+  const local=stripDeviceFields(host().get());
   if(!force&&!needsWrite&&baseline&&same(local,baseline))return;
+  if(payloadBytes(local)>MAX_CLOUD_BYTES){
+    needsWrite=false;
+    show('error','Dữ liệu vượt giới hạn đồng bộ 512 KiB. Hãy xóa bớt ghi chú hoặc xuất sao lưu JSON.');
+    return;
+  }
   if(!navigator.onLine){needsWrite=true;show('offline','Bạn đang ngoại tuyến. Dữ liệu vẫn được lưu trên thiết bị.');return;}
   sending=true;needsWrite=false;show('sending','Đang lưu an toàn lên Google…');
   const oldRev=rev,seq=generation,uid=user.uid,ref=docRef;
@@ -249,7 +270,11 @@ async function resolveConflict(choice){
     return;
   }
   if(choice==='device'){
-    const local=clone(host().get());
+    const local=stripDeviceFields(host().get());
+    if(payloadBytes(local)>MAX_CLOUD_BYTES){
+      show('conflict','Dữ liệu vượt giới hạn đồng bộ 512 KiB. Hãy giảm bớt nội dung hoặc xuất sao lưu JSON.');
+      return;
+    }
     sending=true;show('sending','Đang chuyển dữ liệu từ thiết bị lên Google…');
     try{
       const nextRev=await modules.fs.runTransaction(db,async tx=>{
@@ -320,10 +345,30 @@ window.addEventListener('online',()=>{
   if(!connected || phase==='offline' || phase==='error')void startAccount(user);
   else if(needsWrite)schedule();
 });
+let checkingFreshness=false;
+async function checkFreshness(){
+  if(!user||conflict||sending||checkingFreshness)return;
+  if(!connected||!docRef||phase==='offline'||phase==='error'){
+    void startAccount(user);return;
+  }
+  if(!navigator.onLine)return;
+  checkingFreshness=true;
+  const seq=generation,uid=user.uid,ref=docRef;
+  try{
+    const snap=await modules.fs.getDocFromServer(ref);
+    if(!sessionMatches(seq,uid))return;
+    receiveSnapshot(snap);
+    if(needsWrite&&!conflict&&connected)schedule();
+  }catch{
+    if(sessionMatches(seq,uid)&&needsWrite&&!conflict&&connected&&navigator.onLine)schedule();
+  }finally{
+    checkingFreshness=false;
+  }
+}
 document.addEventListener('visibilitychange',()=>{
   if(document.visibilityState==='visible' && user && !conflict && !sending){
-    // A suspended phone tab may have missed updates; refresh from server.
-    void startAccount(user);
+    // Check server freshness and flush pending writes without tearing down the active onSnapshot listener.
+    void checkFreshness();
   }
 });
 window.HappyMealCloud={view,changed,configure,signIn:googleSignIn,signOut:googleSignOut,

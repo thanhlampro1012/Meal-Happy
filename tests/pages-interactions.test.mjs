@@ -3,12 +3,11 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 
-const html=readFileSync('docs/index.html','utf8');
-const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
-assert.ok(script);
-const end=script.lastIndexOf('fetch("./catalog.json").then(');
+const coreCode=readFileSync('docs/core.js','utf8');
+const appScript=readFileSync('docs/app.js','utf8');
+const end=appScript.lastIndexOf('fetch("./catalog.json")');
 assert.ok(end>0);
-const code=script.slice(0,end),places=JSON.parse(readFileSync('docs/catalog.json','utf8')).places;
+const code=appScript.slice(0,end),places=JSON.parse(readFileSync('docs/catalog.json','utf8')).places;
 
 function app(){
  const dom=new Map(),events=new Map(),timers=[],memory=new Map();
@@ -19,17 +18,20 @@ function app(){
  };
  const document={querySelector:element,activeElement:element('body'),documentElement:{classList:{toggle(){}},style:{}},
   addEventListener:(kind,handler)=>{if(!events.has(kind))events.set(kind,[]);events.get(kind).push(handler)},
-  createElement:()=>({click(){},set href(x){this.hrefValue=x},set download(x){lastFilename=x}})};
- const ctx=vm.createContext({console,document,window:{addEventListener(){}},navigator:{onLine:true},Date,Blob,
-  localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,String(v))},
+  createElement:()=>({click(){},set href(x){this.hrefValue=x},set download(x){lastFilename=x},style:{}})};
+ const win={addEventListener(){}};
+ const ctx=vm.createContext({console,document,window:win,navigator:{onLine:true},Date,Blob,URL,
+  localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k)},
   crypto:{getRandomValues:a=>{a[0]=1;return a},randomUUID:()=>String(Date.now())},
-  URL:{createObjectURL:b=>{lastBlob=b;return 'blob:test'},revokeObjectURL(){}},
   setTimeout:(fn,ms)=>{timers.push({fn,ms});return timers.length},clearTimeout(){},
   matchMedia:()=>({matches:reduced,addEventListener(){}}),confirm:()=>true,__PLACES:places});
+ ctx.URL=Object.assign(class extends URL {},{createObjectURL:b=>{lastBlob=b;return 'blob:test'},revokeObjectURL(){}});
+ vm.runInContext(coreCode,ctx);
+ win.HappyMealCore=ctx.HappyMealCore;
  vm.runInContext(code,ctx);
  vm.runInContext('catalog=__PLACES;',ctx);
  const run=x=>vm.runInContext(x,ctx);
- return {ctx,run,element,timers,places,events,blob:()=>lastBlob,filename:()=>lastFilename,
+ return {ctx,run,element,timers,places,events,memory,blob:()=>lastBlob,filename:()=>lastFilename,
   reduced:x=>{reduced=x},
   click:x=>{const btn={id:'',dataset:{},disabled:false,closest(){return this},...x};for(const fn of events.get('click')||[])fn({target:btn})}
  };
@@ -65,9 +67,12 @@ test('place menus pre-fill the favorite dish form',()=>{
  assert.ok(m.includes('selected'));
 });
 
-test('wheel remains safe on tab switch before spin completes',()=>{
+test('wheel renders SVG dish labels and remains safe on tab switch before spin completes',()=>{
  const a=app();a.run('data.favorites=[{id:"a",title:"Phở",enabled:true},{id:"b",title:"Chè",enabled:true}];tab="wheel"');
- assert.ok(a.run('wheel()').includes('conic-gradient('));
+ const wheelHtml=a.run('wheel()');
+ assert.ok(wheelHtml.includes('<svg'));
+ assert.ok(wheelHtml.includes('>Phở</text>'));
+ assert.ok(wheelHtml.includes('>Chè</text>'));
  assert.equal(a.run('randomIndex(2)'),1);
  a.reduced(false);a.click({id:'spin'});
  a.run('tab="favorites"');
@@ -111,7 +116,7 @@ test('unsafe imported venue links cannot be used as script URLs',()=>{
 test('backup refuses malformed nested data before it can replace the notebook',async()=>{
  const a=app();
  a.run("data.saved=['keep-me']");
- const invalid={...a.run('empty()'),customPlaces:[{id:'p',name:'Quán',address:'1',dishes:[],cuisineTags:[],sources:'invalid'}]};
+ const invalid={...a.run('empty()'),customPlaces:[{id:'p',name:'Quán',address:'1',area:'Quận 1',dishes:[],cuisineTags:[],sources:'invalid'}]};
  const input=JSON.stringify({schema:'meal-happy-pages-v1',data:invalid});
  a.ctx.file={text:async()=>input};
  await a.run('importBackup(file)');

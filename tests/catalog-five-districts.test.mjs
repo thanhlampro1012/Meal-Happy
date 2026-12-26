@@ -5,6 +5,8 @@ const cat=JSON.parse(fs.readFileSync('docs/catalog.json','utf8'));
 const allowed=['Quận 1','Quận 3','Quận 5','Gò Vấp','Tân Bình'];
 const kinds=['food','dessert','coffee','drinks'];
 const html=fs.readFileSync('docs/index.html','utf8');
+const coreJs=fs.readFileSync('docs/core.js','utf8');
+const appJs=fs.readFileSync('docs/app.js','utf8');
 test('all curated venues are inside exactly five user-selected districts',()=>{
  assert.equal(cat.places.length,184);
  assert.deepEqual([...new Set(cat.places.map(p=>p.area))].sort(),allowed.sort());
@@ -28,12 +30,14 @@ test('desserts include ice cream, flan, che, fruits and mango sticky rice',()=>{
   assert.ok(ds.some(p=>p.cuisineTags?.includes(tag)),tag);
 });
 test('drinks and coffee have independent filters in static web',()=>{
- assert.match(html,/const KIND_CUISINES=/);
- assert.match(html,/filters\.cuisine="";pageSize=24/);
- assert.match(html,/filters\.kind==="dessert"\?"Hôm nay muốn ăn món ngọt gì\?/);
- assert.match(html,/filters\.kind==="drinks"\?"Hôm nay muốn uống gì\?/);
- assert.match(html,/const candidatePlaces=all\(\)\.filter/);
- const js=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
- assert.ok(js);
- new Function(js);
+ assert.match(html,/href="\.\/styles\.css"/);
+ assert.match(html,/src="\.\/core\.js"/);
+ assert.match(html,/src="\.\/app\.js"/);
+ assert.match(coreJs,/const KIND_CUISINES\s*=/);
+ assert.match(appJs,/filters\.cuisine\s*=\s*"";\s*\n\s*filters\.cuisines\s*=\s*\[\];/);
+ assert.match(appJs,/filters\.kind === "dessert"\s*\n\s*\? "Hôm nay muốn ăn món ngọt gì\?"/);
+ assert.match(appJs,/filters\.kind === "drinks"\s*\n\s*\? "Hôm nay muốn uống gì\?"/);
+ assert.match(appJs,/const candidatePlaces = all\(\)\.filter/);
+ new Function(coreJs);
+ new Function(appJs);
 });

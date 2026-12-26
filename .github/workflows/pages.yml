@@ -36,12 +36,19 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          node --check docs/core.js
+          node --check docs/app.js
+          node --check docs/firebase-sync.js
+          node --check docs/sw.js
           node --input-type=module <<'NODE'
           import { readFileSync, existsSync, statSync } from 'node:fs';
           const html=readFileSync('docs/index.html','utf8');
-          const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
-          if (!script) throw Error('Missing app JavaScript');
-          new Function(script);
+          if(!html.includes('href="./styles.css"')||!html.includes('src="./core.js"')||!html.includes('src="./app.js"'))throw Error('Missing split static assets in docs/index.html');
+          const css=readFileSync('docs/styles.css','utf8');
+          if(!css.includes('Be Vietnam Pro'))throw Error('Missing Be Vietnam Pro font declaration in docs/styles.css');
+          for(const f of ['BeVietnamPro-Regular.woff2','BeVietnamPro-Medium.woff2','BeVietnamPro-SemiBold.woff2','BeVietnamPro-Bold.woff2']){
+            if(!existsSync('docs/fonts/'+f)||statSync('docs/fonts/'+f).size<10000)throw Error('Missing font: '+f);
+          }
           const data=JSON.parse(readFileSync('docs/catalog.json','utf8'));
           const expected=['Quận 1','Quận 3','Quận 5','Gò Vấp','Tân Bình'];
           if(data.places.length!==184)throw Error('Unexpected place count: '+data.places.length);
@@ -55,19 +62,18 @@ jobs:
             }
           }
           if(photos!==6)throw Error('Expected six sourced photos, got '+photos);
-          console.log('Validated:',data.places.length,'venues in five districts;',photos,'photo files; app JavaScript syntax OK.');
+          console.log('Validated:',data.places.length,'venues in five districts;',photos,'photo files; split static assets & fonts OK.');
           NODE
       - name: Validate cloud-sync code and PWA assets
         shell: bash
         run: |
           set -euo pipefail
           node --check docs/firebase-sync.js
-          node --test tests/catalog-five-districts.test.mjs
-          node --test tests/pages-interactions.test.mjs
-          node --test tests/firebase-sync.test.mjs
+          node --test tests/catalog-five-districts.test.mjs tests/pages-interactions.test.mjs tests/firebase-sync.test.mjs tests/pages-upgrades.test.mjs
           node --input-type=module <<'NODE'
-          import {readFileSync,statSync} from 'node:fs';
+          import {readFileSync} from 'node:fs';
           const html=readFileSync('docs/index.html','utf8');
+          const js=readFileSync('docs/app.js','utf8');
           if(!html.includes('Happy Meal')||html.includes('>Meal Happy<'))throw Error('Brand rename missing');
           const manifest=JSON.parse(readFileSync('docs/site.webmanifest','utf8'));
           if(manifest.short_name!=='Happy Meal'||manifest.display!=='standalone')throw Error('Invalid PWA identity');
@@ -76,7 +82,7 @@ jobs:
             const data=readFileSync(f);
             if(data.length<1500||data.readUInt32BE(16)!==size||data.readUInt32BE(20)!==size)throw Error('Broken icon '+f);
           }
-          if(!html.includes('firebase-sync.js')||!html.includes('firebaseSetup'))throw Error('Missing cloud sign-in UI');
+          if(!html.includes('firebase-sync.js')||!js.includes('firebaseSetup'))throw Error('Missing cloud sign-in UI');
           const rules=readFileSync('firebase/firestore.rules','utf8');
           if(!rules.includes('request.auth.uid == uid')||rules.includes('allow read, write: if true'))throw Error('Unsafe rules');
           console.log('Happy Meal: PWA, icon sizes, Firebase sync syntax and rules verified');
@@ -102,10 +108,14 @@ jobs:
           SITE_URL="${SITE_URL%/}/"
           for i in 1 2 3 4 5 6; do
             if curl -fsSL --max-time 20 "$SITE_URL" -o /tmp/meal-happy-home.html \
+              && curl -fsSL --max-time 20 "${SITE_URL}styles.css" -o /tmp/meal-happy-styles.css \
+              && curl -fsSL --max-time 20 "${SITE_URL}core.js" -o /tmp/meal-happy-core.js \
+              && curl -fsSL --max-time 20 "${SITE_URL}app.js" -o /tmp/meal-happy-app.js \
               && curl -fsSL --max-time 20 "${SITE_URL}catalog.json" -o /tmp/meal-happy-catalog.json \
               && curl -fsSL --max-time 20 "${SITE_URL}venues/pizza-4ps-ben-thanh.jpg" -o /tmp/meal-happy-photo.jpg \
               && curl -fsSL --max-time 20 "${SITE_URL}site.webmanifest" -o /tmp/happy-meal-manifest.json \
               && curl -fsSL --max-time 20 "${SITE_URL}icons/apple-touch-icon.png" -o /tmp/happy-meal-apple.png \
+              && curl -fsSL --max-time 20 "${SITE_URL}fonts/BeVietnamPro-Regular.woff2" -o /tmp/happy-meal-font.woff2 \
               && curl -fsSL --max-time 20 "${SITE_URL}firebase-sync.js" -o /tmp/happy-meal-sync.js; then
               break
             fi

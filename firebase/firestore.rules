@@ -5,11 +5,26 @@ service cloud.firestore {
       function owner() {
         return request.auth != null && request.auth.uid == uid;
       }
+      function validNotebook(nb) {
+        return nb is map
+          && nb.keys().hasOnly(['customPlaces','saved','favorites','plans','notes','placePrefs','lastWinner','theme'])
+          && nb.customPlaces is list && nb.customPlaces.size() <= 500
+          && nb.saved is list && nb.saved.size() <= 1000
+          && nb.favorites is list && nb.favorites.size() <= 500
+          && nb.plans is list && nb.plans.size() <= 200
+          && nb.notes is map && nb.notes.size() <= 1000
+          && (!('placePrefs' in nb) || (nb.placePrefs is map && nb.placePrefs.size() <= 1000))
+          && (!('lastWinner' in nb) || nb.lastWinner == null || (nb.lastWinner is string && nb.lastWinner.size() <= 180))
+          && (!('theme' in nb) || (nb.theme is string && nb.theme.size() <= 20))
+          && (nb.customPlaces.size() + nb.saved.size() + nb.favorites.size() + nb.plans.size() + nb.notes.size()
+              + (('placePrefs' in nb) ? nb.placePrefs.size() : 0)) <= 2500;
+      }
       function allowedShape() {
         return request.resource.data.keys().hasOnly(['revision','notebook','updatedAt'])
           && request.resource.data.keys().hasAll(['revision','notebook','updatedAt'])
           && request.resource.data.revision is int
-          && request.resource.data.notebook is map
+          && request.resource.data.revision >= 1
+          && validNotebook(request.resource.data.notebook)
           && request.resource.data.updatedAt == request.time;
       }
       allow get: if owner();

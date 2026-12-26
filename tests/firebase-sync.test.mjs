@@ -143,3 +143,43 @@ test('closing Google sign-in leaves the device notebook available for another at
  assert.equal(f.state().phase,'synced');
  assert.equal(attempts,2);
 });
+
+test('theme changes are excluded from cloud content detection and Firestore writes',async()=>{
+ const local={...empty(),theme:'dark'};
+ const remote={...empty(),saved:['pizza']};
+ const f=fixture(local,{revision:2,notebook:remote});
+ await f.login();
+ // Local only changed theme (not real content), so cloud data is adopted without conflict.
+ assert.equal(f.state().phase,'synced');
+ assert.deepEqual(f.get().saved,['pizza']);
+ f.change(book=>{book.saved.push('pho');book.theme='light';});
+ await f.flush();
+ const stored=f.rows.get(f.key).notebook;
+ assert.equal('theme' in stored,false);
+ assert.deepEqual(stored.saved,['pizza','pho']);
+});
+
+test('visibilitychange checks server freshness without tearing down active onSnapshot listener',async()=>{
+ const local=empty();local.saved=['a'];
+ const f=fixture(local);
+ await f.login();await f.flush();
+ const origOnSnapshot=f.context.testModules.fs.onSnapshot;
+ let resubscribes=0;
+ f.context.testModules.fs.onSnapshot=(...args)=>{resubscribes++;return origOnSnapshot(...args);};
+ f.rows.set(f.key,{revision:2,notebook:{...empty(),saved:['a','from-other']}});
+ f.trigger('doc:visibilitychange');
+ await f.settle();
+ assert.equal(resubscribes,0);
+ assert.deepEqual(f.get().saved,['a','from-other']);
+ assert.equal(f.state().revision,2);
+});
+
+test('storage read failure for LAST_USER does not break login sync',async()=>{
+ const local=empty();local.saved=['bun'];
+ const f=fixture(local);
+ const origGet=f.context.localStorage.getItem;
+ f.context.localStorage.getItem=k=>{if(k==='happy-meal-last-uid')throw Error('blocked');return origGet(k);};
+ await f.login();await f.flush();
+ assert.equal(f.state().phase,'synced');
+ assert.deepEqual(f.rows.get(f.key).notebook.saved,['bun']);
+});
