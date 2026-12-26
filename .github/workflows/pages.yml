@@ -9,16 +9,19 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      artifact_name: ${{ steps.upload_meta.outputs.artifact_name }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Log build metadata
+        shell: bash
+        run: |
+          echo "run_id=${GITHUB_RUN_ID} attempt=${GITHUB_RUN_ATTEMPT} sha=${GITHUB_SHA}"
       - name: Generate app icons for iOS and Android
         shell: bash
         run: |
@@ -91,13 +94,33 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload static site
+      - name: Upload single static site artifact
+        id: upload
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: docs
-      - name: Deploy
+      - name: Record uploaded artifact metadata
+        id: upload_meta
+        shell: bash
+        run: |
+          ART_NAME="github-pages-${GITHUB_RUN_ATTEMPT}"
+          echo "artifact_name=${ART_NAME}" >> "$GITHUB_OUTPUT"
+          echo "artifact_name=${ART_NAME} artifact_id=${{ steps.upload.outputs.artifact_id }} run_id=${GITHUB_RUN_ID} attempt=${GITHUB_RUN_ATTEMPT} sha=${GITHUB_SHA}"
+          test -n "${{ steps.upload.outputs.artifact_id }}"
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy single Pages artifact
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
       - name: Smoke test published GitHub Pages
         shell: bash
         env:
